@@ -2,7 +2,7 @@
     "metadata": {
         "title": "Elite Data Solution - Hospital Price Transparency Diagnostic Index",
         "version": "1.1.0",
-        "compiled_at": "2026-12-05T17:11:27.063162+00:00",
+        "compiled_at": "2026-12-12T03:53:19.741001+00:00",
         "repository": "https://github.com/Elite-Data-Solution/hospital-transparency-audits",
         "contact_email": "audit@elitedatasolution.net",
         "portal_url": "https://elitedatasolution.net",
@@ -10,12 +10,12 @@
         "integrity_warnings": []
     },
     "stats": {
-        "total_hospitals_audited": 325,
-        "total_states": 33,
-        "total_rows_scanned": 10404680,
-        "total_defects_cataloged": 9727052,
+        "total_hospitals_audited": 350,
+        "total_states": 34,
+        "total_rows_scanned": 10797941,
+        "total_defects_cataloged": 10008890,
         "total_compliant_facilities": 0,
-        "total_non_compliant_facilities": 322,
+        "total_non_compliant_facilities": 347,
         "total_obstructed_facilities": 3,
         "total_bot_blocking_facilities": 3,
         "state_breakdown": {
@@ -27,29 +27,30 @@
             "Colorado": 14,
             "Delaware": 1,
             "District of Columbia": 7,
-            "Florida": 32,
-            "Georgia": 7,
+            "Florida": 38,
+            "Georgia": 10,
             "Idaho": 2,
-            "Illinois": 3,
+            "Illinois": 4,
             "Iowa": 5,
-            "Kentucky": 3,
-            "Louisiana": 11,
+            "Kansas": 2,
+            "Kentucky": 7,
+            "Louisiana": 12,
             "Maryland": 13,
             "Massachusetts": 1,
             "Michigan": 7,
             "Minnesota": 2,
-            "Mississippi": 4,
+            "Mississippi": 6,
             "Missouri": 3,
             "Montana": 3,
-            "Nebraska": 4,
+            "Nebraska": 5,
             "Nevada": 2,
             "New Hampshire": 1,
-            "New Jersey": 4,
-            "New Mexico": 1,
+            "New Jersey": 6,
+            "New Mexico": 2,
             "New York": 4,
             "Ohio": 4,
             "Oregon": 1,
-            "Pennsylvania": 45,
+            "Pennsylvania": 47,
             "South Carolina": 1,
             "Texas": 2
         }
@@ -221,14 +222,20 @@
             "Cleveland Clinic Hospital",
             "Ed Fraser Memorial Hospital",
             "Hca Florida Aventura Hospital",
+            "Hca Florida Bayonet Point Hospital",
             "Hca Florida Blake Hospital",
+            "Hca Florida Capital Hospital",
             "Hca Florida Citrus Hospital",
+            "Hca Florida Englewood Hospital",
             "Hca Florida Fawcett Hospital",
+            "Hca Florida Fort Walton-destin Hospital",
+            "Hca Florida Gulf Coast Hospital",
             "Hca Florida Highlands Hospital",
             "Hca Florida Jfk Hospital",
             "Hca Florida Kendall Hospital",
             "Hca Florida Lake City Hospital",
             "Hca Florida Lake Monroe Hospital",
+            "Hca Florida Largo Hospital",
             "Hca Florida Lawnwood Hospital",
             "Hca Florida Memorial Hospital",
             "Hca Florida Mercy Hospital",
@@ -249,6 +256,9 @@
             "Appling Hospital",
             "Candler County Hospital",
             "Crisp Regional Hospital",
+            "Fairview Park Hospital",
+            "Grady Memorial Hospital",
+            "Greenleaf Center",
             "Sgmc Berrien Campus",
             "Wellstar Douglas Hospital",
             "Wellstar Kennestone Hospital",
@@ -257,14 +267,21 @@
             "Mountain View Hospital",
             "Community First Medical Center",
             "Graham Hospital Association",
+            "Hammond Henry Hospital",
             "Northwestern Medicine Mchenry Hospital",
             "Buchanan County Health Center",
             "Burgess Health Center",
             "Guttenberg Municipal Hospital",
             "Lucas County Health Center",
             "Wayne County Hospital",
+            "Ellinwood District Hospital",
+            "Gove County Medical Center",
             "Arh Our Lady Of The Way",
             "Barbourville Arh Hospital",
+            "Frankfort Regional Medical Center",
+            "Gateway Rehabilitation Hospital",
+            "Harlan Arh Hospital",
+            "Hazard Arh Regional Medical Center",
             "Tug Valley Arh Regional Medical Center",
             "Apollo Behavioral Health Hospital, L L C",
             "Avoyelles Hospital",
@@ -273,6 +290,7 @@
             "Bridgepoint Continuing Care Hospital",
             "Christus Dubuis Hospital Of Alexandria",
             "Clearsky Rehabilitation Hospital Of Rosepine, Llc",
+            "Hardtner Medical Center",
             "Leesville Rehabilitation Hospital",
             "Pointe Coupee General Hospital",
             "St Landry Extended Care Hospital",
@@ -303,6 +321,8 @@
             "Choctaw Regional Medical Center",
             "Covington County Hospital Cah",
             "Doctors Hosp-",
+            "Field Health System",
+            "Franklin County Memorial Hospital",
             "Memorial Hospital At Gulfport",
             "Belton Regional Medical Center",
             "Centerpoint Medical Center",
@@ -313,15 +333,19 @@
             "Annie Jeffrey Memorial County Health Center",
             "Bellevue Medical Center, Llc",
             "Brown County Hospital",
+            "Genoa Community Hospital",
             "Nemaha County Hospital",
             "Desert Springs Hospital",
             "Valley Hospital Medical Center",
             "Upper Connecticut Valley Hospital",
             "Bayshore Medical Center",
+            "Hackensack Meridian Health Carrier Clinic",
+            "Hackensack University Medical Center",
             "Inspira Medical Center Elmer",
             "Inspira Medical center Vineland",
             "Inspira Medical Center Woodbury",
             "Covenant Health Hobbs Hospital",
+            "Guadalupe County Hospital",
             "Adirondack Medical Center - Saranac Lake",
             "Brooke Glen Behavioral Hospital",
             "Calvary Hospital Inc",
@@ -348,6 +372,8 @@
             "Delaware County Memorial Hospital",
             "Einstein Medical Center Montgomery",
             "Einstein Medical Center MossRehab",
+            "Endless Mountains Health Systems",
+            "Fairmount Behavioral Health System",
             "Forbes Hospital",
             "Grand View Hospital",
             "Heritage Valley Beaver Hospital",
@@ -7988,6 +8014,68 @@
             "generated_at": "2026-11-28T09:25:26.291826+00:00"
         },
         {
+            "id": "florida-hca_florida_bayonet_point_hospital",
+            "name": "Hca Florida Bayonet Point Hospital",
+            "state": "Florida",
+            "folder_name": "Hca_Florida_Bayonet_Point_Hospital",
+            "ein": "62-1113740",
+            "mrf_filename": "62-1113740_hca-florida-bayonet-point-hospital_standardcharges.csv",
+            "scanned_rows": 53261,
+            "violations_count": 46084,
+            "safety_score": 54.72,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hca_Florida_Bayonet_Point_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Florida/Hca_Florida_Bayonet_Point_Hospital/Hca_Florida_Bayonet_Point_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Bayonet_Point_Hospital/Hca_Florida_Bayonet_Point_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 8,
+                    "code": "501176",
+                    "type": "Compliance Failure",
+                    "detail": "DRSNG WND SLVR CA PHOS",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501176' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 1840,
+                    "code": "073719LT",
+                    "type": "Invalid Code Format",
+                    "detail": "MRI LOW EXT W/CONT LT",
+                    "justification": "Billing code '073719LT' represents standard code '73719' with unseparated modifier 'LT' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Stale Date",
+                    "detail": "Preamble update date is outdated",
+                    "justification": "Last updated date '3/15/2022' is 1733 days old (>365 days limit). Ref: 45 CFR \u00a7 180.50(e) - Annual File Refresh Requirement."
+                },
+                {
+                    "row": 13,
+                    "code": "501694",
+                    "type": "Compliance Failure",
+                    "detail": "CAGE SPN 12X14 22-34 5D",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501694' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 14,
+                    "code": "501737",
+                    "type": "Compliance Failure",
+                    "detail": "SEALANT FIBRN PREFL 4ML",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501737' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hca Florida Bayonet Point Hospital",
+            "generated_at": "2026-12-12T03:52:02.110841+00:00"
+        },
+        {
             "id": "florida-hca_florida_blake_hospital",
             "name": "Hca Florida Blake Hospital",
             "state": "Florida",
@@ -8048,6 +8136,68 @@
             ],
             "reference_id": "[MRF Remediation Workpapers] - Hca Florida Blake Hospital",
             "generated_at": "2026-11-26T16:28:29.756763+00:00"
+        },
+        {
+            "id": "florida-hca_florida_capital_hospital",
+            "name": "Hca Florida Capital Hospital",
+            "state": "Florida",
+            "folder_name": "Hca_Florida_Capital_Hospital",
+            "ein": "62-1091430",
+            "mrf_filename": "621091430_hca-florida-capital-hospital_standardcharges.csv",
+            "scanned_rows": 27358,
+            "violations_count": 23237,
+            "safety_score": 53.95,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hca_Florida_Capital_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Florida/Hca_Florida_Capital_Hospital/Hca_Florida_Capital_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Capital_Hospital/Hca_Florida_Capital_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 27361,
+                    "code": "FILE_LEVEL",
+                    "type": "Stacked Multi-Table CSV Layout",
+                    "detail": "Mid-file stacked multi-table layout (74 sub-tables, 1,528 isolated rows)",
+                    "justification": "Stacked multi-table CSV structure detected starting at line 27,361 (1,528 incompatible sub-table rows across 74 section(s); sub-headers: 'Service Description,Coding,Rate'; 'Service,Code,Min,Max'). Under 45 CFR \u00a7 180.50(c)(2) and CMS Data Dictionary v3.0, hospitals must publish a single uniform machine-readable schema without stacking incompatible payer contract tables below the chargemaster."
+                },
+                {
+                    "row": 3,
+                    "code": "100007",
+                    "type": "Compliance Failure",
+                    "detail": "INSERT UTER TAND/VAG OVO",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '100007' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 1247,
+                    "code": "07706752",
+                    "type": "Invalid Code Format",
+                    "detail": "MAMMO SCR CAD LMTD",
+                    "justification": "Billing code '07706752' represents standard code '77067' with unseparated modifier '52' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 16,
+                    "code": "100240",
+                    "type": "Compliance Failure",
+                    "detail": "PLC DEV AB/PL RADTX GUID",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '100240' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 47,
+                    "code": "229888",
+                    "type": "Compliance Failure",
+                    "detail": "HEATED HIGH FLOW O2 HR",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '229888' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hca Florida Capital Hospital",
+            "generated_at": "2026-12-12T03:52:13.336240+00:00"
         },
         {
             "id": "florida-hca_florida_citrus_hospital",
@@ -8112,6 +8262,68 @@
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Citrus_Hospital/Hca_Florida_Citrus_Hospital_Public_Audit_Report.pdf"
         },
         {
+            "id": "florida-hca_florida_englewood_hospital",
+            "name": "Hca Florida Englewood Hospital",
+            "state": "Florida",
+            "folder_name": "Hca_Florida_Englewood_Hospital",
+            "ein": "35-1611050",
+            "mrf_filename": "351611050_hca-florida-englewood-hospital_standardcharges.csv",
+            "scanned_rows": 48736,
+            "violations_count": 41855,
+            "safety_score": 54.35,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hca_Florida_Englewood_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Florida/Hca_Florida_Englewood_Hospital/Hca_Florida_Englewood_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Englewood_Hospital/Hca_Florida_Englewood_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 7,
+                    "code": "229888",
+                    "type": "Compliance Failure",
+                    "detail": "HEATED HIGH FLOW O2 HR",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '229888' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 775,
+                    "code": "073719LT",
+                    "type": "Invalid Code Format",
+                    "detail": "MRI LOW EXT W/CONT LT",
+                    "justification": "Billing code '073719LT' represents standard code '73719' with unseparated modifier 'LT' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Stale Date",
+                    "detail": "Preamble update date is outdated",
+                    "justification": "Last updated date '3/15/2022' is 1733 days old (>365 days limit). Ref: 45 CFR \u00a7 180.50(e) - Annual File Refresh Requirement."
+                },
+                {
+                    "row": 17,
+                    "code": "501738",
+                    "type": "Compliance Failure",
+                    "detail": "SEALANT FIBRN PREFL 10ML",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501738' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 29,
+                    "code": "501970",
+                    "type": "Compliance Failure",
+                    "detail": "LASER FIBER MP 365",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501970' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hca Florida Englewood Hospital",
+            "generated_at": "2026-12-12T03:52:30.832759+00:00"
+        },
+        {
             "id": "florida-hca_florida_fawcett_hospital",
             "name": "Hca Florida Fawcett Hospital",
             "state": "Florida",
@@ -8172,6 +8384,130 @@
             ],
             "reference_id": "[MRF Remediation Workpapers] - Hca Florida Fawcett Hospital",
             "generated_at": "2026-11-26T16:30:12.905916+00:00"
+        },
+        {
+            "id": "florida-hca_florida_fort_walton-destin_hospital",
+            "name": "Hca Florida Fort Walton-destin Hospital",
+            "state": "Florida",
+            "folder_name": "Hca_Florida_Fort_Walton-destin_Hospital",
+            "ein": "61-1259833",
+            "mrf_filename": "611259833_hca-florida-fort-walton-destin-hospital_standardcharges.csv",
+            "scanned_rows": 26553,
+            "violations_count": 22717,
+            "safety_score": 53.16,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hca_Florida_Fort_Walton-destin_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Florida/Hca_Florida_Fort_Walton-destin_Hospital/Hca_Florida_Fort_Walton-destin_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Fort_Walton-destin_Hospital/Hca_Florida_Fort_Walton-destin_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 26556,
+                    "code": "FILE_LEVEL",
+                    "type": "Stacked Multi-Table CSV Layout",
+                    "detail": "Mid-file stacked multi-table layout (75 sub-tables, 1,457 isolated rows)",
+                    "justification": "Stacked multi-table CSV structure detected starting at line 26,556 (1,457 incompatible sub-table rows across 75 section(s); sub-headers: 'Service Description,Coding,Rate'; 'Service,Code,Min,Max'). Under 45 CFR \u00a7 180.50(c)(2) and CMS Data Dictionary v3.0, hospitals must publish a single uniform machine-readable schema without stacking incompatible payer contract tables below the chargemaster."
+                },
+                {
+                    "row": 12,
+                    "code": "229888",
+                    "type": "Compliance Failure",
+                    "detail": "HEATED HIGH FLOW O2 HR",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '229888' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 1316,
+                    "code": "0C8903RT",
+                    "type": "Invalid Code Format",
+                    "detail": "MRI W/CONT BREAST UNI RT",
+                    "justification": "Billing code '0C8903RT' represents standard code 'C8903' with unseparated modifier 'RT' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 13,
+                    "code": "324000",
+                    "type": "Compliance Failure",
+                    "detail": "BX PLEURA PERC",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '324000' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 14,
+                    "code": "500362",
+                    "type": "Compliance Failure",
+                    "detail": "CAGE SPNL 16DEG 14MM",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '500362' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hca Florida Fort Walton-destin Hospital",
+            "generated_at": "2026-12-12T03:52:41.953423+00:00"
+        },
+        {
+            "id": "florida-hca_florida_gulf_coast_hospital",
+            "name": "Hca Florida Gulf Coast Hospital",
+            "state": "Florida",
+            "folder_name": "Hca_Florida_Gulf_Coast_Hospital",
+            "ein": "62-0976863",
+            "mrf_filename": "620976863_hca-florida-gulf-coast-hospital_standardcharges.csv",
+            "scanned_rows": 24205,
+            "violations_count": 20567,
+            "safety_score": 54.11,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hca_Florida_Gulf_Coast_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Florida/Hca_Florida_Gulf_Coast_Hospital/Hca_Florida_Gulf_Coast_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Gulf_Coast_Hospital/Hca_Florida_Gulf_Coast_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 24208,
+                    "code": "FILE_LEVEL",
+                    "type": "Stacked Multi-Table CSV Layout",
+                    "detail": "Mid-file stacked multi-table layout (54 sub-tables, 1,245 isolated rows)",
+                    "justification": "Stacked multi-table CSV structure detected starting at line 24,208 (1,245 incompatible sub-table rows across 54 section(s); sub-headers: 'Service Description,Coding,Rate'; 'Service,Code,Min,Max'). Under 45 CFR \u00a7 180.50(c)(2) and CMS Data Dictionary v3.0, hospitals must publish a single uniform machine-readable schema without stacking incompatible payer contract tables below the chargemaster."
+                },
+                {
+                    "row": 7,
+                    "code": "229888",
+                    "type": "Compliance Failure",
+                    "detail": "HEATED HIGH FLOW O2 HR",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '229888' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 939,
+                    "code": "073200RT",
+                    "type": "Invalid Code Format",
+                    "detail": "CT UP EXTREM W/O CONT RT",
+                    "justification": "Billing code '073200RT' represents standard code '73200' with unseparated modifier 'RT' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 11,
+                    "code": "500887",
+                    "type": "Compliance Failure",
+                    "detail": "SPACER SPNL 14X12X6MM",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '500887' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 19,
+                    "code": "501154",
+                    "type": "Compliance Failure",
+                    "detail": "GLV CMPR TPLS7-8IN SM LT",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501154' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hca Florida Gulf Coast Hospital",
+            "generated_at": "2026-12-12T03:52:52.012265+00:00"
         },
         {
             "id": "florida-hca_florida_highlands_hospital",
@@ -8482,6 +8818,68 @@
             ],
             "reference_id": "[MRF Remediation Workpapers] - Hca Florida Lake Monroe Hospital",
             "generated_at": "2026-11-28T09:25:39.669549+00:00"
+        },
+        {
+            "id": "florida-hca_florida_largo_hospital",
+            "name": "Hca Florida Largo Hospital",
+            "state": "Florida",
+            "folder_name": "Hca_Florida_Largo_Hospital",
+            "ein": "62-1026428",
+            "mrf_filename": "62-1026428_hca-florida-largo-hospital_standardcharges.csv",
+            "scanned_rows": 79257,
+            "violations_count": 68761,
+            "safety_score": 54.38,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hca_Florida_Largo_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Florida/Hca_Florida_Largo_Hospital/Hca_Florida_Largo_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Largo_Hospital/Hca_Florida_Largo_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 7,
+                    "code": "501324",
+                    "type": "Compliance Failure",
+                    "detail": "KWIRE TROC TIP 1.6X150M",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501324' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 6,
+                    "code": "0Q0249JW",
+                    "type": "Invalid Code Format",
+                    "detail": "TOCILIZUMAB 1MG COVIDJW",
+                    "justification": "Billing code '0Q0249JW' represents standard code 'Q0249' with unseparated modifier 'JW' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Stale Date",
+                    "detail": "Preamble update date is outdated",
+                    "justification": "Last updated date '3/15/2022' is 1733 days old (>365 days limit). Ref: 45 CFR \u00a7 180.50(e) - Annual File Refresh Requirement."
+                },
+                {
+                    "row": 46,
+                    "code": "501628",
+                    "type": "Compliance Failure",
+                    "detail": "SPACER SPNL 30X12X11MM C",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501628' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 50,
+                    "code": "501635",
+                    "type": "Compliance Failure",
+                    "detail": "SYSTEM LATERA 20MM",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '501635' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hca Florida Largo Hospital",
+            "generated_at": "2026-12-12T03:53:17.707214+00:00"
         },
         {
             "id": "florida-hca_florida_lawnwood_hospital",
@@ -9612,6 +10010,164 @@
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Georgia/Crisp_Regional_Hospital/Crisp_Regional_Hospital_Public_Audit_Report.pdf"
         },
         {
+            "id": "georgia-fairview_park_hospital",
+            "name": "Fairview Park Hospital",
+            "state": "Georgia",
+            "folder_name": "Fairview_Park_Hospital",
+            "ein": "62-1817469",
+            "mrf_filename": "621817469_fairview-park-hospital_standardcharges.csv",
+            "scanned_rows": 18411,
+            "violations_count": 15395,
+            "safety_score": 53.53,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Fairview_Park_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Georgia/Fairview_Park_Hospital/Fairview_Park_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Georgia/Fairview_Park_Hospital/Fairview_Park_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 18414,
+                    "code": "FILE_LEVEL",
+                    "type": "Stacked Multi-Table CSV Layout",
+                    "detail": "Mid-file stacked multi-table layout (81 sub-tables, 420,448 isolated rows)",
+                    "justification": "Stacked multi-table CSV structure detected starting at line 18,414 (420,448 incompatible sub-table rows across 81 section(s); sub-headers: 'Service Description,Coding,Rate'; 'Service,Code,Min,Max'). Under 45 CFR \u00a7 180.50(c)(2) and CMS Data Dictionary v3.0, hospitals must publish a single uniform machine-readable schema without stacking incompatible payer contract tables below the chargemaster."
+                },
+                {
+                    "row": 5,
+                    "code": "229888",
+                    "type": "Compliance Failure",
+                    "detail": "HEATED HIGH FLOW O2 HR",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '229888' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 1656,
+                    "code": "073200RT",
+                    "type": "Invalid Code Format",
+                    "detail": "CT UP EXTREM W/O CONT RT",
+                    "justification": "Billing code '073200RT' represents standard code '73200' with unseparated modifier 'RT' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 6,
+                    "code": "344748",
+                    "type": "Compliance Failure",
+                    "detail": "BEDSIDE PROCEDURE LVL 1",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '344748' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 7,
+                    "code": "344749",
+                    "type": "Compliance Failure",
+                    "detail": "BEDSIDE PROCEDURE LVL 2",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '344749' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Fairview Park Hospital",
+            "generated_at": "2026-12-12T03:49:56.905168+00:00"
+        },
+        {
+            "id": "georgia-grady_memorial_hospital",
+            "name": "Grady Memorial Hospital",
+            "state": "Georgia",
+            "folder_name": "Grady_Memorial_Hospital",
+            "ein": "26-3037695",
+            "mrf_filename": "Grady Memorial Hospital.txt",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Grady_Memorial_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Georgia/Grady_Memorial_Hospital/Grady_Memorial_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Georgia/Grady_Memorial_Hospital/Grady_Memorial_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.txt'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Grady Memorial Hospital",
+            "generated_at": "2026-12-12T03:51:16.240658+00:00"
+        },
+        {
+            "id": "georgia-greenleaf_center",
+            "name": "Greenleaf Center",
+            "state": "Georgia",
+            "folder_name": "Greenleaf_Center",
+            "ein": "N/A",
+            "mrf_filename": "greenleaf_standard_pricing_2022.csv",
+            "scanned_rows": 52,
+            "violations_count": 14,
+            "safety_score": 59.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Greenleaf_Center_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Georgia/Greenleaf_Center/Greenleaf_Center_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Georgia/Greenleaf_Center/Greenleaf_Center_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 8,
+                    "code": "405832",
+                    "type": "Compliance Failure",
+                    "detail": "IND THERAPY 30 MIN",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '405832' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Hospital EIN",
+                    "detail": "Machine-readable file preamble is missing required 9-digit Hospital EIN (Employer Identification Number)",
+                    "justification": "45 CFR \u00a7 180.50(d)(5) and 45 CFR \u00a7 180.50(b)(2)(i) require hospital machine-readable files to encode identifiable provider information including Type 2 NPI or 9-digit EIN in the preamble metadata or standard CMS file naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json])."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename 'greenleaf_standard_pricing_2022.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                },
+                {
+                    "row": 9,
+                    "code": "405837",
+                    "type": "Compliance Failure",
+                    "detail": "IND THERAPY 60 MIN",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '405837' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 23,
+                    "code": "915155",
+                    "type": "Compliance Failure",
+                    "detail": "MCR PHP PROC GRP 2",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '915155' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Greenleaf Center",
+            "generated_at": "2026-12-12T03:51:18.104714+00:00"
+        },
+        {
             "id": "georgia-sgmc_berrien_campus",
             "name": "Sgmc Berrien Campus",
             "state": "Georgia",
@@ -9940,6 +10496,68 @@
             "generated_at": "2026-11-26T16:32:49.513365+00:00"
         },
         {
+            "id": "illinois-hammond_henry_hospital",
+            "name": "Hammond Henry Hospital",
+            "state": "Illinois",
+            "folder_name": "Hammond_Henry_Hospital",
+            "ein": "36-6008003",
+            "mrf_filename": "366008003_hammondhenryhospital_standardcharges.csv",
+            "scanned_rows": 50786,
+            "violations_count": 12819,
+            "safety_score": 83.61,
+            "safety_grade": "B",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hammond_Henry_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Illinois/Hammond_Henry_Hospital/Hammond_Henry_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Illinois/Hammond_Henry_Hospital/Hammond_Henry_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 472,
+                    "code": "19083TCLT",
+                    "type": "Invalid Code Format",
+                    "detail": "Clinical Procedure",
+                    "justification": "Billing code '19083TCLT' contains unseparated modifier or multiplier. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base 5-digit CPT/HCPCS code."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Hospital Identifier",
+                    "detail": "MRF missing required hospital identification",
+                    "justification": "CMS requires hospital identification in MRF under 45 CFR \u00a7 180.50(b)(2)(i). Missing: Hospital Name, Hospital Location/Address. Found: Hospital EIN/Tax ID."
+                },
+                {
+                    "row": 473,
+                    "code": "19083TCLT",
+                    "type": "Invalid Code Format",
+                    "detail": "Clinical Procedure",
+                    "justification": "Billing code '19083TCLT' contains unseparated modifier or multiplier. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base 5-digit CPT/HCPCS code."
+                },
+                {
+                    "row": 474,
+                    "code": "19083TCRT",
+                    "type": "Invalid Code Format",
+                    "detail": "Clinical Procedure",
+                    "justification": "Billing code '19083TCRT' contains unseparated modifier or multiplier. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base 5-digit CPT/HCPCS code."
+                },
+                {
+                    "row": 475,
+                    "code": "19083TCRT",
+                    "type": "Invalid Code Format",
+                    "detail": "Clinical Procedure",
+                    "justification": "Billing code '19083TCRT' contains unseparated modifier or multiplier. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base 5-digit CPT/HCPCS code."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hammond Henry Hospital",
+            "generated_at": "2026-12-12T03:51:36.980723+00:00"
+        },
+        {
             "id": "illinois-northwestern_medicine_mchenry_hospital",
             "name": "Northwestern Medicine Mchenry Hospital",
             "state": "Illinois",
@@ -10256,6 +10874,102 @@
             "generated_at": "2026-11-26T16:32:50.832045+00:00"
         },
         {
+            "id": "kansas-ellinwood_district_hospital",
+            "name": "Ellinwood District Hospital",
+            "state": "Kansas",
+            "folder_name": "Ellinwood_District_Hospital",
+            "ein": "N/A",
+            "mrf_filename": "Ellinwood District Hospital.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Ellinwood_District_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Kansas/Ellinwood_District_Hospital/Ellinwood_District_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kansas/Ellinwood_District_Hospital/Ellinwood_District_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Ellinwood District Hospital",
+            "generated_at": "2026-12-12T03:48:12.083534+00:00"
+        },
+        {
+            "id": "kansas-gove_county_medical_center",
+            "name": "Gove County Medical Center",
+            "state": "Kansas",
+            "folder_name": "Gove_County_Medical_Center",
+            "ein": "N/A",
+            "mrf_filename": "Machine-Readable-Chargemaster.csv",
+            "scanned_rows": 4492,
+            "violations_count": 696,
+            "safety_score": 83.25,
+            "safety_grade": "B",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Gove_County_Medical_Center_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Kansas/Gove_County_Medical_Center/Gove_County_Medical_Center_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kansas/Gove_County_Medical_Center/Gove_County_Medical_Center_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 760,
+                    "code": "MISSING",
+                    "type": "Compliance Failure",
+                    "detail": "MISC PROCEDURE",
+                    "justification": "Price listed as $0.00. CMS requires actual established standard charges under 45 CFR \u00a7 180.50."
+                },
+                {
+                    "row": 694,
+                    "code": "9928125",
+                    "type": "Invalid Code Format",
+                    "detail": "ER CATEGORY I",
+                    "justification": "Billing code '9928125' contains unseparated modifier or multiplier. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base 5-digit CPT/HCPCS code."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Hospital EIN",
+                    "detail": "Machine-readable file preamble is missing required 9-digit Hospital EIN (Employer Identification Number)",
+                    "justification": "45 CFR \u00a7 180.50(d)(5) and 45 CFR \u00a7 180.50(b)(2)(i) require hospital machine-readable files to encode identifiable provider information including Type 2 NPI or 9-digit EIN in the preamble metadata or standard CMS file naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json])."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename 'Machine-Readable-Chargemaster.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                },
+                {
+                    "row": 2019,
+                    "code": "J9025",
+                    "type": "Compliance Failure",
+                    "detail": "VIDAZA 1MG INJ",
+                    "justification": "Price listed as $0.00. CMS requires actual established standard charges under 45 CFR \u00a7 180.50."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Gove County Medical Center",
+            "generated_at": "2026-12-12T03:51:13.594186+00:00"
+        },
+        {
             "id": "kentucky-arh_our_lady_of_the_way",
             "name": "Arh Our Lady Of The Way",
             "state": "Kentucky",
@@ -10322,6 +11036,198 @@
             "reference_id": "[MRF Remediation Workpapers] - Barbourville Arh Hospital",
             "generated_at": "2026-11-13T12:21:02.940377+00:00",
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kentucky/Barbourville_Arh_Hospital/Barbourville_Arh_Hospital_Public_Audit_Report.pdf"
+        },
+        {
+            "id": "kentucky-frankfort_regional_medical_center",
+            "name": "Frankfort Regional Medical Center",
+            "state": "Kentucky",
+            "folder_name": "Frankfort_Regional_Medical_Center",
+            "ein": "61-0859329",
+            "mrf_filename": "61-0859329_frankfort-regional-medical-ctr_standardcharges.csv",
+            "scanned_rows": 23195,
+            "violations_count": 19304,
+            "safety_score": 52.91,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Frankfort_Regional_Medical_Center_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Kentucky/Frankfort_Regional_Medical_Center/Frankfort_Regional_Medical_Center_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kentucky/Frankfort_Regional_Medical_Center/Frankfort_Regional_Medical_Center_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 23198,
+                    "code": "FILE_LEVEL",
+                    "type": "Stacked Multi-Table CSV Layout",
+                    "detail": "Mid-file stacked multi-table layout (48 sub-tables, 181,553 isolated rows)",
+                    "justification": "Stacked multi-table CSV structure detected starting at line 23,198 (181,553 incompatible sub-table rows across 48 section(s); sub-headers: 'Service Description,Coding,Rate'; 'Service,Code,Min,Max'). Under 45 CFR \u00a7 180.50(c)(2) and CMS Data Dictionary v3.0, hospitals must publish a single uniform machine-readable schema without stacking incompatible payer contract tables below the chargemaster."
+                },
+                {
+                    "row": 3,
+                    "code": "0238",
+                    "type": "Compliance Failure",
+                    "detail": "NON-FORMULARY",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Procedure 'NON-FORMULARY' is billed under Revenue Code '0238' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 2200,
+                    "code": "071100LT",
+                    "type": "Invalid Code Format",
+                    "detail": "XR RIBS UNI 2 V LT",
+                    "justification": "Billing code '071100LT' represents standard code '71100' with unseparated modifier 'LT' and leading zero padding. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base CPT/HCPCS code."
+                },
+                {
+                    "row": 5,
+                    "code": "1497",
+                    "type": "Compliance Failure",
+                    "detail": "AMOX/CLAV 250MG/5ML",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '1497' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 6,
+                    "code": "1501",
+                    "type": "Compliance Failure",
+                    "detail": "ROOM-BOARD PRIVATE",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Item has internal charge number '1501' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Frankfort Regional Medical Center",
+            "generated_at": "2026-12-12T03:50:54.198522+00:00"
+        },
+        {
+            "id": "kentucky-gateway_rehabilitation_hospital",
+            "name": "Gateway Rehabilitation Hospital",
+            "state": "Kentucky",
+            "folder_name": "Gateway_Rehabilitation_Hospital",
+            "ein": "47-1023316",
+            "mrf_filename": "471023316_Gateway-Rehabilitation-Hospital_Standard-Charges.csv",
+            "scanned_rows": 8083,
+            "violations_count": 5948,
+            "safety_score": 56.32,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Gateway_Rehabilitation_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Kentucky/Gateway_Rehabilitation_Hospital/Gateway_Rehabilitation_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kentucky/Gateway_Rehabilitation_Hospital/Gateway_Rehabilitation_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 8,
+                    "code": "MISSING",
+                    "type": "Compliance Failure",
+                    "detail": "1:1 NURSING HRLY RN",
+                    "justification": "Missing Billing Code (CPT/HCPCS). Cannot be identified."
+                },
+                {
+                    "row": 5138,
+                    "code": "86408 QW",
+                    "type": "Malformed Billing Code (Field Contamination)",
+                    "detail": "NEUTRALIZ AB SAR SCR",
+                    "justification": "Billing code '86408 QW' contains concatenated facility, department, or inventory text instead of a discrete code identifier."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename '471023316_Gateway-Rehabilitation-Hospital_Standard-Charges.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Attestation Header",
+                    "detail": "MRF missing required CMS v3.0 'attester_name' metadata header",
+                    "justification": "CMS v3.0 requires 'attester_name' header containing the full name of the hospital CEO, President, or authorized senior official who attests to the accuracy of the file. This is a Fatal Error per 45 CFR \u00a7 180.50(a)(3)(iv) (CY 2026 OPPS Final Rule, 90 FR 54087 / CMS-1834-FC, eff. Jan 1 / enf. Apr 1, 2026) and CMS Hospital Price Transparency Data Dictionary v3.0 Table 1. The official CMS validator will reject this file."
+                },
+                {
+                    "row": 5139,
+                    "code": "86409 QW",
+                    "type": "Malformed Billing Code (Field Contamination)",
+                    "detail": "NEUTRAL AB SAR TITER",
+                    "justification": "Billing code '86409 QW' contains concatenated facility, department, or inventory text instead of a discrete code identifier."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Gateway Rehabilitation Hospital",
+            "generated_at": "2026-12-12T03:51:02.201059+00:00"
+        },
+        {
+            "id": "kentucky-harlan_arh_hospital",
+            "name": "Harlan Arh Hospital",
+            "state": "Kentucky",
+            "folder_name": "Harlan_Arh_Hospital",
+            "ein": "52-0795508",
+            "mrf_filename": "Harlan Arh Hospital.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Harlan_Arh_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Kentucky/Harlan_Arh_Hospital/Harlan_Arh_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kentucky/Harlan_Arh_Hospital/Harlan_Arh_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Harlan Arh Hospital",
+            "generated_at": "2026-12-12T03:51:42.323365+00:00"
+        },
+        {
+            "id": "kentucky-hazard_arh_regional_medical_center",
+            "name": "Hazard Arh Regional Medical Center",
+            "state": "Kentucky",
+            "folder_name": "Hazard_Arh_Regional_Medical_Center",
+            "ein": "N/A",
+            "mrf_filename": "Hazard Arh Regional Medical Center.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hazard_Arh_Regional_Medical_Center_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Kentucky/Hazard_Arh_Regional_Medical_Center/Hazard_Arh_Regional_Medical_Center_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Kentucky/Hazard_Arh_Regional_Medical_Center/Hazard_Arh_Regional_Medical_Center_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hazard Arh Regional Medical Center",
+            "generated_at": "2026-12-12T03:51:43.286625+00:00"
         },
         {
             "id": "kentucky-tug_valley_arh_regional_medical_center",
@@ -10678,6 +11584,68 @@
             "reference_id": "[MRF Remediation Workpapers] - Clearsky Rehabilitation Hospital Of Rosepine, Llc",
             "generated_at": "2026-11-18T15:14:25.441711+00:00",
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Louisiana/Clearsky_Rehabilitation_Hospital_Of_Rosepine_Llc/Clearsky_Rehabilitation_Hospital_Of_Rosepine_Llc_Public_Audit_Report.pdf"
+        },
+        {
+            "id": "louisiana-hardtner_medical_center",
+            "name": "Hardtner Medical Center",
+            "state": "Louisiana",
+            "folder_name": "Hardtner_Medical_Center",
+            "ein": "N/A",
+            "mrf_filename": "Hardtner_Medical_Center_Standard_Charges-1.csv",
+            "scanned_rows": 5113,
+            "violations_count": 379,
+            "safety_score": 90.87,
+            "safety_grade": "A-",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hardtner_Medical_Center_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Louisiana/Hardtner_Medical_Center/Hardtner_Medical_Center_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Louisiana/Hardtner_Medical_Center/Hardtner_Medical_Center_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 8,
+                    "code": "MISSING",
+                    "type": "Compliance Failure",
+                    "detail": "COUNSELING NO CHARGE",
+                    "justification": "Price listed as $0.00. CMS requires actual established standard charges under 45 CFR \u00a7 180.50."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Hospital EIN",
+                    "detail": "Machine-readable file preamble is missing required 9-digit Hospital EIN (Employer Identification Number)",
+                    "justification": "45 CFR \u00a7 180.50(d)(5) and 45 CFR \u00a7 180.50(b)(2)(i) require hospital machine-readable files to encode identifiable provider information including Type 2 NPI or 9-digit EIN in the preamble metadata or standard CMS file naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json])."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename 'Hardtner_Medical_Center_Standard_Charges-1.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                },
+                {
+                    "row": 765,
+                    "code": "C1751",
+                    "type": "Compliance Failure",
+                    "detail": "SINGLE LUMEN CENTRAL VENO",
+                    "justification": "Price listed as $0.00. CMS requires actual established standard charges under 45 CFR \u00a7 180.50."
+                },
+                {
+                    "row": 2180,
+                    "code": "76000",
+                    "type": "Compliance Failure",
+                    "detail": "FLUOROSCOPY < 1 HR",
+                    "justification": "Price listed as $0.00. CMS requires actual established standard charges under 45 CFR \u00a7 180.50."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hardtner Medical Center",
+            "generated_at": "2026-12-12T03:51:40.666703+00:00"
         },
         {
             "id": "louisiana-leesville_rehabilitation_hospital",
@@ -11945,6 +12913,102 @@
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Mississippi/Doctors_Hosp-/Doctors_Hosp-_Public_Audit_Report.pdf"
         },
         {
+            "id": "mississippi-field_health_system",
+            "name": "Field Health System",
+            "state": "Mississippi",
+            "folder_name": "Field_Health_System",
+            "ein": "N/A",
+            "mrf_filename": "FHSCHARGEMASTER.csv",
+            "scanned_rows": 6441,
+            "violations_count": 3073,
+            "safety_score": 59.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Field_Health_System_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Mississippi/Field_Health_System/Field_Health_System_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Mississippi/Field_Health_System/Field_Health_System_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 6440,
+                    "code": "MISSING",
+                    "type": "Compliance Failure",
+                    "detail": "Clinical Procedure",
+                    "justification": "Invalid Price Value: Missing required dollar standard charge where dollar amount is required by CMS v3.0 methodology."
+                },
+                {
+                    "row": 4160,
+                    "code": "MSDRG: 056",
+                    "type": "Malformed Billing Code (Field Contamination)",
+                    "detail": "DEGENERATIVE NERVOUS SYSTEM DISORDERS W MCC",
+                    "justification": "Billing code 'MSDRG: 056' contains concatenated facility, department, or inventory text instead of a discrete code identifier."
+                },
+                {
+                    "row": 5,
+                    "code": "10021AQ",
+                    "type": "Invalid Code Format",
+                    "detail": "PROF FEES FINE NEEDLE ASPIRATION W/O IMA",
+                    "justification": "Billing code '10021AQ' contains unseparated modifier or multiplier. CMS mandates modifiers be reported in distinct modifier columns or delimited from the base 5-digit CPT/HCPCS code."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Hospital EIN",
+                    "detail": "Machine-readable file preamble is missing required 9-digit Hospital EIN (Employer Identification Number)",
+                    "justification": "45 CFR \u00a7 180.50(d)(5) and 45 CFR \u00a7 180.50(b)(2)(i) require hospital machine-readable files to encode identifiable provider information including Type 2 NPI or 9-digit EIN in the preamble metadata or standard CMS file naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json])."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename 'FHSCHARGEMASTER.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Field Health System",
+            "generated_at": "2026-12-12T03:50:01.910508+00:00"
+        },
+        {
+            "id": "mississippi-franklin_county_memorial_hospital",
+            "name": "Franklin County Memorial Hospital",
+            "state": "Mississippi",
+            "folder_name": "Franklin_County_Memorial_Hospital",
+            "ein": "N/A",
+            "mrf_filename": "Franklin County Memorial Hospital.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Franklin_County_Memorial_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Mississippi/Franklin_County_Memorial_Hospital/Franklin_County_Memorial_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Mississippi/Franklin_County_Memorial_Hospital/Franklin_County_Memorial_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Franklin County Memorial Hospital",
+            "generated_at": "2026-12-12T03:50:55.937841+00:00"
+        },
+        {
             "id": "mississippi-memorial_hospital_at_gulfport",
             "name": "Memorial Hospital At Gulfport",
             "state": "Mississippi",
@@ -12341,6 +13405,68 @@
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Nebraska/Brown_County_Hospital/Brown_County_Hospital_Public_Audit_Report.pdf"
         },
         {
+            "id": "nebraska-genoa_community_hospital",
+            "name": "Genoa Community Hospital",
+            "state": "Nebraska",
+            "folder_name": "Genoa_Community_Hospital",
+            "ein": "47-6006197",
+            "mrf_filename": "476006197_genoa-medical-facilities_standardcharges.json",
+            "scanned_rows": 15393,
+            "violations_count": 922,
+            "safety_score": 93.15,
+            "safety_grade": "A",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Genoa_Community_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Nebraska/Genoa_Community_Hospital/Genoa_Community_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Nebraska/Genoa_Community_Hospital/Genoa_Community_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 76,
+                    "code": "0636",
+                    "type": "Compliance Failure",
+                    "detail": "Evenity(romosozumab Aqqg) 210mg/2.34ml Syringe",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Procedure 'Evenity(romosozumab Aqqg) 210mg/2.34ml Syringe' is billed under Revenue Code '0636' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 2373,
+                    "code": "83892X'S3",
+                    "type": "Invalid Code Format",
+                    "detail": "Humanpapillomavirus",
+                    "justification": "Billing code '83892X'S3' does not match standard format rules for type 'CDM'."
+                },
+                {
+                    "row": 2617,
+                    "code": "3232 1",
+                    "type": "Malformed Billing Code (Field Contamination)",
+                    "detail": "Room-emergencylevel2(99282)",
+                    "justification": "Billing code '3232 1' contains concatenated facility, department, or inventory text instead of a discrete code identifier."
+                },
+                {
+                    "row": 2601,
+                    "code": "J7626",
+                    "type": "Missing Drug Unit Fields",
+                    "detail": "Pulmicort 90 Mcg Flexhaler 90 Mcg, 1 Each",
+                    "justification": "Row 2601: This item is coded as a pharmaceutical (NDC/J-code/Rev Code 0250) but both 'drug_unit_of_measurement' and 'drug_type_of_measurement' are blank. CMS requires both fields for drug items. Ref: 45 CFR \u00a7 180.50(c)(2) & CMS Data Dictionary v3.0 Table 2 (Drug Measurement Specifications)."
+                },
+                {
+                    "row": 88,
+                    "code": "0392",
+                    "type": "Compliance Failure",
+                    "detail": "Platelets",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Procedure 'Platelets' is billed under Revenue Code '0392' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Genoa Community Hospital",
+            "generated_at": "2026-12-12T03:51:09.721039+00:00"
+        },
+        {
             "id": "nebraska-nemaha_county_hospital",
             "name": "Nemaha County Hospital",
             "state": "Nebraska",
@@ -12595,6 +13721,74 @@
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/New%20Jersey/Bayshore_Medical_Center/Bayshore_Medical_Center_Public_Audit_Report.pdf"
         },
         {
+            "id": "new jersey-hackensack_meridian_health_carrier_clinic",
+            "name": "Hackensack Meridian Health Carrier Clinic",
+            "state": "New Jersey",
+            "folder_name": "Hackensack_Meridian_Health_Carrier_Clinic",
+            "ein": "N/A",
+            "mrf_filename": "CDM-CarrierClinic.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hackensack_Meridian_Health_Carrier_Clinic_Public_Audit_Report.pdf",
+            "pdf_relative_path": "New Jersey/Hackensack_Meridian_Health_Carrier_Clinic/Hackensack_Meridian_Health_Carrier_Clinic_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/New%20Jersey/Hackensack_Meridian_Health_Carrier_Clinic/Hackensack_Meridian_Health_Carrier_Clinic_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hackensack Meridian Health Carrier Clinic",
+            "generated_at": "2026-12-12T03:51:21.648574+00:00"
+        },
+        {
+            "id": "new jersey-hackensack_university_medical_center",
+            "name": "Hackensack University Medical Center",
+            "state": "New Jersey",
+            "folder_name": "Hackensack_University_Medical_Center",
+            "ein": "N/A",
+            "mrf_filename": "HUMC-Chargemaster-2022-02.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Hackensack_University_Medical_Center_Public_Audit_Report.pdf",
+            "pdf_relative_path": "New Jersey/Hackensack_University_Medical_Center/Hackensack_University_Medical_Center_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/New%20Jersey/Hackensack_University_Medical_Center/Hackensack_University_Medical_Center_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Hackensack University Medical Center",
+            "generated_at": "2026-12-12T03:51:24.924501+00:00"
+        },
+        {
             "id": "new jersey-inspira_medical_center_elmer",
             "name": "Inspira Medical Center Elmer",
             "state": "New Jersey",
@@ -12729,6 +13923,68 @@
             "reference_id": "[MRF Remediation Workpapers] - Covenant Health Hobbs Hospital",
             "generated_at": "2026-11-18T15:18:01.190279+00:00",
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/New%20Mexico/Covenant_Health_Hobbs_Hospital/Covenant_Health_Hobbs_Hospital_Public_Audit_Report.pdf"
+        },
+        {
+            "id": "new mexico-guadalupe_county_hospital",
+            "name": "Guadalupe County Hospital",
+            "state": "New Mexico",
+            "folder_name": "Guadalupe_County_Hospital",
+            "ein": "N/A",
+            "mrf_filename": "Charge+Master+effective+07-01-20.csv",
+            "scanned_rows": 1897,
+            "violations_count": 16,
+            "safety_score": 98.89,
+            "safety_grade": "A+",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Guadalupe_County_Hospital_Public_Audit_Report.pdf",
+            "pdf_relative_path": "New Mexico/Guadalupe_County_Hospital/Guadalupe_County_Hospital_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/New%20Mexico/Guadalupe_County_Hospital/Guadalupe_County_Hospital_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 676,
+                    "code": "0450",
+                    "type": "Compliance Failure",
+                    "detail": "MEDICAL CLEARANCE",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Procedure 'MEDICAL CLEARANCE' is billed under Revenue Code '0450' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Missing Hospital EIN",
+                    "detail": "Machine-readable file preamble is missing required 9-digit Hospital EIN (Employer Identification Number)",
+                    "justification": "45 CFR \u00a7 180.50(d)(5) and 45 CFR \u00a7 180.50(b)(2)(i) require hospital machine-readable files to encode identifiable provider information including Type 2 NPI or 9-digit EIN in the preamble metadata or standard CMS file naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json])."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename 'Charge+Master+effective+07-01-20.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                },
+                {
+                    "row": 1004,
+                    "code": "0391",
+                    "type": "Compliance Failure",
+                    "detail": "BLOOD TRANSFUSION SERVICES",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Procedure 'BLOOD TRANSFUSION SERVICES' is billed under Revenue Code '0391' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                },
+                {
+                    "row": 1072,
+                    "code": "0300",
+                    "type": "Compliance Failure",
+                    "detail": "COVID",
+                    "justification": "Missing Billing Code (CPT/HCPCS): Procedure 'COVID' is billed under Revenue Code '0300' but lacks required national CPT/HCPCS code under 45 CFR \u00a7 180.50(b)(2)(iv)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Guadalupe County Hospital",
+            "generated_at": "2026-12-12T03:51:19.800891+00:00"
         },
         {
             "id": "new york-adirondack_medical_center_-_saranac_lake",
@@ -13830,6 +15086,102 @@
             "reference_id": "[MRF Remediation Workpapers] - Einstein Medical Center MossRehab",
             "generated_at": "2026-10-30T06:59:38.702682+00:00",
             "azure_pdf_url": "https://index.elitedatasolution.net/audits/Pennsylvania/Einstein_Medical_Center_MossRehab/Einstein_Medical_Center_MossRehab_Public_Audit_Report.pdf"
+        },
+        {
+            "id": "pennsylvania-endless_mountains_health_systems",
+            "name": "Endless Mountains Health Systems",
+            "state": "Pennsylvania",
+            "folder_name": "Endless_Mountains_Health_Systems",
+            "ein": "N/A",
+            "mrf_filename": "Chargemaster-Report-2-1-19.xlsx",
+            "scanned_rows": 0,
+            "violations_count": 1,
+            "safety_score": 0.0,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT FORMAT: UNAUTHORIZED FILE TYPE",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Endless_Mountains_Health_Systems_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Pennsylvania/Endless_Mountains_Health_Systems/Endless_Mountains_Health_Systems_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Pennsylvania/Endless_Mountains_Health_Systems/Endless_Mountains_Health_Systems_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": "FILE_LEVEL",
+                    "code": "FORMAT",
+                    "type": "Non-Compliant File Format",
+                    "detail": "Facility published standard charges in unauthorized proprietary format '.xlsx'. Under 45 CFR Section 180.50(c)(2) and CMS CY 2024\u20132026 OPPS Mandates (CMS-1784-F), hospitals are strictly required to publish standard charges in standardized CSV or JSON formats. Proprietary spreadsheet formats (.xlsx, .xls) are prohibited by CMS.",
+                    "justification": "Under 45 CFR Section 180.50(c)(2), hospital standard charges must be published strictly in standardized CSV (.csv) or JSON (.json) schema formats. Publishing in proprietary spreadsheet formats (.xlsx, .xls) violates federal price transparency mandates."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Endless Mountains Health Systems",
+            "generated_at": "2026-12-12T03:48:13.971113+00:00"
+        },
+        {
+            "id": "pennsylvania-fairmount_behavioral_health_system",
+            "name": "Fairmount Behavioral Health System",
+            "state": "Pennsylvania",
+            "folder_name": "Fairmount_Behavioral_Health_System",
+            "ein": "23-3044432",
+            "mrf_filename": "233044432-fairmount-standard_charges.csv",
+            "scanned_rows": 28,
+            "violations_count": 43,
+            "safety_score": 35.38,
+            "safety_grade": "F",
+            "status": "NON_COMPLIANT",
+            "status_badge": "NON-COMPLIANT: DEFECTS DETECTED",
+            "bot_blocking_detected": false,
+            "stealth_bypassed": false,
+            "barrier_type": null,
+            "detected_at": null,
+            "statutory_violation": null,
+            "obstruction_details": null,
+            "pdf_filename": "Fairmount_Behavioral_Health_System_Public_Audit_Report.pdf",
+            "pdf_relative_path": "Pennsylvania/Fairmount_Behavioral_Health_System/Fairmount_Behavioral_Health_System_Public_Audit_Report.pdf",
+            "azure_pdf_url": "https://index.elitedatasolution.net/audits/Pennsylvania/Fairmount_Behavioral_Health_System/Fairmount_Behavioral_Health_System_Public_Audit_Report.pdf",
+            "sample_defects": [
+                {
+                    "row": 0,
+                    "code": "FILE_LEVEL",
+                    "type": "Schema Error",
+                    "detail": "Invalid File Structure",
+                    "justification": "Missing critical columns: description. File cannot be audited."
+                },
+                {
+                    "row": 3,
+                    "code": "0",
+                    "type": "Compliance Failure",
+                    "detail": "Clinical Procedure",
+                    "justification": "Price listed as $0.00. CMS requires actual established standard charges under 45 CFR \u00a7 180.50."
+                },
+                {
+                    "row": 15,
+                    "code": "35",
+                    "type": "Invalid Code Format",
+                    "detail": "Clinical Procedure",
+                    "justification": "Billing code '35' does not match standard format rules for type 'CPT'."
+                },
+                {
+                    "row": 11,
+                    "code": "0124",
+                    "type": "Invalid Methodology",
+                    "detail": "Clinical Procedure",
+                    "justification": "Invalid methodology '% of Medicare PPS'. Must be: case rate, fee schedule, percent of total billed charges, per diem, or other."
+                },
+                {
+                    "row": -1,
+                    "code": "N/A",
+                    "type": "Compliance",
+                    "detail": "Invalid CMS Naming Convention",
+                    "justification": "Filename '233044432-fairmount-standard_charges.csv' does not follow CMS mandatory naming syntax (<EIN>_<hospital-name>_standardcharges.[csv|json]) per 45 CFR \u00a7 180.50(d)(5). Dynamic endpoint exports omitting Content-Disposition headers represent a procedural server configuration defect under 45 CFR \u00a7 180.50(d)(5)."
+                }
+            ],
+            "reference_id": "[MRF Remediation Workpapers] - Fairmount Behavioral Health System",
+            "generated_at": "2026-12-12T03:48:16.795854+00:00"
         },
         {
             "id": "pennsylvania-forbes_hospital",

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://index.elitedatasolution.net/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -2011,6 +2011,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Bayonet+Point+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Bayonet_Point_Hospital/Hca_Florida_Bayonet_Point_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Blake+Hospital</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -2019,6 +2031,18 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Blake_Hospital/Hca_Florida_Blake_Hospital_Public_Audit_Report.pdf</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Capital+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Capital_Hospital/Hca_Florida_Capital_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2035,6 +2059,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Englewood+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Englewood_Hospital/Hca_Florida_Englewood_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Fawcett+Hospital</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -2043,6 +2079,30 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Fawcett_Hospital/Hca_Florida_Fawcett_Hospital_Public_Audit_Report.pdf</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Fort+Walton-destin+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Fort_Walton-destin_Hospital/Hca_Florida_Fort_Walton-destin_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Gulf+Coast+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Gulf_Coast_Hospital/Hca_Florida_Gulf_Coast_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2103,6 +2163,18 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Lake_Monroe_Hospital/Hca_Florida_Lake_Monroe_Hospital_Public_Audit_Report.pdf</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hca+Florida+Largo+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Florida/Hca_Florida_Largo_Hospital/Hca_Florida_Largo_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2347,6 +2419,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Fairview+Park+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Georgia/Fairview_Park_Hospital/Fairview_Park_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Grady+Memorial+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Georgia/Grady_Memorial_Hospital/Grady_Memorial_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Greenleaf+Center</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Georgia/Greenleaf_Center/Greenleaf_Center_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Sgmc+Berrien+Campus</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -2443,6 +2551,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Hammond+Henry+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Illinois/Hammond_Henry_Hospital/Hammond_Henry_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Northwestern+Medicine+Mchenry+Hospital</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -2515,6 +2635,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Ellinwood+District+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Kansas/Ellinwood_District_Hospital/Ellinwood_District_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Gove+County+Medical+Center</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Kansas/Gove_County_Medical_Center/Gove_County_Medical_Center_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Arh+Our+Lady+Of+The+Way</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -2535,6 +2679,54 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/Kentucky/Barbourville_Arh_Hospital/Barbourville_Arh_Hospital_Public_Audit_Report.pdf</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Frankfort+Regional+Medical+Center</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Kentucky/Frankfort_Regional_Medical_Center/Frankfort_Regional_Medical_Center_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Gateway+Rehabilitation+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Kentucky/Gateway_Rehabilitation_Hospital/Gateway_Rehabilitation_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Harlan+Arh+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Kentucky/Harlan_Arh_Hospital/Harlan_Arh_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hazard+Arh+Regional+Medical+Center</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Kentucky/Hazard_Arh_Regional_Medical_Center/Hazard_Arh_Regional_Medical_Center_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2631,6 +2823,18 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/Louisiana/Clearsky_Rehabilitation_Hospital_Of_Rosepine_Llc/Clearsky_Rehabilitation_Hospital_Of_Rosepine_Llc_Public_Audit_Report.pdf</loc>
     <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hardtner+Medical+Center</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Louisiana/Hardtner_Medical_Center/Hardtner_Medical_Center_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2995,6 +3199,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Field+Health+System</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Mississippi/Field_Health_System/Field_Health_System_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Franklin+County+Memorial+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Mississippi/Franklin_County_Memorial_Hospital/Franklin_County_Memorial_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Memorial+Hospital+At+Gulfport</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -3115,6 +3343,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Genoa+Community+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Nebraska/Genoa_Community_Hospital/Genoa_Community_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Nemaha+County+Hospital</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -3175,6 +3415,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://index.elitedatasolution.net/?search=Hackensack+Meridian+Health+Carrier+Clinic</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/New%20Jersey/Hackensack_Meridian_Health_Carrier_Clinic/Hackensack_Meridian_Health_Carrier_Clinic_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Hackensack+University+Medical+Center</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/New%20Jersey/Hackensack_University_Medical_Center/Hackensack_University_Medical_Center_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://index.elitedatasolution.net/?search=Inspira+Medical+Center+Elmer</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -3219,6 +3483,18 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/New%20Mexico/Covenant_Health_Hobbs_Hospital/Covenant_Health_Hobbs_Hospital_Public_Audit_Report.pdf</loc>
     <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Guadalupe+County+Hospital</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/New%20Mexico/Guadalupe_County_Hospital/Guadalupe_County_Hospital_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3531,6 +3807,30 @@
   <url>
     <loc>https://index.elitedatasolution.net/audits/Pennsylvania/Einstein_Medical_Center_MossRehab/Einstein_Medical_Center_MossRehab_Public_Audit_Report.pdf</loc>
     <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Endless+Mountains+Health+Systems</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Pennsylvania/Endless_Mountains_Health_Systems/Endless_Mountains_Health_Systems_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/?search=Fairmount+Behavioral+Health+System</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://index.elitedatasolution.net/audits/Pennsylvania/Fairmount_Behavioral_Health_System/Fairmount_Behavioral_Health_System_Public_Audit_Report.pdf</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
