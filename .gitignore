@@ -9,6 +9,8 @@ rendered_pages/
 *.csv
 *.json
 !manifest.json
+# Host new Batch 13+ audit PDFs exclusively on Azure (keep existing tracked Batch 1-12 PDFs intact)
+*.pdf
 *.zip
 *.gz
 *.tar
