@@ -3,9 +3,9 @@
 
 **Regulatory Auditor:** Sentinel Auditor (Sentinel Tayf 8000)  
 **National Milestone:** Mission to audit all 8,000 licensed US hospitals by the end of 2027  
-**Current Production Ingestion:** 350 Facilities across 34 States (10,797,941 Charge Records · 10,008,890 Statutory Defects)  
+**Current Production Ingestion:** 400 Facilities across 35 States (11,741,790 Charge Records · 10,515,114 Statutory Defects)  
 **Governing Federal Standard:** CMS Hospital Price Transparency Mandate (45 CFR Part 180)  
-**Last Index Compilation:** `2026-12-12T03:53:19.741001+00:00`  
+**Last Index Compilation:** `2026-12-20T04:52:42.379203+00:00`  
 **Independent Workpaper Custody:** Elite Data Solution (`audit@elitedatasolution.net`)  
 **Live Public Directory & Portal:** [https://index.elitedatasolution.net](https://index.elitedatasolution.net) · [Legacy Portal Mirror](https://www.elitedatasolution.net/hospital-price-transparency-index)
 
@@ -15,12 +15,12 @@
 
 | Regulatory Inspection Metric | Aggregate Volume | Statutory Audit Context |
 | :--- | :--- | :--- |
-| **Total Facilities Audited** | **350** | Total hospital Machine-Readable File (MRF) endpoints ingested |
+| **Total Facilities Audited** | **400** | Total hospital Machine-Readable File (MRF) endpoints ingested |
 | **100% Compliant Facilities** | **0** | Standard charge files verifying 100% data completeness with zero detected defects |
-| **Non-Compliant Facilities** | **347** | Files exhibiting structural syntax, schema, pricing, or CMS rule non-compliance |
+| **Non-Compliant Facilities** | **397** | Files exhibiting structural syntax, schema, pricing, or CMS rule non-compliance |
 | **Statutorily Obstructed Facilities** | **3** | Facilities deploying automated bot blockers / WAF walls in violation of 45 CFR § 180.50 |
-| **Total Chargemaster Rows Scanned** | **10,797,941** | Total individual standard charge records algorithmically inspected |
-| **Total Compliance Defects Cataloged** | **10,008,890** | Total statutory infractions isolated and documented across workpapers |
+| **Total Chargemaster Rows Scanned** | **11,741,790** | Total individual standard charge records algorithmically inspected |
+| **Total Compliance Defects Cataloged** | **10,515,114** | Total statutory infractions isolated and documented across workpapers |
 
 ---
 
@@ -80,6 +80,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Honor Health Deer Valley Medical Center** | Arizona | 97.9% | **A+** | 312,795 | 5,898 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honor-health-deer-valley-medical-center) |
 | **Honorhealth Scottsdale Osborn Medical Center** | Arizona | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honorhealth-scottsdale-osborn-medical-center) |
 | **Honorhealth Sonoran Crossing Medical Center** | Arizona | 59.0% | **F** | 290,636 | 195,209 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honorhealth-sonoran-crossing-medical-center) |
+| **Medical Behavioral Hospital Of Northern Arizona, L** | Arizona | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/medical-behavioral-hospital-of-northern-arizona-l) |
 | **Mt. Graham Regional Medical Center** | Arizona | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/mt-graham-regional-medical-center) |
 | **Oasis Behavioral Health Hospital** | Arizona | 48.4% | **F** | 43 | 53 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/oasis-behavioral-health-hospital) |
 | **Sonora Behavioral Health Hospital** | Arizona | 56.2% | **F** | 83 | 93 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/sonora-behavioral-health-hospital) |
@@ -200,6 +201,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Hca Florida Aventura Hospital** | Florida | 51.7% | **F** | 29,928 | 25,745 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-aventura-hospital) |
 | **Hca Florida Bayonet Point Hospital** | Florida | 54.7% | **F** | 53,261 | 46,084 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-bayonet-point-hospital) |
 | **Hca Florida Blake Hospital** | Florida | 54.5% | **F** | 74,649 | 64,625 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-blake-hospital) |
+| **Hca Florida Brandon Hospital** | Florida | 38.7% | **F** | 71,663 | 61,591 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-brandon-hospital) |
 | **Hca Florida Capital Hospital** | Florida | 54.0% | **F** | 27,358 | 23,237 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-capital-hospital) |
 | **Hca Florida Citrus Hospital** | Florida | 59.0% | **F** | 25,611 | 15,229 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-citrus-hospital) |
 | **Hca Florida Englewood Hospital** | Florida | 54.4% | **F** | 48,736 | 41,855 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-englewood-hospital) |
@@ -218,15 +220,28 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Hca Florida North Florida Hospital** | Florida | 53.7% | **F** | 40,991 | 35,613 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-north-florida-hospital) |
 | **Hca Florida Northside Hospital** | Florida | 53.7% | **F** | 60,331 | 51,368 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-northside-hospital) |
 | **Hca Florida Northwest Hospital** | Florida | 52.8% | **F** | 22,150 | 18,356 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-northwest-hospital) |
+| **Hca Florida Oak Hill Hospital** | Florida | 39.5% | **F** | 64,473 | 55,819 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-oak-hill-hospital) |
 | **Hca Florida Ocala Hospital** | Florida | 54.0% | **F** | 31,790 | 27,600 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-ocala-hospital) |
+| **Hca Florida Orange Park Hospital** | Florida | 39.2% | **F** | 35,457 | 30,907 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-orange-park-hospital) |
 | **Hca Florida Osceola Hospital** | Florida | 54.3% | **F** | 42,144 | 34,410 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-osceola-hospital) |
+| **Hca Florida Palms West Hospital** | Florida | 38.7% | **F** | 27,736 | 23,819 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-palms-west-hospital) |
 | **Hca Florida Pasadena Hospital** | Florida | 53.8% | **F** | 19,485 | 15,924 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-pasadena-hospital) |
+| **Hca Florida Poinciana Hospital** | Florida | 40.8% | **F** | 80,381 | 67,722 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-poinciana-hospital) |
+| **Hca Florida Putnam Hospital** | Florida | 40.0% | **F** | 8,967 | 7,743 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-putnam-hospital) |
+| **Hca Florida Raulerson Hospital** | Florida | 40.2% | **F** | 9,384 | 7,651 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-raulerson-hospital) |
 | **Hca Florida Sarasota Doctors Hospital** | Florida | 54.2% | **F** | 66,697 | 57,928 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-sarasota-doctors-hospital) |
+| **Hca Florida South Shore Hospital** | Florida | 39.5% | **F** | 52,890 | 45,618 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-south-shore-hospital) |
 | **Hca Florida South Tampa Hospital** | Florida | 53.1% | **F** | 21,013 | 17,322 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-south-tampa-hospital) |
+| **Hca Florida St Lucie Hospital** | Florida | 39.6% | **F** | 29,881 | 26,028 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-st-lucie-hospital) |
 | **Hca Florida St Petersburg Hospital** | Florida | 54.3% | **F** | 52,125 | 44,061 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-st-petersburg-hospital) |
 | **Hca Florida Trinity Hospital** | Florida | 54.3% | **F** | 62,154 | 53,453 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-trinity-hospital) |
 | **Hca Florida Twin Cities Hospital** | Florida | 53.6% | **F** | 9,508 | 7,878 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-twin-cities-hospital) |
+| **Hca Florida University Hospital** | Florida | 38.9% | **F** | 14,122 | 11,262 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-university-hospital) |
+| **Hca Florida West Hospital** | Florida | 39.5% | **F** | 26,980 | 22,937 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-west-hospital) |
+| **Hca Florida Westside Hospital** | Florida | 37.5% | **F** | 29,769 | 25,191 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-westside-hospital) |
+| **Hca Florida Woodmont Hospital** | Florida | 39.5% | **F** | 15,748 | 13,149 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-woodmont-hospital) |
 | **Jackson Memorial Hospital** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/jackson-memorial-hospital) |
+| **Lakewood Ranch Medical Center** | Florida | 88.2% | **B+** | 159,477 | 16,534 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/lakewood-ranch-medical-center) |
 | **Memorial Regional Hospital** | Florida | 59.0% | **F** | 104,360 | 52,147 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-regional-hospital) |
 | **Mount Sinai Medical Center** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/mount-sinai-medical-center) |
 | **Appling Hospital** | Georgia | 59.0% | **F** | 318 | 323 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/appling-hospital) |
@@ -239,6 +254,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Wellstar Douglas Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-douglas-hospital) |
 | **Wellstar Kennestone Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-kennestone-hospital) |
 | **Wellstar Spalding Regional Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-spalding-regional-hospital) |
+| **Kula Hospital** | Hawaii | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/hawaii/kula-hospital) |
 | **Eastern Idaho Regional Medical Center** | Idaho | 30.9% | **F** | 233,200 | 401,769 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/eastern-idaho-regional-medical-center) |
 | **Mountain View Hospital** | Idaho | 52.6% | **F** | 34,036 | 28,314 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/mountain-view-hospital) |
 | **Community First Medical Center** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/community-first-medical-center) |
@@ -249,15 +265,22 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Burgess Health Center** | Iowa | 59.0% | **F** | 1,410 | 1,412 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/burgess-health-center) |
 | **Guttenberg Municipal Hospital** | Iowa | 98.6% | **A+** | 6,123 | 146 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/guttenberg-municipal-hospital) |
 | **Lucas County Health Center** | Iowa | 95.9% | **A** | 1,254 | 153 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/lucas-county-health-center) |
+| **Mahaska Health Partnership** | Iowa | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/mahaska-health-partnership) |
 | **Wayne County Hospital** | Iowa | 98.7% | **A+** | 1,108 | 12 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/wayne-county-hospital) |
 | **Ellinwood District Hospital** | Kansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/ellinwood-district-hospital) |
 | **Gove County Medical Center** | Kansas | 83.2% | **B** | 4,492 | 696 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/gove-county-medical-center) |
+| **Hutchinson Regional Medical Center Inc** | Kansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/hutchinson-regional-medical-center-inc) |
+| **Kansas City Orthopaedic Institute** | Kansas | 59.0% | **F** | 15,348 | 3,045 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-city-orthopaedic-institute) |
+| **Kansas Spine & Specialty Hospital, Llc** | Kansas | 82.6% | **B-** | 13,156 | 231 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
+| **Kansas Surgery & Recovery Center** | Kansas | 56.0% | **F** | 1,320 | 1,272 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-surgery-recovery-center) |
+| **Kearny County Hospital** | Kansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kearny-county-hospital) |
 | **Arh Our Lady Of The Way** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/arh-our-lady-of-the-way) |
 | **Barbourville Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/barbourville-arh-hospital) |
 | **Frankfort Regional Medical Center** | Kentucky | 52.9% | **F** | 23,195 | 19,304 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/frankfort-regional-medical-center) |
 | **Gateway Rehabilitation Hospital** | Kentucky | 56.3% | **F** | 8,083 | 5,948 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/gateway-rehabilitation-hospital) |
 | **Harlan Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/harlan-arh-hospital) |
 | **Hazard Arh Regional Medical Center** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/hazard-arh-regional-medical-center) |
+| **Highlands Arh Regional Medical Center** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/highlands-arh-regional-medical-center) |
 | **Tug Valley Arh Regional Medical Center** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/tug-valley-arh-regional-medical-center) |
 | **Apollo Behavioral Health Hospital, L L C** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
 | **Avoyelles Hospital** | Louisiana | 100.0% | **A+** | 29,999 | 12 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/avoyelles-hospital) |
@@ -267,7 +290,11 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Christus Dubuis Hospital Of Alexandria** | Louisiana | 52.1% | **F** | 9,764 | 9,823 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/christus-dubuis-hospital-of-alexandria) |
 | **Clearsky Rehabilitation Hospital Of Rosepine, Llc** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/clearsky-rehabilitation-hospital-of-rosepine-llc) |
 | **Hardtner Medical Center** | Louisiana | 90.9% | **A-** | 5,113 | 379 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/hardtner-medical-center) |
+| **Hood Memorial Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/hood-memorial-hospital) |
 | **Leesville Rehabilitation Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/leesville-rehabilitation-hospital) |
+| **Louisiana Extended Care Hospital Of Lafayette** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-lafayette) |
+| **Louisiana Extended Care Hospital Of Natchitoches** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-natchitoches) |
+| **Louisiana Extended Care Hospital Of West Monroe** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-west-monroe) |
 | **Pointe Coupee General Hospital** | Louisiana | 59.0% | **F** | 4,027 | 4,079 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/pointe-coupee-general-hospital) |
 | **St Landry Extended Care Hospital** | Louisiana | 59.0% | **F** | 66,194 | 50,504 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/st-landry-extended-care-hospital) |
 | **Sterling Surgical Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sterling-surgical-hospital) |
@@ -285,24 +312,41 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **TidalHealth Nanticoke** | Maryland | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/tidalhealth-nanticoke) |
 | **TidalHealth Peninsula Regional** | Maryland | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/tidalhealth-peninsula-regional) |
 | **Boston Medical Center - Transplant Center** | Massachusetts | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/boston-medical-center-transplant-center) |
+| **Health Alliance - Clinton Hospital** | Massachusetts | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/health-alliance-clinton-hospital) |
+| **Hebrew Rehabilitation Center** | Massachusetts | 33.3% | **F** | 18,300 | 28,468 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
 | **Aspirus Ironwood Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ironwood-hospital) |
 | **Aspirus Keweenaw Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-keweenaw-hospital) |
 | **Aspirus Ontonagon Hospital, Inc** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ontonagon-hospital-inc) |
 | **Baraga County Memorial Hospital** | Michigan | 59.0% | **F** | 3,583 | 3,366 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/baraga-county-memorial-hospital) |
 | **Bca Stonecrest Center** | Michigan | 35.3% | **F** | 18 | 29 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/bca-stonecrest-center) |
 | **Edward W Sparrow Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/edward-w-sparrow-hospital) |
+| **Healthsource Saginaw** | Michigan | 59.0% | **F** | 1,004 | 22 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/healthsource-saginaw) |
+| **Henry Ford Allegiance Specialty Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-allegiance-specialty-hospital) |
+| **Henry Ford Health Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-hospital) |
+| **Henry Ford Health Kingswood Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-kingswood-hospital) |
+| **Henry Ford Health Macomb Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-macomb-hospital) |
+| **Henry Ford Health West Bloomfield Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-west-bloomfield-hospital) |
+| **Henry Ford Health Wyandotte Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-wyandotte-hospital) |
+| **Insight Surgical Hospital** | Michigan | 59.0% | **F** | 348 | 73 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/insight-surgical-hospital) |
+| **Karmanos Cancer Center** | Michigan | 59.0% | **F** | 17,413 | 9,921 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/karmanos-cancer-center) |
 | **Sparrow Carson Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-carson-hospital) |
 | **Cook Hospital** | Minnesota | 59.0% | **F** | 1,859 | 1,858 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/cook-hospital) |
+| **Johnson Memorial Hospital** | Minnesota | 59.0% | **F** | 3,129 | 2,864 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/johnson-memorial-hospital) |
+| **Lake Region Healthcare Corporation** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lake-region-healthcare-corporation) |
+| **Lakeview Memorial Hospital** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lakeview-memorial-hospital) |
 | **Olivia Hospital & Clinic** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/olivia-hospital-clinic) |
 | **Choctaw Regional Medical Center** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
 | **Covington County Hospital Cah** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
 | **Doctors Hosp-** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/doctors-hosp) |
 | **Field Health System** | Mississippi | 59.0% | **F** | 6,441 | 3,073 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/field-health-system) |
 | **Franklin County Memorial Hospital** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/franklin-county-memorial-hospital) |
+| **Magee General Hospital** | Mississippi | 79.4% | **C+** | 4,847 | 206 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
 | **Memorial Hospital At Gulfport** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/memorial-hospital-at-gulfport) |
 | **Belton Regional Medical Center** | Missouri | 30.0% | **F** | 279,207 | 515,118 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/belton-regional-medical-center) |
 | **Centerpoint Medical Center** | Missouri | 30.6% | **F** | 279,413 | 493,403 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/centerpoint-medical-center) |
 | **Excelsior Springs Hospital** | Missouri | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/excelsior-springs-hospital) |
+| **Lafayette Regional Health Center** | Missouri | 42.4% | **F** | 5,610 | 4,716 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/lafayette-regional-health-center) |
+| **Lakeland Behavioral Health System** | Missouri | 59.0% | **F** | 19,194 | 20,230 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/lakeland-behavioral-health-system) |
 | **Beartooth Billings Clinic** | Montana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/montana/beartooth-billings-clinic) |
 | **Big Horn Hospital** | Montana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/montana/big-horn-hospital) |
 | **Clark Fork Valley Hospital** | Montana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/montana/clark-fork-valley-hospital) |
@@ -312,19 +356,23 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Genoa Community Hospital** | Nebraska | 93.2% | **A** | 15,393 | 922 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/genoa-community-hospital) |
 | **Nemaha County Hospital** | Nebraska | 90.7% | **A-** | 3,135 | 301 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/nemaha-county-hospital) |
 | **Desert Springs Hospital** | Nevada | 58.5% | **F** | 103,196 | 112,674 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/desert-springs-hospital) |
+| **Henderson Hospital** | Nevada | 91.3% | **A-** | 210,460 | 15,598 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/henderson-hospital) |
+| **Horizon Specialty Hospital** | Nevada | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/horizon-specialty-hospital) |
 | **Valley Hospital Medical Center** | Nevada | 91.9% | **A-** | 78,803 | 5,518 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/valley-hospital-medical-center) |
 | **Upper Connecticut Valley Hospital** | New Hampshire | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-hampshire/upper-connecticut-valley-hospital) |
 | **Bayshore Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/bayshore-medical-center) |
+| **Cooper University Hospital** | New Jersey | 56.5% | **F** | 1,455,181 | 2,945,271 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/cooper-university-hospital) |
 | **Hackensack Meridian Health Carrier Clinic** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/hackensack-meridian-health-carrier-clinic) |
 | **Hackensack University Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/hackensack-university-medical-center) |
 | **Inspira Medical Center Elmer** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-elmer) |
 | **Inspira Medical center Vineland** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-vineland) |
 | **Inspira Medical Center Woodbury** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-woodbury) |
+| **Jfk University Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/jfk-university-medical-center) |
 | **Covenant Health Hobbs Hospital** | New Mexico | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/covenant-health-hobbs-hospital) |
 | **Guadalupe County Hospital** | New Mexico | 98.9% | **A+** | 1,897 | 16 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
 | **Adirondack Medical Center - Saranac Lake** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/adirondack-medical-center-saranac-lake) |
-| **Brooke Glen Behavioral Hospital** | Pennsylvania | 99.0% | **A+** | 561 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/brooke-glen-behavioral-hospital) |
 | **Calvary Hospital Inc** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/calvary-hospital-inc) |
+| **Maimonides Medical Center** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/maimonides-medical-center) |
 | **Westfield Memorial Hospital** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/westfield-memorial-hospital) |
 | **Adena Fayette Medical Center** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/adena-fayette-medical-center) |
 | **Berger Hospital** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/berger-hospital) |
@@ -338,12 +386,12 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Armstrong Center for Medicine and Health** | Pennsylvania | 84.6% | **B** | 6,693 | 943 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/armstrong-center-for-medicine-and-health) |
 | **Belmont Behavioral Health System** | Pennsylvania | 59.0% | **F** | 58 | 33 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/belmont-behavioral-health-system) |
 | **Berwick Hospital Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/berwick-hospital-center) |
+| **Brooke Glen Behavioral Hospital** | Pennsylvania | 99.0% | **A+** | 561 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/brooke-glen-behavioral-hospital) |
 | **Canonsburg Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/canonsburg-hospital) |
 | **Chan Soon-Shiong Medical Center at Windber** | Pennsylvania | 57.9% | **F** | 373,739 | 833,030 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/chan-soon-shiong-medical-center-at-windber) |
 | **Children's Home of Pittsburgh** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/children-s-home-of-pittsburgh) |
 | **Children's Hospital of Philadelphia** | Pennsylvania | 91.6% | **A-** | 300,782 | 39,162 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/children-s-hospital-of-philadelphia) |
 | **Clarion Psychiatric Center** | Pennsylvania | 40.8% | **F** | 11 | 19 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/clarion-psychiatric-center) |
-| **Cooper University Hospital** | New Jersey | 56.5% | **F** | 1,455,181 | 2,945,271 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/cooper-university-hospital) |
 | **Crozer-Chester Medical Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/crozer-chester-medical-center) |
 | **Delaware County Memorial Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/delaware-county-memorial-hospital) |
 | **Einstein Medical Center Montgomery** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/einstein-medical-center-montgomery) |
@@ -357,7 +405,9 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Heritage Valley Sewickley Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/heritage-valley-sewickley-hospital) |
 | **Holy Redeemer Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/holy-redeemer-hospital) |
 | **Indiana Regional Medical Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/indiana-regional-medical-center) |
+| **Jeanes Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/jeanes-hospital) |
 | **Jefferson Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/jefferson-hospital) |
+| **Malvern Behavioral Health** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/malvern-behavioral-health) |
 | **Meadows Psychiatric Center** | Pennsylvania | 31.3% | **F** | 6 | 14 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/meadows-psychiatric-center) |
 | **Milton S Hershey Medical Center Transplant Center** | Pennsylvania | 53.3% | **F** | 80,474 | 60,550 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/milton-s-hershey-medical-center-transplant-center) |
 | **OSS Health** | Pennsylvania | 48.9% | **F** | 5,645 | 5,904 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/oss-health) |
@@ -380,7 +430,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Wills Eye Hospital** | Pennsylvania | 59.0% | **F** | 594 | 606 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wills-eye-hospital) |
 | **Aiken Regional Medical Center** | South Carolina | 79.4% | **C+** | 94,432 | 35,584 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-carolina/aiken-regional-medical-center) |
 | **Clay County Memorial Hospital** | Texas | 99.6% | **A+** | 11,200 | 129 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/clay-county-memorial-hospital) |
-| **Medical Behavioral Hospital Of Northern Arizona, L** | Arizona | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/medical-behavioral-hospital-of-northern-arizona-l) |
+| **Lamb Healthcare Center** | Texas | 59.0% | **F** | 6,792 | 3,584 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/lamb-healthcare-center) |
 
 ---
 
@@ -395,13 +445,13 @@ and complete data integrity with zero detected compliance anomalies:
 
 ---
 
-## 🔬 CoLint Workbench (Institutional Access)
+## 🔬 CoLint Workbench (Institutional Beta Access)
 
-Healthcare systems, hospital CFOs, and healthcare consulting/CPA alliances can access **CoLint Workbench**—our institutional diagnostic cloud workspace engineered for live machine-readable file (MRF) auditing, CMS schema validation, and revenue yield leakage analytics.
+Healthcare systems, hospital CFOs, and healthcare consulting/CPA alliances can request pilot access to the **CoLint Workbench**—our institutional diagnostic cloud workspace engineered for live machine-readable file (MRF) auditing, CMS schema validation, and revenue yield leakage analytics.
 
 * 🌐 **Live Workbench Portal:** [workbench.elitedatasolution.net](https://workbench.elitedatasolution.net)
-* 📋 **Platform Capabilities:** Pre-publication chargemaster schema verification, 45 CFR § 180 diagnostic gap analysis, and line-by-line error ledger generation for database engineering review.
-* 🚀 **Launch CoLint Workbench:** [Access Live Workspace](https://workbench.elitedatasolution.net) or explore [Elite Data Solution](https://www.elitedatasolution.net/).
+* 📋 **Pilot Capabilities:** Pre-publication chargemaster schema verification, 45 CFR § 180 diagnostic gap analysis, and line-by-line error ledger generation for database engineering review.
+* 🚀 **Request Institutional Beta Access:** [Apply for Pilot Access](https://www.elitedatasolution.net/#apply) or authenticate at [CoLint Workbench Gateway](https://workbench.elitedatasolution.net).
 
 ---
 
@@ -428,7 +478,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 ---
 
 <details>
-<summary><b>🔍 Expandable Directory: Machine-Readable Files (MRF) & Federal EIN Index (350 Facilities)</b></summary>
+<summary><b>🔍 Expandable Directory: Machine-Readable Files (MRF) & Federal EIN Index (400 Facilities)</b></summary>
 
 | State | Facility Legal Name | Federal EIN | Published MRF Filename | Interactive Audit URL |
 | :--- | :--- | :--- | :--- | :--- |
@@ -602,6 +652,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Florida | Hca Florida Aventura Hospital | 75-2379007 | `752379007_hca-florida-aventura-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-aventura-hospital) |
 | Florida | Hca Florida Bayonet Point Hospital | 62-1113740 | `62-1113740_hca-florida-bayonet-point-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-bayonet-point-hospital) |
 | Florida | Hca Florida Blake Hospital | N/A | `37523777cbd24b4cab8d3cebd56f435b` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-blake-hospital) |
+| Florida | Hca Florida Brandon Hospital | 61-0947837 | `610947837_hca-florida-brandon-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-brandon-hospital) |
 | Florida | Hca Florida Capital Hospital | 62-1091430 | `621091430_hca-florida-capital-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-capital-hospital) |
 | Florida | Hca Florida Citrus Hospital | 47-1455535 | `471455535_hca-florida-citrus-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-citrus-hospital) |
 | Florida | Hca Florida Englewood Hospital | 35-1611050 | `351611050_hca-florida-englewood-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-englewood-hospital) |
@@ -620,15 +671,28 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Florida | Hca Florida North Florida Hospital | 61-1269294 | `61-1269294_hca-florida-north-florida-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-north-florida-hospital) |
 | Florida | Hca Florida Northside Hospital | N/A | `4d1df53db98440c9805fe2984a700913` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-northside-hospital) |
 | Florida | Hca Florida Northwest Hospital | 61-1259843 | `611259843_hca-florida-northwest-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-northwest-hospital) |
+| Florida | Hca Florida Oak Hill Hospital | 62-1113740 | `62-1113740_hca-florida-oak-hill-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-oak-hill-hospital) |
 | Florida | Hca Florida Ocala Hospital | 59-1479652 | `59-1479652_hca-florida-ocala-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-ocala-hospital) |
+| Florida | Hca Florida Orange Park Hospital | 61-1269295 | `61-1269295_orange-park-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-orange-park-hospital) |
 | Florida | Hca Florida Osceola Hospital | 61-1257509 | `61-1257509_hca-florida-osceola-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-osceola-hospital) |
+| Florida | Hca Florida Palms West Hospital | 62-1694178 | `621694178_hca-florida-palms-west-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-palms-west-hospital) |
 | Florida | Hca Florida Pasadena Hospital | 80-0935610 | `80-0935610_hca-florida-pasadena-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-pasadena-hospital) |
+| Florida | Hca Florida Poinciana Hospital | 90-0811360 | `90-0811360_hca-florida-poinciana-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-poinciana-hospital) |
+| Florida | Hca Florida Putnam Hospital | 47-2762362 | `47-2762362_hca-florida-putnam-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-putnam-hospital) |
+| Florida | Hca Florida Raulerson Hospital | 59-1833934 | `59-1833934_hca-florida-raulerson-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-raulerson-hospital) |
 | Florida | Hca Florida Sarasota Doctors Hospital | 61-1258724 | `611258724_hca-florida-sarasota-doctors-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-sarasota-doctors-hospital) |
+| Florida | Hca Florida South Shore Hospital | 59-2822337 | `59-2822337_hca-florida-south-shore-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-south-shore-hospital) |
 | Florida | Hca Florida South Tampa Hospital | 36-4764806 | `364764806_hca-florida-south-tampa-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-south-tampa-hospital) |
+| Florida | Hca Florida St Lucie Hospital | 62-1113740 | `62-1113740_hca-florida-st-lucie-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-st-lucie-hospital) |
 | Florida | Hca Florida St Petersburg Hospital | 59-1174716 | `591174716_hca-florida-st-petersburg-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-st-petersburg-hospital) |
 | Florida | Hca Florida Trinity Hospital | 59-2047041 | `59-2047041_medical-center-of-trinity_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-trinity-hospital) |
 | Florida | Hca Florida Twin Cities Hospital | 59-1836808 | `59-1836808_hca-florida-twin-cities-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-twin-cities-hospital) |
+| Florida | Hca Florida University Hospital | 32-0583104 | `32-0583104_hca-florida-university-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-university-hospital) |
+| Florida | Hca Florida West Hospital | 59-1525468 | `59-1525468_hca-florida-west-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-west-hospital) |
+| Florida | Hca Florida Westside Hospital | 75-2482249 | `75-2482249_hca-florida-westside-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-westside-hospital) |
+| Florida | Hca Florida Woodmont Hospital | 65-0566885 | `65-0566885_hca-florida-woodmont-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-woodmont-hospital) |
 | Florida | Jackson Memorial Hospital | N/A | `Jackson Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/jackson-memorial-hospital) |
+| Florida | Lakewood Ranch Medical Center | 73-1666433 | `731666433_lakewood-ranch-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/lakewood-ranch-medical-center) |
 | Florida | Memorial Regional Hospital | 59-6014973 | `596014973_Memorial_Regional_Hospital_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-regional-hospital) |
 | Florida | Mount Sinai Medical Center | N/A | `Mount Sinai Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/mount-sinai-medical-center) |
 | Georgia | Appling Hospital | 58-6002659 | `586002659_ApplingHealthcare_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/appling-hospital) |
@@ -641,6 +705,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Georgia | Wellstar Douglas Hospital | 58-2026750 | `58-2026750_wellstar-douglas-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-douglas-hospital) |
 | Georgia | Wellstar Kennestone Hospital | 58-2032904 | `58-2032904_wellstar-kennestone-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-kennestone-hospital) |
 | Georgia | Wellstar Spalding Regional Hospital | 81-0864789 | `81-0864789_wellstar-spalding-regional-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-spalding-regional-hospital) |
+| Hawaii | Kula Hospital | 81-1559375 | `Kula Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/hawaii/kula-hospital) |
 | Idaho | Eastern Idaho Regional Medical Center | 82-0436622 | `82-0436622_eastern-idaho-rmc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/idaho/eastern-idaho-regional-medical-center) |
 | Idaho | Mountain View Hospital | 82-0516012 | `82-0516012_mountainviewhospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/idaho/mountain-view-hospital) |
 | Illinois | Community First Medical Center | N/A | `CFMC-MS-DRG-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/community-first-medical-center) |
@@ -651,15 +716,22 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Iowa | Burgess Health Center | 42-0859940 | `420859940_BurgessHealthCenter_service_charges-1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/burgess-health-center) |
 | Iowa | Guttenberg Municipal Hospital | 42-6038728 | `426038728_Guttenberg-Municipal-Hospital_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/guttenberg-municipal-hospital) |
 | Iowa | Lucas County Health Center | N/A | `LCHC-CSV-File-01042022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/lucas-county-health-center) |
+| Iowa | Mahaska Health Partnership | N/A | `Mahaska Health Partnership.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/mahaska-health-partnership) |
 | Iowa | Wayne County Hospital | 42-6038180 | `426038180_WayneCountyHospital_service_charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/wayne-county-hospital) |
 | Kansas | Ellinwood District Hospital | N/A | `Ellinwood District Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/ellinwood-district-hospital) |
 | Kansas | Gove County Medical Center | N/A | `Machine-Readable-Chargemaster.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/gove-county-medical-center) |
+| Kansas | Hutchinson Regional Medical Center Inc | 48-0774005 | `Hutchinson Regional Medical Center Inc.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/hutchinson-regional-medical-center-inc) |
+| Kansas | Kansas City Orthopaedic Institute | N/A | `KCOI_MRF_CHARGEMASTER_12_30_2020.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-city-orthopaedic-institute) |
+| Kansas | Kansas Spine & Specialty Hospital, Llc | 48-1251730 | `481251730_kb-kansas-spine-hospital_standardchargesCDM_2022031711555628.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
+| Kansas | Kansas Surgery & Recovery Center | 48-1148580 | `48-1148580_Kansas Surgery and Recovery Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-surgery-recovery-center) |
+| Kansas | Kearny County Hospital | N/A | `CHARGEMASTER-2020-MRF.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kearny-county-hospital) |
 | Kentucky | Arh Our Lady Of The Way | 45-2696517 | `Arh Our Lady Of The Way.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/arh-our-lady-of-the-way) |
 | Kentucky | Barbourville Arh Hospital | 45-2696517 | `Barbourville Arh Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/barbourville-arh-hospital) |
 | Kentucky | Frankfort Regional Medical Center | 61-0859329 | `61-0859329_frankfort-regional-medical-ctr_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/frankfort-regional-medical-center) |
 | Kentucky | Gateway Rehabilitation Hospital | 47-1023316 | `471023316_Gateway-Rehabilitation-Hospital_Standard-Charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/gateway-rehabilitation-hospital) |
 | Kentucky | Harlan Arh Hospital | 52-0795508 | `Harlan Arh Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/harlan-arh-hospital) |
 | Kentucky | Hazard Arh Regional Medical Center | N/A | `Hazard Arh Regional Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/hazard-arh-regional-medical-center) |
+| Kentucky | Highlands Arh Regional Medical Center | 82-2577178 | `Highlands Arh Regional Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/highlands-arh-regional-medical-center) |
 | Kentucky | Tug Valley Arh Regional Medical Center | 52-0795508 | `520795508-Tug-Valley-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/tug-valley-arh-regional-medical-center) |
 | Louisiana | Apollo Behavioral Health Hospital, L L C | N/A | `Apollo Behavioral Health Hospital, L L C.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
 | Louisiana | Avoyelles Hospital | 81-3465468 | `Avoyelles Hospital.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/avoyelles-hospital) |
@@ -669,7 +741,11 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Louisiana | Christus Dubuis Hospital Of Alexandria | N/A | `AlexandriaByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/christus-dubuis-hospital-of-alexandria) |
 | Louisiana | Clearsky Rehabilitation Hospital Of Rosepine, Llc | 72-1420590 | `721420590_Tri-Parish-Rehabiliation-Hospital_Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/clearsky-rehabilitation-hospital-of-rosepine-llc) |
 | Louisiana | Hardtner Medical Center | N/A | `Hardtner_Medical_Center_Standard_Charges-1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/hardtner-medical-center) |
+| Louisiana | Hood Memorial Hospital | N/A | `Hood Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/hood-memorial-hospital) |
 | Louisiana | Leesville Rehabilitation Hospital | 36-4761792 | `364761792_Rehabilitation-Hospital-of-Leesville_standard-charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/leesville-rehabilitation-hospital) |
+| Louisiana | Louisiana Extended Care Hospital Of Lafayette | N/A | `LafayetteByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-lafayette) |
+| Louisiana | Louisiana Extended Care Hospital Of Natchitoches | N/A | `NatchitochesByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-natchitoches) |
+| Louisiana | Louisiana Extended Care Hospital Of West Monroe | N/A | `WestMonroeByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-west-monroe) |
 | Louisiana | Pointe Coupee General Hospital | 01-0223482 | `01-0223482_millinocketregionalhospital_standardcharges-070122.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/pointe-coupee-general-hospital) |
 | Louisiana | St Landry Extended Care Hospital | N/A | `StLandryByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/st-landry-extended-care-hospital) |
 | Louisiana | Sterling Surgical Hospital | N/A | `Hospital-Pricing-Information.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sterling-surgical-hospital) |
@@ -687,24 +763,41 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Maryland | TidalHealth Nanticoke | N/A | `Shoppable_Services_NMH_2021_03_09.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/tidalhealth-nanticoke) |
 | Maryland | TidalHealth Peninsula Regional | N/A | `EIN_PRMC_2021_02_23.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/tidalhealth-peninsula-regional) |
 | Massachusetts | Boston Medical Center - Transplant Center | N/A | `BostonMedicalCenter_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/boston-medical-center-transplant-center) |
+| Massachusetts | Health Alliance - Clinton Hospital | 04-2103555 | `Health Alliance - Clinton Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/health-alliance-clinton-hospital) |
+| Massachusetts | Hebrew Rehabilitation Center | N/A | `CSV_Hebrew Rehab Center_Standard Charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
 | Michigan | Aspirus Ironwood Hospital | 38-2908586 | `382908586_aspirus-ironwood-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ironwood-hospital) |
 | Michigan | Aspirus Keweenaw Hospital | 38-1443361 | `381443361_aspirus-keweenaw-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-keweenaw-hospital) |
 | Michigan | Aspirus Ontonagon Hospital, Inc | 26-0806477 | `260806477_aspirus-ontonagon-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ontonagon-hospital-inc) |
 | Michigan | Baraga County Memorial Hospital | N/A | `CHARGEMASTER.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/baraga-county-memorial-hospital) |
 | Michigan | Bca Stonecrest Center | N/A | `stonecrest_cms.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/bca-stonecrest-center) |
 | Michigan | Edward W Sparrow Hospital | N/A | `sparrow-specialty-hospital-machine-readable-file-2022_0.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/edward-w-sparrow-hospital) |
+| Michigan | Healthsource Saginaw | 38-6004889 | `386004889_HealthSource-Saginaw_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/healthsource-saginaw) |
+| Michigan | Henry Ford Allegiance Specialty Hospital | N/A | `112000 PARENT HFHS ALLEGIANCE HOSPITAL standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-allegiance-specialty-hospital) |
+| Michigan | Henry Ford Health Hospital | N/A | `101000 PARENT HFHS HENRY FORD HOSPITAL AND HEALTH NETWORK standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-hospital) |
+| Michigan | Henry Ford Health Kingswood Hospital | N/A | `103000 PARENT HFHS KINGSWOOD standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-kingswood-hospital) |
+| Michigan | Henry Ford Health Macomb Hospital | N/A | `106000 PARENT HFHS MACOMB CLINTON TOWNSHIP standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-macomb-hospital) |
+| Michigan | Henry Ford Health West Bloomfield Hospital | N/A | `104000 PARENT HFHS WEST BLOOMFIELD standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-west-bloomfield-hospital) |
+| Michigan | Henry Ford Health Wyandotte Hospital | N/A | `105000 PARENT HFHS WYANDOTTE standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-wyandotte-hospital) |
+| Michigan | Insight Surgical Hospital | 13-4257646 | `13-4257646_Insight-Surgical-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/insight-surgical-hospital) |
+| Michigan | Karmanos Cancer Center | 38-1613280 | `38-1613280_KarmanosCancerInstitute_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/karmanos-cancer-center) |
 | Michigan | Sparrow Carson Hospital | N/A | `sparrow-carson-hospital-machine-readable-file-2022-revised_0.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-carson-hospital) |
 | Minnesota | Cook Hospital | N/A | `Price-Transparency-CSV-for-CookHospital-1-8-2021.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/cook-hospital) |
+| Minnesota | Johnson Memorial Hospital | N/A | `JMHSChargemaster-Master-File-2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/johnson-memorial-hospital) |
+| Minnesota | Lake Region Healthcare Corporation | 41-0730602 | `Lake Region Healthcare Corporation.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lake-region-healthcare-corporation) |
+| Minnesota | Lakeview Memorial Hospital | N/A | `Lakeview Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lakeview-memorial-hospital) |
 | Minnesota | Olivia Hospital & Clinic | N/A | `olivia-hospital-standard-charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/olivia-hospital-clinic) |
 | Mississippi | Choctaw Regional Medical Center | N/A | `CRMC-Standard-Charges1.1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
 | Mississippi | Covington County Hospital Cah | N/A | `Patient-Pricing-Reference.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
 | Mississippi | Doctors Hosp- | 31-4394942 | `31-4394942_doctors_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/doctors-hosp) |
 | Mississippi | Field Health System | N/A | `FHSCHARGEMASTER.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/field-health-system) |
 | Mississippi | Franklin County Memorial Hospital | N/A | `Franklin County Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/franklin-county-memorial-hospital) |
+| Mississippi | Magee General Hospital | N/A | `MGH-Item-Master-as-of-06.09.2022-CSV.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
 | Mississippi | Memorial Hospital At Gulfport | N/A | `Memorial_Hospital_Gulfport_Chargemaster_2021.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/memorial-hospital-at-gulfport) |
 | Missouri | Belton Regional Medical Center | 20-0851062 | `20-0851062_belton-regional-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/belton-regional-medical-center) |
 | Missouri | Centerpoint Medical Center | 45-0503121 | `45-0503121_centerpoint-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/centerpoint-medical-center) |
 | Missouri | Excelsior Springs Hospital | N/A | `CDM-Price-List-01.01.2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/excelsior-springs-hospital) |
+| Missouri | Lafayette Regional Health Center | 48-1301817 | `48-1301817_lafayette-regional-health-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/lafayette-regional-health-center) |
+| Missouri | Lakeland Behavioral Health System | N/A | `Artesia-General-Hospital-CMS-08-25-2022-v2.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/lakeland-behavioral-health-system) |
 | Montana | Beartooth Billings Clinic | N/A | `Beartooth Billings Clinic.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/montana/beartooth-billings-clinic) |
 | Montana | Big Horn Hospital | 81-0384618 | `Copy-of-810384618_big-horn-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/montana/big-horn-hospital) |
 | Montana | Clark Fork Valley Hospital | 81-0475376 | `810475376_cfvh_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/montana/clark-fork-valley-hospital) |
@@ -714,6 +807,8 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Nebraska | Genoa Community Hospital | 47-6006197 | `476006197_genoa-medical-facilities_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/genoa-community-hospital) |
 | Nebraska | Nemaha County Hospital | 47-0471042 | `470471042_Nemaha-County-Hospital_standard-charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/nemaha-county-hospital) |
 | Nevada | Desert Springs Hospital | 23-2947273 | `232947273_desert-springs-hospital-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/desert-springs-hospital) |
+| Nevada | Henderson Hospital | 81-1112022 | `811112022_henderson-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/henderson-hospital) |
+| Nevada | Horizon Specialty Hospital | N/A | `Horizon Specialty Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/horizon-specialty-hospital) |
 | Nevada | Valley Hospital Medical Center | 23-2973511 | `232973511_valley-hospital-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/valley-hospital-medical-center) |
 | New Hampshire | Upper Connecticut Valley Hospital | N/A | `Chargemaster-10-1-19-for-website-posting.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-hampshire/upper-connecticut-valley-hospital) |
 | New Jersey | Bayshore Medical Center | N/A | `BMC-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/bayshore-medical-center) |
@@ -723,10 +818,12 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | New Jersey | Inspira Medical Center Elmer | 21-0634484 | `210634484_HPI-CDM_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-elmer) |
 | New Jersey | Inspira Medical Center Woodbury | 21-0634484 | `210634484_HPI-CDM_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-woodbury) |
 | New Jersey | Inspira Medical center Vineland | 21-0634484 | `210634484_HPI-CDM_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-vineland) |
+| New Jersey | Jfk University Medical Center | N/A | `JFK-JRI-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/jfk-university-medical-center) |
 | New Mexico | Covenant Health Hobbs Hospital | 75-2426010 | `752426010_covenant-hospital-plainview_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/covenant-health-hobbs-hospital) |
 | New Mexico | Guadalupe County Hospital | N/A | `Charge+Master+effective+07-01-20.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
 | New York | Adirondack Medical Center - Saranac Lake | 14-1731786 | `Adirondack Medical Center - Saranac Lake.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/adirondack-medical-center-saranac-lake) |
 | New York | Calvary Hospital Inc | 13-1740274 | `131740274_CalvaryHospital_standardcharges.csv-1.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/calvary-hospital-inc) |
+| New York | Maimonides Medical Center | N/A | `Maimonides Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/maimonides-medical-center) |
 | New York | Westfield Memorial Hospital | 16-0743222 | `160743222_HPI-CDM---Westfield_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/westfield-memorial-hospital) |
 | Ohio | Adena Fayette Medical Center | N/A | `Adena-Fayette-Medical-Center-Price-Transparency-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/adena-fayette-medical-center) |
 | Ohio | Berger Hospital | 38-4105653 | `38-4105653_berger_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/berger-hospital) |
@@ -759,7 +856,9 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Pennsylvania | Heritage Valley Sewickley Hospital | 25-1801532 | `25-1801532_Heritage-Valley-Sewickley_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/heritage-valley-sewickley-hospital) |
 | Pennsylvania | Holy Redeemer Hospital | 23-1534300 | `231534300_HPI-CDM_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/holy-redeemer-hospital) |
 | Pennsylvania | Indiana Regional Medical Center | 25-0965404 | `250965404_indiana-regional-medical-center_standardchargescsv.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/indiana-regional-medical-center) |
+| Pennsylvania | Jeanes Hospital | 23-2825878 | `Jeanes Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/jeanes-hospital) |
 | Pennsylvania | Jefferson Hospital | 25-1260215 | `251260215_HPI-CDM---Jefferson_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/jefferson-hospital) |
+| Pennsylvania | Malvern Behavioral Health | N/A | `Malvern Behavioral Health.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/malvern-behavioral-health) |
 | Pennsylvania | Meadows Psychiatric Center | 23-2842434 | `232842434-meadows-standard_charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/meadows-psychiatric-center) |
 | Pennsylvania | Milton S Hershey Medical Center Transplant Center | 25-1854772 | `251854772_The Milton S. Hershey Medical Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/milton-s-hershey-medical-center-transplant-center) |
 | Pennsylvania | OSS Health | 80-0458999 | `800458999_OSS-Orthopaedic-Hospital-LLC_standard-charges-1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/oss-health) |
@@ -782,5 +881,6 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Pennsylvania | Wills Eye Hospital | N/A | `Wills-Eye-Hospital-standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wills-eye-hospital) |
 | South Carolina | Aiken Regional Medical Center | 23-2791808 | `232791808_aiken-regional-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/south-carolina/aiken-regional-medical-center) |
 | Texas | Clay County Memorial Hospital | 75-6000727 | `75-6000727_clay-county-memorial-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/clay-county-memorial-hospital) |
+| Texas | Lamb Healthcare Center | N/A | `9.29.22chargemaster.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/lamb-healthcare-center) |
 
 </details>
