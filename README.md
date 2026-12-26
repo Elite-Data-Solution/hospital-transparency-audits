@@ -24,6 +24,25 @@
 
 ---
 
+## Browse by State (35 State Leaderboards)
+
+| State Leaderboard | State Leaderboard | State Leaderboard |
+| :--- | :--- | :--- |
+| [Alabama (25)](https://index.elitedatasolution.net/states/alabama) | [Alaska (19)](https://index.elitedatasolution.net/states/alaska) | [Arizona (10)](https://index.elitedatasolution.net/states/arizona) |
+| [Arkansas (23)](https://index.elitedatasolution.net/states/arkansas) | [California (62)](https://index.elitedatasolution.net/states/california) | [Colorado (14)](https://index.elitedatasolution.net/states/colorado) |
+| [Delaware (1)](https://index.elitedatasolution.net/states/delaware) | [District of Columbia (7)](https://index.elitedatasolution.net/states/district-of-columbia) | [Florida (52)](https://index.elitedatasolution.net/states/florida) |
+| [Georgia (10)](https://index.elitedatasolution.net/states/georgia) | [Hawaii (1)](https://index.elitedatasolution.net/states/hawaii) | [Idaho (2)](https://index.elitedatasolution.net/states/idaho) |
+| [Illinois (4)](https://index.elitedatasolution.net/states/illinois) | [Iowa (6)](https://index.elitedatasolution.net/states/iowa) | [Kansas (7)](https://index.elitedatasolution.net/states/kansas) |
+| [Kentucky (8)](https://index.elitedatasolution.net/states/kentucky) | [Louisiana (16)](https://index.elitedatasolution.net/states/louisiana) | [Maryland (13)](https://index.elitedatasolution.net/states/maryland) |
+| [Massachusetts (3)](https://index.elitedatasolution.net/states/massachusetts) | [Michigan (16)](https://index.elitedatasolution.net/states/michigan) | [Minnesota (5)](https://index.elitedatasolution.net/states/minnesota) |
+| [Mississippi (7)](https://index.elitedatasolution.net/states/mississippi) | [Missouri (5)](https://index.elitedatasolution.net/states/missouri) | [Montana (3)](https://index.elitedatasolution.net/states/montana) |
+| [Nebraska (5)](https://index.elitedatasolution.net/states/nebraska) | [Nevada (4)](https://index.elitedatasolution.net/states/nevada) | [New Hampshire (1)](https://index.elitedatasolution.net/states/new-hampshire) |
+| [New Jersey (8)](https://index.elitedatasolution.net/states/new-jersey) | [New Mexico (2)](https://index.elitedatasolution.net/states/new-mexico) | [New York (4)](https://index.elitedatasolution.net/states/new-york) |
+| [Ohio (4)](https://index.elitedatasolution.net/states/ohio) | [Oregon (1)](https://index.elitedatasolution.net/states/oregon) | [Pennsylvania (49)](https://index.elitedatasolution.net/states/pennsylvania) |
+| [South Carolina (1)](https://index.elitedatasolution.net/states/south-carolina) | [Texas (2)](https://index.elitedatasolution.net/states/texas) |  |
+
+---
+
 ## ⚠️ Non-Compliant Facilities (Pricing, Schema & CMS Rule Defects)
 
 The following facilities publish accessible MRFs, but independent diagnostic inspection detected structural syntax,
