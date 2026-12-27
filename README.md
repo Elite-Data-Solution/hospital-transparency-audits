@@ -3,9 +3,9 @@
 
 **Regulatory Auditor:** Sentinel Auditor (Sentinel Tayf 8000)  
 **National Milestone:** Mission to audit all 8,000 licensed US hospitals by the end of 2027  
-**Current Production Ingestion:** 400 Facilities across 35 States (11,741,790 Charge Records · 10,515,114 Statutory Defects)  
+**Current Production Ingestion:** 500 Facilities across 38 States (13,080,159 Charge Records · 10,915,493 Statutory Defects)  
 **Governing Federal Standard:** CMS Hospital Price Transparency Mandate (45 CFR Part 180)  
-**Last Index Compilation:** `2026-12-20T04:52:42.379203+00:00`  
+**Last Index Compilation:** `2026-12-27T08:07:16.221834+00:00`  
 **Independent Workpaper Custody:** Elite Data Solution (`audit@elitedatasolution.net`)  
 **Live Public Directory & Portal:** [https://index.elitedatasolution.net](https://index.elitedatasolution.net) · [Legacy Portal Mirror](https://www.elitedatasolution.net/hospital-price-transparency-index)
 
@@ -15,31 +15,12 @@
 
 | Regulatory Inspection Metric | Aggregate Volume | Statutory Audit Context |
 | :--- | :--- | :--- |
-| **Total Facilities Audited** | **400** | Total hospital Machine-Readable File (MRF) endpoints ingested |
+| **Total Facilities Audited** | **500** | Total hospital Machine-Readable File (MRF) endpoints ingested |
 | **100% Compliant Facilities** | **0** | Standard charge files verifying 100% data completeness with zero detected defects |
-| **Non-Compliant Facilities** | **397** | Files exhibiting structural syntax, schema, pricing, or CMS rule non-compliance |
+| **Non-Compliant Facilities** | **497** | Files exhibiting structural syntax, schema, pricing, or CMS rule non-compliance |
 | **Statutorily Obstructed Facilities** | **3** | Facilities deploying automated bot blockers / WAF walls in violation of 45 CFR § 180.50 |
-| **Total Chargemaster Rows Scanned** | **11,741,790** | Total individual standard charge records algorithmically inspected |
-| **Total Compliance Defects Cataloged** | **10,515,114** | Total statutory infractions isolated and documented across workpapers |
-
----
-
-## Browse by State (35 State Leaderboards)
-
-| State Leaderboard | State Leaderboard | State Leaderboard |
-| :--- | :--- | :--- |
-| [Alabama (25)](https://index.elitedatasolution.net/states/alabama) | [Alaska (19)](https://index.elitedatasolution.net/states/alaska) | [Arizona (10)](https://index.elitedatasolution.net/states/arizona) |
-| [Arkansas (23)](https://index.elitedatasolution.net/states/arkansas) | [California (62)](https://index.elitedatasolution.net/states/california) | [Colorado (14)](https://index.elitedatasolution.net/states/colorado) |
-| [Delaware (1)](https://index.elitedatasolution.net/states/delaware) | [District of Columbia (7)](https://index.elitedatasolution.net/states/district-of-columbia) | [Florida (52)](https://index.elitedatasolution.net/states/florida) |
-| [Georgia (10)](https://index.elitedatasolution.net/states/georgia) | [Hawaii (1)](https://index.elitedatasolution.net/states/hawaii) | [Idaho (2)](https://index.elitedatasolution.net/states/idaho) |
-| [Illinois (4)](https://index.elitedatasolution.net/states/illinois) | [Iowa (6)](https://index.elitedatasolution.net/states/iowa) | [Kansas (7)](https://index.elitedatasolution.net/states/kansas) |
-| [Kentucky (8)](https://index.elitedatasolution.net/states/kentucky) | [Louisiana (16)](https://index.elitedatasolution.net/states/louisiana) | [Maryland (13)](https://index.elitedatasolution.net/states/maryland) |
-| [Massachusetts (3)](https://index.elitedatasolution.net/states/massachusetts) | [Michigan (16)](https://index.elitedatasolution.net/states/michigan) | [Minnesota (5)](https://index.elitedatasolution.net/states/minnesota) |
-| [Mississippi (7)](https://index.elitedatasolution.net/states/mississippi) | [Missouri (5)](https://index.elitedatasolution.net/states/missouri) | [Montana (3)](https://index.elitedatasolution.net/states/montana) |
-| [Nebraska (5)](https://index.elitedatasolution.net/states/nebraska) | [Nevada (4)](https://index.elitedatasolution.net/states/nevada) | [New Hampshire (1)](https://index.elitedatasolution.net/states/new-hampshire) |
-| [New Jersey (8)](https://index.elitedatasolution.net/states/new-jersey) | [New Mexico (2)](https://index.elitedatasolution.net/states/new-mexico) | [New York (4)](https://index.elitedatasolution.net/states/new-york) |
-| [Ohio (4)](https://index.elitedatasolution.net/states/ohio) | [Oregon (1)](https://index.elitedatasolution.net/states/oregon) | [Pennsylvania (49)](https://index.elitedatasolution.net/states/pennsylvania) |
-| [South Carolina (1)](https://index.elitedatasolution.net/states/south-carolina) | [Texas (2)](https://index.elitedatasolution.net/states/texas) |  |
+| **Total Chargemaster Rows Scanned** | **13,080,159** | Total individual standard charge records algorithmically inspected |
+| **Total Compliance Defects Cataloged** | **10,915,493** | Total statutory infractions isolated and documented across workpapers |
 
 ---
 
@@ -261,30 +242,60 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Hca Florida Woodmont Hospital** | Florida | 39.5% | **F** | 15,748 | 13,149 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-woodmont-hospital) |
 | **Jackson Memorial Hospital** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/jackson-memorial-hospital) |
 | **Lakewood Ranch Medical Center** | Florida | 88.2% | **B+** | 159,477 | 16,534 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/lakewood-ranch-medical-center) |
+| **Memorial Hospital Miramar** | Florida | 57.5% | **F** | 93,072 | 30,583 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-miramar) |
+| **Memorial Hospital Pembroke** | Florida | 57.9% | **F** | 104,360 | 33,093 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-pembroke) |
+| **Memorial Hospital West** | Florida | 57.9% | **F** | 104,360 | 33,090 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-west) |
 | **Memorial Regional Hospital** | Florida | 59.0% | **F** | 104,360 | 52,147 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-regional-hospital) |
 | **Mount Sinai Medical Center** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/mount-sinai-medical-center) |
+| **Nemours Childrens Hospital, Florida** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/nemours-childrens-hospital-florida) |
+| **North Tampa Behavioral Health** | Florida | 25.4% | **F** | 23 | 33 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/north-tampa-behavioral-health) |
+| **Oviedo Medical Center** | Florida | 35.9% | **F** | 12,001 | 9,511 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/oviedo-medical-center) |
 | **Appling Hospital** | Georgia | 59.0% | **F** | 318 | 323 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/appling-hospital) |
 | **Candler County Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/candler-county-hospital) |
 | **Crisp Regional Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/crisp-regional-hospital) |
 | **Fairview Park Hospital** | Georgia | 53.5% | **F** | 18,411 | 15,395 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/fairview-park-hospital) |
 | **Grady Memorial Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/grady-memorial-hospital) |
 | **Greenleaf Center** | Georgia | 59.0% | **F** | 52 | 14 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/greenleaf-center) |
+| **Memorial Health University Medical Center** | Georgia | 37.0% | **F** | 36,586 | 31,071 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/memorial-health-university-medical-center) |
+| **Memorial Satilla Health** | Georgia | 40.3% | **F** | 15,072 | 12,627 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/memorial-satilla-health) |
+| **Riverwoods Behavioral Health System** | Georgia | 27.4% | **F** | 26 | 36 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/riverwoods-behavioral-health-system) |
 | **Sgmc Berrien Campus** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/sgmc-berrien-campus) |
+| **Sgmc Lanier Campus** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/sgmc-lanier-campus) |
+| **Southwell Medical, A Campus Of Trmc** | Georgia | 59.0% | **F** | 20,185 | 183 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/southwell-medical-a-campus-of-trmc) |
 | **Wellstar Douglas Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-douglas-hospital) |
 | **Wellstar Kennestone Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-kennestone-hospital) |
 | **Wellstar Spalding Regional Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-spalding-regional-hospital) |
 | **Kula Hospital** | Hawaii | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/hawaii/kula-hospital) |
+| **Maui Memorial Medical Center** | Hawaii | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/hawaii/maui-memorial-medical-center) |
 | **Eastern Idaho Regional Medical Center** | Idaho | 30.9% | **F** | 233,200 | 401,769 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/eastern-idaho-regional-medical-center) |
+| **Minidoka Memorial Hospital** | Idaho | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/minidoka-memorial-hospital) |
 | **Mountain View Hospital** | Idaho | 52.6% | **F** | 34,036 | 28,314 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/mountain-view-hospital) |
+| **North Canyon Medical Center** | Idaho | 59.0% | **F** | 7,472 | 162 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/north-canyon-medical-center) |
 | **Community First Medical Center** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/community-first-medical-center) |
 | **Graham Hospital Association** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/graham-hospital-association) |
 | **Hammond Henry Hospital** | Illinois | 83.6% | **B** | 50,786 | 12,819 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/hammond-henry-hospital) |
+| **Marianjoy Rehabilitation Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/marianjoy-rehabilitation-hospital) |
+| **Mason District Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/mason-district-hospital) |
+| **Midwest Medical Center** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/midwest-medical-center) |
+| **Northwestern Lake Forest Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-lake-forest-hospital) |
+| **Northwestern Medicine Central Dupage Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-central-dupage-hospital) |
+| **Northwestern Medicine Delnor Community Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-delnor-community-hospital) |
+| **Northwestern Medicine Kishwaukee Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-kishwaukee-hospital) |
 | **Northwestern Medicine Mchenry Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-mchenry-hospital) |
+| **Northwestern Medicine Valley West Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-valley-west-hospital) |
+| **Northwestern Memorial Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-memorial-hospital) |
+| **Pinckneyville Community Hospital** | Illinois | 57.9% | **F** | 5,750 | 3,592 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/pinckneyville-community-hospital) |
+| **Red Bud Regional Hospital** | Illinois | 45.6% | **F** | 2,838 | 3,000 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/red-bud-regional-hospital) |
+| **Rush University Medical Center** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/rush-university-medical-center) |
+| **Sarah D Culbertson Memorial Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/sarah-d-culbertson-memorial-hospital) |
+| **St Bernard Hospital** | Illinois | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/st-bernard-hospital) |
 | **Buchanan County Health Center** | Iowa | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/buchanan-county-health-center) |
 | **Burgess Health Center** | Iowa | 59.0% | **F** | 1,410 | 1,412 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/burgess-health-center) |
 | **Guttenberg Municipal Hospital** | Iowa | 98.6% | **A+** | 6,123 | 146 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/guttenberg-municipal-hospital) |
 | **Lucas County Health Center** | Iowa | 95.9% | **A** | 1,254 | 153 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/lucas-county-health-center) |
 | **Mahaska Health Partnership** | Iowa | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/mahaska-health-partnership) |
+| **Methodist Jennie Edmundson** | Iowa | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/methodist-jennie-edmundson) |
+| **Mitchell County Regional Health** | Iowa | 50.3% | **F** | 6,564 | 4,794 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/mitchell-county-regional-health) |
 | **Wayne County Hospital** | Iowa | 98.7% | **A+** | 1,108 | 12 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/wayne-county-hospital) |
 | **Ellinwood District Hospital** | Kansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/ellinwood-district-hospital) |
 | **Gove County Medical Center** | Kansas | 83.2% | **B** | 4,492 | 696 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/gove-county-medical-center) |
@@ -293,6 +304,9 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Kansas Spine & Specialty Hospital, Llc** | Kansas | 82.6% | **B-** | 13,156 | 231 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
 | **Kansas Surgery & Recovery Center** | Kansas | 56.0% | **F** | 1,320 | 1,272 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-surgery-recovery-center) |
 | **Kearny County Hospital** | Kansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kearny-county-hospital) |
+| **Menorah Medical Center** | Kansas | 38.3% | **F** | 30,954 | 26,708 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/menorah-medical-center) |
+| **Nmc Health** | Kansas | 50.2% | **F** | 13,408 | 7,683 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/nmc-health) |
+| **Prairie View Inc** | Kansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/prairie-view-inc) |
 | **Arh Our Lady Of The Way** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/arh-our-lady-of-the-way) |
 | **Barbourville Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/barbourville-arh-hospital) |
 | **Frankfort Regional Medical Center** | Kentucky | 52.9% | **F** | 23,195 | 19,304 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/frankfort-regional-medical-center) |
@@ -300,6 +314,11 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Harlan Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/harlan-arh-hospital) |
 | **Hazard Arh Regional Medical Center** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/hazard-arh-regional-medical-center) |
 | **Highlands Arh Regional Medical Center** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/highlands-arh-regional-medical-center) |
+| **Mary Breckinridge Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/mary-breckinridge-arh-hospital) |
+| **Mcdowell Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/mcdowell-arh-hospital) |
+| **Middlesboro Appalachian Regional Healthcare Hospit** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/middlesboro-appalachian-regional-healthcare-hospit) |
+| **Morgan County Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/morgan-county-arh-hospital) |
+| **Paintsville Arh Hospital** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/paintsville-arh-hospital) |
 | **Tug Valley Arh Regional Medical Center** | Kentucky | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/tug-valley-arh-regional-medical-center) |
 | **Apollo Behavioral Health Hospital, L L C** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
 | **Avoyelles Hospital** | Louisiana | 100.0% | **A+** | 29,999 | 12 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/avoyelles-hospital) |
@@ -314,9 +333,20 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Louisiana Extended Care Hospital Of Lafayette** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-lafayette) |
 | **Louisiana Extended Care Hospital Of Natchitoches** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-natchitoches) |
 | **Louisiana Extended Care Hospital Of West Monroe** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-west-monroe) |
+| **Northshore Extended Care Hospital** | Louisiana | 52.0% | **F** | 49,296 | 49,531 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/northshore-extended-care-hospital) |
+| **Oakdale Community Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/oakdale-community-hospital) |
+| **Perimeter Behavioral Hospital Of New Orleans** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/perimeter-behavioral-hospital-of-new-orleans) |
 | **Pointe Coupee General Hospital** | Louisiana | 59.0% | **F** | 4,027 | 4,079 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/pointe-coupee-general-hospital) |
+| **River Place Behavioral Health** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/river-place-behavioral-health) |
+| **Riverbridge Specialty Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/riverbridge-specialty-hospital) |
+| **Sage Specialty Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sage-specialty-hospital) |
+| **Specialty Hospital** | Louisiana | 100.0% | **A+** | 101,448 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/specialty-hospital) |
 | **St Landry Extended Care Hospital** | Louisiana | 59.0% | **F** | 66,194 | 50,504 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/st-landry-extended-care-hospital) |
 | **Sterling Surgical Hospital** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sterling-surgical-hospital) |
+| **Millinocket Regional Hospital** | Maine | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/millinocket-regional-hospital) |
+| **Penobscot Valley Hospital** | Maine | 51.1% | **F** | 4,789 | 4,771 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/penobscot-valley-hospital) |
+| **Redington Fairview General Hospital** | Maine | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/redington-fairview-general-hospital) |
+| **St Joseph Hospital** | Maine | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/st-joseph-hospital) |
 | **Howard County General Hospital** | Maryland | 84.7% | **B** | 13,376 | 2,119 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/howard-county-general-hospital) |
 | **Johns Hopkins Bayview Medical Center** | Maryland | 73.4% | **C** | 15,434 | 4,451 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/johns-hopkins-bayview-medical-center) |
 | **MedStar Franklin Square Medical Center** | Maryland | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/medstar-franklin-square-medical-center) |
@@ -333,6 +363,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Boston Medical Center - Transplant Center** | Massachusetts | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/boston-medical-center-transplant-center) |
 | **Health Alliance - Clinton Hospital** | Massachusetts | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/health-alliance-clinton-hospital) |
 | **Hebrew Rehabilitation Center** | Massachusetts | 33.3% | **F** | 18,300 | 28,468 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
+| **Marlborough Hospital** | Massachusetts | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/marlborough-hospital) |
 | **Aspirus Ironwood Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ironwood-hospital) |
 | **Aspirus Keweenaw Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-keweenaw-hospital) |
 | **Aspirus Ontonagon Hospital, Inc** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ontonagon-hospital-inc) |
@@ -348,12 +379,31 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Henry Ford Health Wyandotte Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-wyandotte-hospital) |
 | **Insight Surgical Hospital** | Michigan | 59.0% | **F** | 348 | 73 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/insight-surgical-hospital) |
 | **Karmanos Cancer Center** | Michigan | 59.0% | **F** | 17,413 | 9,921 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/karmanos-cancer-center) |
+| **Mclaren Bay Special Care** | Michigan | 59.0% | **F** | 16,561 | 743 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-bay-special-care) |
+| **Mclaren Caro Region** | Michigan | 59.0% | **F** | 4,472 | 1,454 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-caro-region) |
+| **Mclaren Central Michigan** | Michigan | 59.0% | **F** | 12,199 | 410 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-central-michigan) |
+| **Mclaren Flint** | Michigan | 59.0% | **F** | 29,736 | 442 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-flint) |
+| **Mclaren Greater Lansing** | Michigan | 59.0% | **F** | 10,873 | 470 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-greater-lansing) |
+| **Mclaren Lapeer Region** | Michigan | 59.0% | **F** | 12,159 | 154 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-lapeer-region) |
+| **Mclaren Macomb** | Michigan | 59.0% | **F** | 19,555 | 570 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-macomb) |
+| **Mclaren Northern Michigan** | Michigan | 59.0% | **F** | 11,306 | 467 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-northern-michigan) |
+| **Mclaren Oakland** | Michigan | 59.0% | **F** | 11,256 | 181 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-oakland) |
+| **Mclaren Port Huron** | Michigan | 59.0% | **F** | 10,189 | 306 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-port-huron) |
+| **Mclaren Thumb Region** | Michigan | 59.0% | **F** | 13,307 | 1,006 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-thumb-region) |
 | **Sparrow Carson Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-carson-hospital) |
+| **Sparrow Clinton Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-clinton-hospital) |
+| **Sparrow Eaton Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-eaton-hospital) |
+| **Sparrow Ionia Hospital** | Michigan | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-ionia-hospital) |
 | **Cook Hospital** | Minnesota | 59.0% | **F** | 1,859 | 1,858 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/cook-hospital) |
 | **Johnson Memorial Hospital** | Minnesota | 59.0% | **F** | 3,129 | 2,864 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/johnson-memorial-hospital) |
 | **Lake Region Healthcare Corporation** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lake-region-healthcare-corporation) |
 | **Lakeview Memorial Hospital** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lakeview-memorial-hospital) |
+| **Murray County Memorial Hospital** | Minnesota | 59.0% | **F** | 2,611 | 10 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/murray-county-memorial-hospital) |
 | **Olivia Hospital & Clinic** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/olivia-hospital-clinic) |
+| **Park Nicollet Methodist Hospital** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/park-nicollet-methodist-hospital) |
+| **Prairie Ridge Hospital And Health Services** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/prairie-ridge-hospital-and-health-services) |
+| **Regions Hospital** | Minnesota | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/regions-hospital) |
+| **St Gabriels Hospital** | Minnesota | 56.6% | **F** | 11,486 | 7,565 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/st-gabriels-hospital) |
 | **Choctaw Regional Medical Center** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
 | **Covington County Hospital Cah** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
 | **Doctors Hosp-** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/doctors-hosp) |
@@ -361,11 +411,17 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Franklin County Memorial Hospital** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/franklin-county-memorial-hospital) |
 | **Magee General Hospital** | Mississippi | 79.4% | **C+** | 4,847 | 206 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
 | **Memorial Hospital At Gulfport** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/memorial-hospital-at-gulfport) |
+| **Panola Medical Center** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/panola-medical-center) |
+| **Riverside Hosp** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/riverside-hosp) |
+| **South Sunflower County Hospital** | Mississippi | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/south-sunflower-county-hospital) |
 | **Belton Regional Medical Center** | Missouri | 30.0% | **F** | 279,207 | 515,118 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/belton-regional-medical-center) |
 | **Centerpoint Medical Center** | Missouri | 30.6% | **F** | 279,413 | 493,403 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/centerpoint-medical-center) |
 | **Excelsior Springs Hospital** | Missouri | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/excelsior-springs-hospital) |
 | **Lafayette Regional Health Center** | Missouri | 42.4% | **F** | 5,610 | 4,716 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/lafayette-regional-health-center) |
 | **Lakeland Behavioral Health System** | Missouri | 59.0% | **F** | 19,194 | 20,230 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/lakeland-behavioral-health-system) |
+| **Mercy Rehabilitation Hospital St Louis** | Missouri | 59.0% | **F** | 22,812 | 11 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/mercy-rehabilitation-hospital-st-louis) |
+| **Nevada Regional Medical Center** | Missouri | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/nevada-regional-medical-center) |
+| **Perimeter Behavioral Hospital Of Springfield** | Missouri | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/perimeter-behavioral-hospital-of-springfield) |
 | **Beartooth Billings Clinic** | Montana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/montana/beartooth-billings-clinic) |
 | **Big Horn Hospital** | Montana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/montana/big-horn-hospital) |
 | **Clark Fork Valley Hospital** | Montana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/montana/clark-fork-valley-hospital) |
@@ -373,11 +429,17 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Bellevue Medical Center, Llc** | Nebraska | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/bellevue-medical-center-llc) |
 | **Brown County Hospital** | Nebraska | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/brown-county-hospital) |
 | **Genoa Community Hospital** | Nebraska | 93.2% | **A** | 15,393 | 922 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/genoa-community-hospital) |
+| **Methodist Fremont Health** | Nebraska | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/methodist-fremont-health) |
 | **Nemaha County Hospital** | Nebraska | 90.7% | **A-** | 3,135 | 301 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/nemaha-county-hospital) |
+| **Providence Medical Center** | Nebraska | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/providence-medical-center) |
 | **Desert Springs Hospital** | Nevada | 58.5% | **F** | 103,196 | 112,674 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/desert-springs-hospital) |
 | **Henderson Hospital** | Nevada | 91.3% | **A-** | 210,460 | 15,598 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/henderson-hospital) |
 | **Horizon Specialty Hospital** | Nevada | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/horizon-specialty-hospital) |
+| **Sana Behavioral Health-las Vegas** | Nevada | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/sana-behavioral-health-las-vegas) |
+| **South Lyon Medical Center** | Nevada | 59.0% | **F** | 3,019 | 1,042 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/south-lyon-medical-center) |
+| **Spring Valley Hospital Medical Center** | Nevada | 95.8% | **A** | 210,460 | 7,616 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/spring-valley-hospital-medical-center) |
 | **Valley Hospital Medical Center** | Nevada | 91.9% | **A-** | 78,803 | 5,518 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nevada/valley-hospital-medical-center) |
+| **Speare Memorial Hospital** | New Hampshire | 46.2% | **F** | 10,679 | 10,657 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-hampshire/speare-memorial-hospital) |
 | **Upper Connecticut Valley Hospital** | New Hampshire | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-hampshire/upper-connecticut-valley-hospital) |
 | **Bayshore Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/bayshore-medical-center) |
 | **Cooper University Hospital** | New Jersey | 56.5% | **F** | 1,455,181 | 2,945,271 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/cooper-university-hospital) |
@@ -387,16 +449,26 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Inspira Medical center Vineland** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-vineland) |
 | **Inspira Medical Center Woodbury** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-woodbury) |
 | **Jfk University Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/jfk-university-medical-center) |
+| **Palisades Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/palisades-medical-center) |
+| **Raritan Bay Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/raritan-bay-medical-center) |
+| **Riverview Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/riverview-medical-center) |
+| **Southern Ocean Medical Center** | New Jersey | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/southern-ocean-medical-center) |
 | **Covenant Health Hobbs Hospital** | New Mexico | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/covenant-health-hobbs-hospital) |
 | **Guadalupe County Hospital** | New Mexico | 98.9% | **A+** | 1,897 | 16 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
 | **Adirondack Medical Center - Saranac Lake** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/adirondack-medical-center-saranac-lake) |
 | **Calvary Hospital Inc** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/calvary-hospital-inc) |
 | **Maimonides Medical Center** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/maimonides-medical-center) |
+| **Nassau University Medical Center** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/nassau-university-medical-center) |
 | **Westfield Memorial Hospital** | New York | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/westfield-memorial-hospital) |
 | **Adena Fayette Medical Center** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/adena-fayette-medical-center) |
 | **Berger Hospital** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/berger-hospital) |
 | **Dublin Methodist Hospital** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/dublin-methodist-hospital) |
 | **Hardin Memorial Hospital** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/hardin-memorial-hospital) |
+| **Marion General Hospital** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/marion-general-hospital) |
+| **Mclaren St Luke's** | Ohio | 59.0% | **F** | 305 | 57 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/mclaren-st-luke-s) |
+| **Ohio Orthopedic Surgery Institute Llc** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/ohio-orthopedic-surgery-institute-llc) |
+| **Ohiohealth Shelby Hospital** | Ohio | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/ohiohealth-shelby-hospital) |
+| **Mercy Rehabilitation Hospital Oklahoma City** | Oklahoma | 59.0% | **F** | 13,913 | 10 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/mercy-rehabilitation-hospital-oklahoma-city) |
 | **Pioneer Memorial Hospital** | Oregon | 90.8% | **A-** | 77,044 | 8,290 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/oregon/pioneer-memorial-hospital) |
 | **AHN Grove City** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/ahn-grove-city) |
 | **Albert Einstein Medical Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/albert-einstein-medical-center) |
@@ -432,12 +504,14 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **OSS Health** | Pennsylvania | 48.9% | **F** | 5,645 | 5,904 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/oss-health) |
 | **Penn Highlands Brookville** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-highlands-brookville) |
 | **Penn Highlands Tyrone** | Pennsylvania | 37.7% | **F** | 12,925 | 42,361 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-highlands-tyrone) |
+| **Penn State Health Hampden Medical Center** | Pennsylvania | 59.0% | **F** | 50,050 | 44,743 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-hampden-medical-center) |
 | **Penn State Health Hershey Medical Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-hershey-medical-center) |
 | **Penn State Health Holy Spirit Medical Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-holy-spirit-medical-center) |
 | **Penn State Health St. Joseph Center** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-st-joseph-center) |
 | **Physicians Care Surgical Hospital** | Pennsylvania | 29.1% | **F** | 10,234 | 20,475 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/physicians-care-surgical-hospital) |
 | **Punxsutawney Area Hospital** | Pennsylvania | 55.0% | **F** | 5,369 | 4,336 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/punxsutawney-area-hospital) |
 | **Rothman Orthopaedic Specialty Hospital** | Pennsylvania | 22.9% | **F** | 1,461 | 3,318 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/rothman-orthopaedic-specialty-hospital) |
+| **Roxbury Treatment Center** | Pennsylvania | 25.6% | **F** | 11 | 29 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/roxbury-treatment-center) |
 | **Saint Vincent Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/saint-vincent-hospital) |
 | **Temple University Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/temple-university-hospital) |
 | **The Horsham Clinic** | Pennsylvania | 54.2% | **F** | 56 | 57 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/the-horsham-clinic) |
@@ -448,8 +522,15 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Wexford Hospital** | Pennsylvania | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wexford-hospital) |
 | **Wills Eye Hospital** | Pennsylvania | 59.0% | **F** | 594 | 606 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wills-eye-hospital) |
 | **Aiken Regional Medical Center** | South Carolina | 79.4% | **C+** | 94,432 | 35,584 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-carolina/aiken-regional-medical-center) |
+| **Perimeter Behavioral Center Of Jackson** | Tennessee | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/perimeter-behavioral-center-of-jackson) |
 | **Clay County Memorial Hospital** | Texas | 99.6% | **A+** | 11,200 | 129 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/clay-county-memorial-hospital) |
 | **Lamb Healthcare Center** | Texas | 59.0% | **F** | 6,792 | 3,584 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/lamb-healthcare-center) |
+| **North Texas Medical Center** | Texas | 99.2% | **A+** | 128,999 | 1,136 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/north-texas-medical-center) |
+| **Northwest Texas Hospital** | Texas | 53.6% | **F** | 68,713 | 69,464 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/northwest-texas-hospital) |
+| **Perimeter Behavioral Hospital Of Arlington** | Texas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/perimeter-behavioral-hospital-of-arlington) |
+| **Perimeter Behavioral Hospital Of Dallas** | Texas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/perimeter-behavioral-hospital-of-dallas) |
+| **San Angelo Community Medical Center** | Texas | 59.0% | **F** | 27,747 | 655 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/san-angelo-community-medical-center) |
+| **Shannon Medical Center** | Texas | 59.0% | **F** | 27,747 | 655 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/shannon-medical-center) |
 
 ---
 
@@ -497,7 +578,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 ---
 
 <details>
-<summary><b>🔍 Expandable Directory: Machine-Readable Files (MRF) & Federal EIN Index (400 Facilities)</b></summary>
+<summary><b>🔍 Expandable Directory: Machine-Readable Files (MRF) & Federal EIN Index (500 Facilities)</b></summary>
 
 | State | Facility Legal Name | Federal EIN | Published MRF Filename | Interactive Audit URL |
 | :--- | :--- | :--- | :--- | :--- |
@@ -712,30 +793,60 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Florida | Hca Florida Woodmont Hospital | 65-0566885 | `65-0566885_hca-florida-woodmont-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/hca-florida-woodmont-hospital) |
 | Florida | Jackson Memorial Hospital | N/A | `Jackson Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/jackson-memorial-hospital) |
 | Florida | Lakewood Ranch Medical Center | 73-1666433 | `731666433_lakewood-ranch-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/lakewood-ranch-medical-center) |
+| Florida | Memorial Hospital Miramar | 59-6014973 | `596014973_Memorial_Hospital_Miramar_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-miramar) |
+| Florida | Memorial Hospital Pembroke | 59-6014973 | `596014973_Memorial_Hospital_Pembroke_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-pembroke) |
+| Florida | Memorial Hospital West | 59-6014973 | `596014973_Memorial_Hospital_West_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-west) |
 | Florida | Memorial Regional Hospital | 59-6014973 | `596014973_Memorial_Regional_Hospital_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-regional-hospital) |
 | Florida | Mount Sinai Medical Center | N/A | `Mount Sinai Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/mount-sinai-medical-center) |
+| Florida | Nemours Childrens Hospital, Florida | N/A | `cms-nch-fl-combined.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/nemours-childrens-hospital-florida) |
+| Florida | North Tampa Behavioral Health | N/A | `north_tampa_standard_pricing_2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/north-tampa-behavioral-health) |
+| Florida | Oviedo Medical Center | 46-4660005 | `464660005_oviedo-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/florida/oviedo-medical-center) |
 | Georgia | Appling Hospital | 58-6002659 | `586002659_ApplingHealthcare_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/appling-hospital) |
 | Georgia | Candler County Hospital | N/A | `Machine_Readable_Charge_Master_12-29-20.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/candler-county-hospital) |
 | Georgia | Crisp Regional Hospital | N/A | `Crisp-Regional-Hospital-Charge-Description-Master-FY-18.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/crisp-regional-hospital) |
 | Georgia | Fairview Park Hospital | 62-1817469 | `621817469_fairview-park-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/fairview-park-hospital) |
 | Georgia | Grady Memorial Hospital | 26-3037695 | `Grady Memorial Hospital.txt` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/grady-memorial-hospital) |
 | Georgia | Greenleaf Center | N/A | `greenleaf_standard_pricing_2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/greenleaf-center) |
+| Georgia | Memorial Health University Medical Center | 82-1969974 | `821969974_memorial-health-umc-savannah_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/memorial-health-university-medical-center) |
+| Georgia | Memorial Satilla Health | 81-4223395 | `81-4223395_memorial-satilla-health_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/memorial-satilla-health) |
+| Georgia | Riverwoods Behavioral Health System | N/A | `riverwoods_standard_pricing_2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/riverwoods-behavioral-health-system) |
 | Georgia | Sgmc Berrien Campus | 58-6004467 | `586004467_sgmc_berriencampus_standardcharges_080522.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/sgmc-berrien-campus) |
+| Georgia | Sgmc Lanier Campus | 58-6004467 | `586004467_sgmc_laniercampus_standardcharges_080522.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/sgmc-lanier-campus) |
+| Georgia | Southwell Medical, A Campus Of Trmc | N/A | `Southwell-Machine-Readable-CDM-12302020.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/southwell-medical-a-campus-of-trmc) |
 | Georgia | Wellstar Douglas Hospital | 58-2026750 | `58-2026750_wellstar-douglas-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-douglas-hospital) |
 | Georgia | Wellstar Kennestone Hospital | 58-2032904 | `58-2032904_wellstar-kennestone-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-kennestone-hospital) |
 | Georgia | Wellstar Spalding Regional Hospital | 81-0864789 | `81-0864789_wellstar-spalding-regional-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-spalding-regional-hospital) |
 | Hawaii | Kula Hospital | 81-1559375 | `Kula Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/hawaii/kula-hospital) |
+| Hawaii | Maui Memorial Medical Center | 81-1559375 | `811559375-mauimemorialmedicalcenter-standardcharges.xlsb` | [View Dossier](https://index.elitedatasolution.net/hospitals/hawaii/maui-memorial-medical-center) |
 | Idaho | Eastern Idaho Regional Medical Center | 82-0436622 | `82-0436622_eastern-idaho-rmc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/idaho/eastern-idaho-regional-medical-center) |
+| Idaho | Minidoka Memorial Hospital | N/A | `Chargemaster-.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/idaho/minidoka-memorial-hospital) |
 | Idaho | Mountain View Hospital | 82-0516012 | `82-0516012_mountainviewhospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/idaho/mountain-view-hospital) |
+| Idaho | North Canyon Medical Center | N/A | `NCMC-Hospital-Price-Transparency.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/idaho/north-canyon-medical-center) |
 | Illinois | Community First Medical Center | N/A | `CFMC-MS-DRG-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/community-first-medical-center) |
 | Illinois | Graham Hospital Association | N/A | `chargemaster.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/graham-hospital-association) |
 | Illinois | Hammond Henry Hospital | 36-6008003 | `366008003_hammondhenryhospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/hammond-henry-hospital) |
+| Illinois | Marianjoy Rehabilitation Hospital | N/A | `northwestern-medicine-marianjoy-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/marianjoy-rehabilitation-hospital) |
+| Illinois | Mason District Hospital | N/A | `ACA-Price-Transparency22.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/mason-district-hospital) |
+| Illinois | Midwest Medical Center | N/A | `EIN_Midwest_Medical_Center_Hospital_and_Clinic_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/midwest-medical-center) |
+| Illinois | Northwestern Lake Forest Hospital | N/A | `northwestern-medicine-lake-forest-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-lake-forest-hospital) |
+| Illinois | Northwestern Medicine Central Dupage Hospital | N/A | `northwestern-medicine-central-dupage-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-central-dupage-hospital) |
+| Illinois | Northwestern Medicine Delnor Community Hospital | N/A | `northwestern-medicine-delnor-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-delnor-community-hospital) |
+| Illinois | Northwestern Medicine Kishwaukee Hospital | N/A | `northwestern-medicine-kishwaukee-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-kishwaukee-hospital) |
 | Illinois | Northwestern Medicine Mchenry Hospital | N/A | `northwestern-medicine-mchenry-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-mchenry-hospital) |
+| Illinois | Northwestern Medicine Valley West Hospital | N/A | `northwestern-medicine-valley-west-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-medicine-valley-west-hospital) |
+| Illinois | Northwestern Memorial Hospital | N/A | `northwestern-memorial-hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/northwestern-memorial-hospital) |
+| Illinois | Pinckneyville Community Hospital | 37-6006955 | `376006955 Pinckneyville Community Hospital Standard Charges v072222.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/pinckneyville-community-hospital) |
+| Illinois | Red Bud Regional Hospital | N/A | `RedBud_CMList_01_10_2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/red-bud-regional-hospital) |
+| Illinois | Rush University Medical Center | N/A | `2022-07-01_RUSH_UNIVERSITY_MEDICAL_CENTER_index.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/rush-university-medical-center) |
+| Illinois | Sarah D Culbertson Memorial Hospital | N/A | `full_charge_master.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/sarah-d-culbertson-memorial-hospital) |
+| Illinois | St Bernard Hospital | N/A | `Pricing-transp.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/st-bernard-hospital) |
 | Iowa | Buchanan County Health Center | N/A | `BCHC-ChargeMaster_Fee-schedules-FY2023-UPDATED-8.1.22.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/buchanan-county-health-center) |
 | Iowa | Burgess Health Center | 42-0859940 | `420859940_BurgessHealthCenter_service_charges-1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/burgess-health-center) |
 | Iowa | Guttenberg Municipal Hospital | 42-6038728 | `426038728_Guttenberg-Municipal-Hospital_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/guttenberg-municipal-hospital) |
 | Iowa | Lucas County Health Center | N/A | `LCHC-CSV-File-01042022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/lucas-county-health-center) |
 | Iowa | Mahaska Health Partnership | N/A | `Mahaska Health Partnership.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/mahaska-health-partnership) |
+| Iowa | Methodist Jennie Edmundson | 42-0680355 | `42-0680355_jennie-edmundson-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/methodist-jennie-edmundson) |
+| Iowa | Mitchell County Regional Health | N/A | `chargemaster-fy23.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/mitchell-county-regional-health) |
 | Iowa | Wayne County Hospital | 42-6038180 | `426038180_WayneCountyHospital_service_charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/wayne-county-hospital) |
 | Kansas | Ellinwood District Hospital | N/A | `Ellinwood District Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/ellinwood-district-hospital) |
 | Kansas | Gove County Medical Center | N/A | `Machine-Readable-Chargemaster.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/gove-county-medical-center) |
@@ -744,6 +855,9 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Kansas | Kansas Spine & Specialty Hospital, Llc | 48-1251730 | `481251730_kb-kansas-spine-hospital_standardchargesCDM_2022031711555628.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
 | Kansas | Kansas Surgery & Recovery Center | 48-1148580 | `48-1148580_Kansas Surgery and Recovery Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-surgery-recovery-center) |
 | Kansas | Kearny County Hospital | N/A | `CHARGEMASTER-2020-MRF.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kearny-county-hospital) |
+| Kansas | Menorah Medical Center | 48-1301826 | `48-1301826_menorah-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/menorah-medical-center) |
+| Kansas | Nmc Health | N/A | `NMC_WebSite_Prices_12012020.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/nmc-health) |
+| Kansas | Prairie View Inc | N/A | `Standard_Charges_10012022.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/prairie-view-inc) |
 | Kentucky | Arh Our Lady Of The Way | 45-2696517 | `Arh Our Lady Of The Way.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/arh-our-lady-of-the-way) |
 | Kentucky | Barbourville Arh Hospital | 45-2696517 | `Barbourville Arh Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/barbourville-arh-hospital) |
 | Kentucky | Frankfort Regional Medical Center | 61-0859329 | `61-0859329_frankfort-regional-medical-ctr_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/frankfort-regional-medical-center) |
@@ -751,6 +865,11 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Kentucky | Harlan Arh Hospital | 52-0795508 | `Harlan Arh Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/harlan-arh-hospital) |
 | Kentucky | Hazard Arh Regional Medical Center | N/A | `Hazard Arh Regional Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/hazard-arh-regional-medical-center) |
 | Kentucky | Highlands Arh Regional Medical Center | 82-2577178 | `Highlands Arh Regional Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/highlands-arh-regional-medical-center) |
+| Kentucky | Mary Breckinridge Arh Hospital | 45-2696517 | `452696517-Mary-Breckinridge-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/mary-breckinridge-arh-hospital) |
+| Kentucky | Mcdowell Arh Hospital | 52-0795508 | `520795508-McDowell-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/mcdowell-arh-hospital) |
+| Kentucky | Middlesboro Appalachian Regional Healthcare Hospit | 52-0795508 | `520795508-Middlesboro-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/middlesboro-appalachian-regional-healthcare-hospit) |
+| Kentucky | Morgan County Arh Hospital | 52-0795508 | `520795508-Morgan-County-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/morgan-county-arh-hospital) |
+| Kentucky | Paintsville Arh Hospital | 82-2577178 | `822577178-Paintsville-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/paintsville-arh-hospital) |
 | Kentucky | Tug Valley Arh Regional Medical Center | 52-0795508 | `520795508-Tug-Valley-ARH-Hospital-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/tug-valley-arh-regional-medical-center) |
 | Louisiana | Apollo Behavioral Health Hospital, L L C | N/A | `Apollo Behavioral Health Hospital, L L C.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
 | Louisiana | Avoyelles Hospital | 81-3465468 | `Avoyelles Hospital.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/avoyelles-hospital) |
@@ -765,9 +884,20 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Louisiana | Louisiana Extended Care Hospital Of Lafayette | N/A | `LafayetteByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-lafayette) |
 | Louisiana | Louisiana Extended Care Hospital Of Natchitoches | N/A | `NatchitochesByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-natchitoches) |
 | Louisiana | Louisiana Extended Care Hospital Of West Monroe | N/A | `WestMonroeByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/louisiana-extended-care-hospital-of-west-monroe) |
+| Louisiana | Northshore Extended Care Hospital | N/A | `Nothshore-Extended-Care-Hospital-Chargemaster-LTAC.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/northshore-extended-care-hospital) |
+| Louisiana | Oakdale Community Hospital | 81-3465783 | `813465783_OAKDALE COMMUNITY HOSPITAL_standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/oakdale-community-hospital) |
+| Louisiana | Perimeter Behavioral Hospital Of New Orleans | N/A | `standard_charges_new_orleans_.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/perimeter-behavioral-hospital-of-new-orleans) |
 | Louisiana | Pointe Coupee General Hospital | 01-0223482 | `01-0223482_millinocketregionalhospital_standardcharges-070122.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/pointe-coupee-general-hospital) |
+| Louisiana | River Place Behavioral Health | N/A | `river_place_standard_pricing_2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/river-place-behavioral-health) |
+| Louisiana | Riverbridge Specialty Hospital | N/A | `chargemaster_1120.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/riverbridge-specialty-hospital) |
+| Louisiana | Sage Specialty Hospital | N/A | `Sage-Specialty-Hospital-Chargemaster.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sage-specialty-hospital) |
+| Louisiana | Specialty Hospital | 27-0237126 | `1124_pdf_1_27-0237126_specialty-extended-care-hospital-of-monroe-dba-specialty-hospital_standardcharges--1-.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/specialty-hospital) |
 | Louisiana | St Landry Extended Care Hospital | N/A | `StLandryByDesc.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/st-landry-extended-care-hospital) |
 | Louisiana | Sterling Surgical Hospital | N/A | `Hospital-Pricing-Information.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sterling-surgical-hospital) |
+| Maine | Millinocket Regional Hospital | N/A | `Millinocket-Regional-Hospital-Chargemaster-070122-1.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/millinocket-regional-hospital) |
+| Maine | Penobscot Valley Hospital | N/A | `PVH-2022-Chargemaster.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/penobscot-valley-hospital) |
+| Maine | Redington Fairview General Hospital | N/A | `Copy+of+CHARGE-MASTER-20211001+-+WITH+CPT-NDC.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/redington-fairview-general-hospital) |
+| Maine | St Joseph Hospital | N/A | `CDMGEISINGERHOLYSPIRITHOSPITAL-101220_0.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/st-joseph-hospital) |
 | Maryland | Howard County General Hospital | 52-2093120 | `522093120_HowardCountyGeneralHospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/howard-county-general-hospital) |
 | Maryland | Johns Hopkins Bayview Medical Center | 52-1341890 | `521341890_JohnsHopkinsBayview_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/johns-hopkins-bayview-medical-center) |
 | Maryland | MedStar Franklin Square Medical Center | 52-0608007 | `520608007_medstar-franklin-square-medical-center_standard-charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/medstar-franklin-square-medical-center) |
@@ -784,6 +914,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Massachusetts | Boston Medical Center - Transplant Center | N/A | `BostonMedicalCenter_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/boston-medical-center-transplant-center) |
 | Massachusetts | Health Alliance - Clinton Hospital | 04-2103555 | `Health Alliance - Clinton Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/health-alliance-clinton-hospital) |
 | Massachusetts | Hebrew Rehabilitation Center | N/A | `CSV_Hebrew Rehab Center_Standard Charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
+| Massachusetts | Marlborough Hospital | 04-2104693 | `042104693_MARLBOROUGH_OPSTANDARDCHARGES_061022.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/marlborough-hospital) |
 | Michigan | Aspirus Ironwood Hospital | 38-2908586 | `382908586_aspirus-ironwood-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ironwood-hospital) |
 | Michigan | Aspirus Keweenaw Hospital | 38-1443361 | `381443361_aspirus-keweenaw-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-keweenaw-hospital) |
 | Michigan | Aspirus Ontonagon Hospital, Inc | 26-0806477 | `260806477_aspirus-ontonagon-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/aspirus-ontonagon-hospital-inc) |
@@ -799,12 +930,31 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Michigan | Henry Ford Health Wyandotte Hospital | N/A | `105000 PARENT HFHS WYANDOTTE standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/henry-ford-health-wyandotte-hospital) |
 | Michigan | Insight Surgical Hospital | 13-4257646 | `13-4257646_Insight-Surgical-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/insight-surgical-hospital) |
 | Michigan | Karmanos Cancer Center | 38-1613280 | `38-1613280_KarmanosCancerInstitute_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/karmanos-cancer-center) |
+| Michigan | Mclaren Bay Special Care | 38-3161753 | `38-3161753_McLarenBaySpecialCare_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-bay-special-care) |
+| Michigan | Mclaren Caro Region | 38-3426063 | `38-3426063_McLarenCaroCommunityHospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-caro-region) |
+| Michigan | Mclaren Central Michigan | 38-1420304 | `38-1420304_McLarenCentral_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-central-michigan) |
+| Michigan | Mclaren Flint | 38-2383119 | `38-2383119_McLarenFlint_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-flint) |
+| Michigan | Mclaren Greater Lansing | 38-1434090 | `38-1434090_McLarenGreaterLansing_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-greater-lansing) |
+| Michigan | Mclaren Lapeer Region | 38-2689033 | `38-2689033_McLarenLapeer_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-lapeer-region) |
+| Michigan | Mclaren Macomb | 38-1218516 | `38-1218516_McLarenMacomb_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-macomb) |
+| Michigan | Mclaren Northern Michigan | 38-2146751 | `38-2146751_McLarenNorthernMichigan_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-northern-michigan) |
+| Michigan | Mclaren Oakland | 38-1428164 | `38-1428164_McLarenOakland_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-oakland) |
+| Michigan | Mclaren Port Huron | 38-1369611 | `38-1369611_McLarenPortHuron_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-port-huron) |
+| Michigan | Mclaren Thumb Region | 38-1474929 | `38-1474929_McLarenThumbRegion_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-thumb-region) |
 | Michigan | Sparrow Carson Hospital | N/A | `sparrow-carson-hospital-machine-readable-file-2022-revised_0.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-carson-hospital) |
+| Michigan | Sparrow Clinton Hospital | N/A | `sparrow-clinton-hospital-machine-readable-file-2022-revised_0.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-clinton-hospital) |
+| Michigan | Sparrow Eaton Hospital | N/A | `sparrow-eaton-hospital-machine-readable-file-2022-revised_0.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-eaton-hospital) |
+| Michigan | Sparrow Ionia Hospital | N/A | `sparrow-ionia-hospital-machine-readable-file-2022-revised_0.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-ionia-hospital) |
 | Minnesota | Cook Hospital | N/A | `Price-Transparency-CSV-for-CookHospital-1-8-2021.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/cook-hospital) |
 | Minnesota | Johnson Memorial Hospital | N/A | `JMHSChargemaster-Master-File-2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/johnson-memorial-hospital) |
 | Minnesota | Lake Region Healthcare Corporation | 41-0730602 | `Lake Region Healthcare Corporation.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lake-region-healthcare-corporation) |
 | Minnesota | Lakeview Memorial Hospital | N/A | `Lakeview Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/lakeview-memorial-hospital) |
+| Minnesota | Murray County Memorial Hospital | N/A | `Push_Chargemaster_21.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/murray-county-memorial-hospital) |
 | Minnesota | Olivia Hospital & Clinic | N/A | `olivia-hospital-standard-charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/olivia-hospital-clinic) |
+| Minnesota | Park Nicollet Methodist Hospital | N/A | `methodist-hospital-standard-charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/park-nicollet-methodist-hospital) |
+| Minnesota | Prairie Ridge Hospital And Health Services | 41-1763968 | `411763968_prairie-ridge-hospital-and-health-services_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/prairie-ridge-hospital-and-health-services) |
+| Minnesota | Regions Hospital | N/A | `regions-hospital-standard-charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/regions-hospital) |
+| Minnesota | St Gabriels Hospital | 41-0721642 | `410721642_St-Gabriels-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/minnesota/st-gabriels-hospital) |
 | Mississippi | Choctaw Regional Medical Center | N/A | `CRMC-Standard-Charges1.1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
 | Mississippi | Covington County Hospital Cah | N/A | `Patient-Pricing-Reference.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
 | Mississippi | Doctors Hosp- | 31-4394942 | `31-4394942_doctors_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/doctors-hosp) |
@@ -812,11 +962,17 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Mississippi | Franklin County Memorial Hospital | N/A | `Franklin County Memorial Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/franklin-county-memorial-hospital) |
 | Mississippi | Magee General Hospital | N/A | `MGH-Item-Master-as-of-06.09.2022-CSV.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
 | Mississippi | Memorial Hospital At Gulfport | N/A | `Memorial_Hospital_Gulfport_Chargemaster_2021.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/memorial-hospital-at-gulfport) |
+| Mississippi | Panola Medical Center | 83-2451967 | `832451967_PANOLA MEDICAL CENTER_standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/panola-medical-center) |
+| Mississippi | Riverside Hosp | 31-4394942 | `31-4394942_riverside_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/riverside-hosp) |
+| Mississippi | South Sunflower County Hospital | 97-3403108 | `de338e_fadedb59d4064d12b80a756d31c05858.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/south-sunflower-county-hospital) |
 | Missouri | Belton Regional Medical Center | 20-0851062 | `20-0851062_belton-regional-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/belton-regional-medical-center) |
 | Missouri | Centerpoint Medical Center | 45-0503121 | `45-0503121_centerpoint-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/centerpoint-medical-center) |
 | Missouri | Excelsior Springs Hospital | N/A | `CDM-Price-List-01.01.2022.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/excelsior-springs-hospital) |
 | Missouri | Lafayette Regional Health Center | 48-1301817 | `48-1301817_lafayette-regional-health-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/lafayette-regional-health-center) |
 | Missouri | Lakeland Behavioral Health System | N/A | `Artesia-General-Hospital-CMS-08-25-2022-v2.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/lakeland-behavioral-health-system) |
+| Missouri | Mercy Rehabilitation Hospital St Louis | N/A | `mercy-rehab-hospital-st-louis-price-transparency.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/mercy-rehabilitation-hospital-st-louis) |
+| Missouri | Nevada Regional Medical Center | 44-6000696 | `446000696 Nevada Regional Medical Center standard charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/nevada-regional-medical-center) |
+| Missouri | Perimeter Behavioral Hospital Of Springfield | N/A | `standard_charges_springfield.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/perimeter-behavioral-hospital-of-springfield) |
 | Montana | Beartooth Billings Clinic | N/A | `Beartooth Billings Clinic.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/montana/beartooth-billings-clinic) |
 | Montana | Big Horn Hospital | 81-0384618 | `Copy-of-810384618_big-horn-hospital_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/montana/big-horn-hospital) |
 | Montana | Clark Fork Valley Hospital | 81-0475376 | `810475376_cfvh_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/montana/clark-fork-valley-hospital) |
@@ -824,11 +980,17 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Nebraska | Bellevue Medical Center, Llc | N/A | `BellevueMedicalCenter_StandardCharges_20201224.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/bellevue-medical-center-llc) |
 | Nebraska | Brown County Hospital | 47-0532256 | `470532256_brown-county-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/brown-county-hospital) |
 | Nebraska | Genoa Community Hospital | 47-6006197 | `476006197_genoa-medical-facilities_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/genoa-community-hospital) |
+| Nebraska | Methodist Fremont Health | 83-1362276 | `83-1362276_methodist-fremont-health_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/methodist-fremont-health) |
 | Nebraska | Nemaha County Hospital | 47-0471042 | `470471042_Nemaha-County-Hospital_standard-charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/nemaha-county-hospital) |
+| Nebraska | Providence Medical Center | N/A | `Chargemaster-Website-12-4-18.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/providence-medical-center) |
 | Nevada | Desert Springs Hospital | 23-2947273 | `232947273_desert-springs-hospital-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/desert-springs-hospital) |
 | Nevada | Henderson Hospital | 81-1112022 | `811112022_henderson-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/henderson-hospital) |
 | Nevada | Horizon Specialty Hospital | N/A | `Horizon Specialty Hospital.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/horizon-specialty-hospital) |
+| Nevada | Sana Behavioral Health-las Vegas | N/A | `ea699e_0b50e367ebb04c0a9ed61f9bd7c1e824.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/sana-behavioral-health-las-vegas) |
+| Nevada | South Lyon Medical Center | N/A | `SLMC-Pricing-Transparency-Report-.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/south-lyon-medical-center) |
+| Nevada | Spring Valley Hospital Medical Center | 72-1549752 | `721549752_spring-valley-hospital-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/spring-valley-hospital-medical-center) |
 | Nevada | Valley Hospital Medical Center | 23-2973511 | `232973511_valley-hospital-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nevada/valley-hospital-medical-center) |
+| New Hampshire | Speare Memorial Hospital | N/A | `FY_2020_Price_Transparency_File.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-hampshire/speare-memorial-hospital) |
 | New Hampshire | Upper Connecticut Valley Hospital | N/A | `Chargemaster-10-1-19-for-website-posting.xls` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-hampshire/upper-connecticut-valley-hospital) |
 | New Jersey | Bayshore Medical Center | N/A | `BMC-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/bayshore-medical-center) |
 | New Jersey | Cooper University Hospital | 21-0634462 | `210634462_CooperUniversityHealthCare_standardcharges_update.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/cooper-university-hospital) |
@@ -838,16 +1000,26 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | New Jersey | Inspira Medical Center Woodbury | 21-0634484 | `210634484_HPI-CDM_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-woodbury) |
 | New Jersey | Inspira Medical center Vineland | 21-0634484 | `210634484_HPI-CDM_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/inspira-medical-center-vineland) |
 | New Jersey | Jfk University Medical Center | N/A | `JFK-JRI-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/jfk-university-medical-center) |
+| New Jersey | Palisades Medical Center | N/A | `PMC-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/palisades-medical-center) |
+| New Jersey | Raritan Bay Medical Center | N/A | `RBMC-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/raritan-bay-medical-center) |
+| New Jersey | Riverview Medical Center | N/A | `RMC-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/riverview-medical-center) |
+| New Jersey | Southern Ocean Medical Center | N/A | `SOMC-Chargemaster-2022-02.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/southern-ocean-medical-center) |
 | New Mexico | Covenant Health Hobbs Hospital | 75-2426010 | `752426010_covenant-hospital-plainview_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/covenant-health-hobbs-hospital) |
 | New Mexico | Guadalupe County Hospital | N/A | `Charge+Master+effective+07-01-20.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
 | New York | Adirondack Medical Center - Saranac Lake | 14-1731786 | `Adirondack Medical Center - Saranac Lake.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/adirondack-medical-center-saranac-lake) |
 | New York | Calvary Hospital Inc | 13-1740274 | `131740274_CalvaryHospital_standardcharges.csv-1.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/calvary-hospital-inc) |
 | New York | Maimonides Medical Center | N/A | `Maimonides Medical Center.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/maimonides-medical-center) |
+| New York | Nassau University Medical Center | 11-3465690 | `113465690-Nassau-University-Medical-Center-Standard-Charges-2.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/nassau-university-medical-center) |
 | New York | Westfield Memorial Hospital | 16-0743222 | `160743222_HPI-CDM---Westfield_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-york/westfield-memorial-hospital) |
 | Ohio | Adena Fayette Medical Center | N/A | `Adena-Fayette-Medical-Center-Price-Transparency-Standard-Charges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/adena-fayette-medical-center) |
 | Ohio | Berger Hospital | 38-4105653 | `38-4105653_berger_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/berger-hospital) |
 | Ohio | Dublin Methodist Hospital | 31-4394942 | `31-4394942_dublin_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/dublin-methodist-hospital) |
 | Ohio | Hardin Memorial Hospital | 31-4440479 | `31-4440479_hardin_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/hardin-memorial-hospital) |
+| Ohio | Marion General Hospital | 31-1070877 | `31-1070877_marion_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/marion-general-hospital) |
+| Ohio | Mclaren St Luke's | N/A | `McLaren_St_Lukes_Shoppable_Services.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/mclaren-st-luke-s) |
+| Ohio | Ohio Orthopedic Surgery Institute Llc | 31-4394942 | `31-4394942_grove-city_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/ohio-orthopedic-surgery-institute-llc) |
+| Ohio | Ohiohealth Shelby Hospital | 34-0714456 | `34-0714456_shelby_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/ohiohealth-shelby-hospital) |
+| Oklahoma | Mercy Rehabilitation Hospital Oklahoma City | N/A | `irf-pricing-transparency-okc-rehabilitation-hospital.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/mercy-rehabilitation-hospital-oklahoma-city) |
 | Oregon | Pioneer Memorial Hospital | 46-0260288 | `460260288_pioneer-memorial-hospital-and-health-services_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/oregon/pioneer-memorial-hospital) |
 | Pennsylvania | AHN Grove City | 25-1340370 | `251340370_HPI-CDM---Grove-City_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/ahn-grove-city) |
 | Pennsylvania | Albert Einstein Medical Center | 23-1396794 | `231396794-1902805245_albert-einstein-medical-center_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/albert-einstein-medical-center) |
@@ -883,12 +1055,14 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Pennsylvania | OSS Health | 80-0458999 | `800458999_OSS-Orthopaedic-Hospital-LLC_standard-charges-1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/oss-health) |
 | Pennsylvania | Penn Highlands Brookville | N/A | `PHH DRG CDM.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-highlands-brookville) |
 | Pennsylvania | Penn Highlands Tyrone | N/A | `PHT Charge Master 072021.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-highlands-tyrone) |
+| Pennsylvania | Penn State Health Hampden Medical Center | 85-1608328 | `851608328_Penn State Health Hampden Medical Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-hampden-medical-center) |
 | Pennsylvania | Penn State Health Hershey Medical Center | N/A | `Price%20Transparency%20File%20FINAL%201-18-22%20HMC.txt` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-hershey-medical-center) |
 | Pennsylvania | Penn State Health Holy Spirit Medical Center | N/A | `Price%20Transparency%20File%20FINAL%201-18-22%20HSMC.txt` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-holy-spirit-medical-center) |
 | Pennsylvania | Penn State Health St. Joseph Center | N/A | `Price%20Transparency%20File%20FINAL%201-18-22%20SJ.txt` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/penn-state-health-st-joseph-center) |
 | Pennsylvania | Physicians Care Surgical Hospital | 26-1239962 | `261239962_Physicians Care Surgical Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/physicians-care-surgical-hospital) |
 | Pennsylvania | Punxsutawney Area Hospital | N/A | `download` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/punxsutawney-area-hospital) |
 | Pennsylvania | Rothman Orthopaedic Specialty Hospital | 27-0260289 | `270260289_Rothman Orthopaedic Specialty Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/rothman-orthopaedic-specialty-hospital) |
+| Pennsylvania | Roxbury Treatment Center | 20-3782249 | `203782249-roxbury-standard_charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/roxbury-treatment-center) |
 | Pennsylvania | Saint Vincent Hospital | 25-0965547 | `250965547_HPI-CDM---St.-Vincent_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/saint-vincent-hospital) |
 | Pennsylvania | Temple University Hospital | N/A | `tuh-machine-readable-v1.1.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/temple-university-hospital) |
 | Pennsylvania | The Horsham Clinic | 23-2842434 | `232842434-horsham-standard_charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/the-horsham-clinic) |
@@ -899,7 +1073,14 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Pennsylvania | Wexford Hospital | N/A | `_HPI-CDM---Wexford_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wexford-hospital) |
 | Pennsylvania | Wills Eye Hospital | N/A | `Wills-Eye-Hospital-standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wills-eye-hospital) |
 | South Carolina | Aiken Regional Medical Center | 23-2791808 | `232791808_aiken-regional-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/south-carolina/aiken-regional-medical-center) |
+| Tennessee | Perimeter Behavioral Center Of Jackson | N/A | `standard_charges_jackson.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/tennessee/perimeter-behavioral-center-of-jackson) |
 | Texas | Clay County Memorial Hospital | 75-6000727 | `75-6000727_clay-county-memorial-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/clay-county-memorial-hospital) |
 | Texas | Lamb Healthcare Center | N/A | `9.29.22chargemaster.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/lamb-healthcare-center) |
+| Texas | North Texas Medical Center | 83-1683025 | `831683025_north-texas-medical-center_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/north-texas-medical-center) |
+| Texas | Northwest Texas Hospital | 23-2238976 | `232238976_northwest-texas-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/northwest-texas-hospital) |
+| Texas | Perimeter Behavioral Hospital Of Arlington | N/A | `standard_charges_arlington_.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/perimeter-behavioral-hospital-of-arlington) |
+| Texas | Perimeter Behavioral Hospital Of Dallas | N/A | `standard_charges_garland_.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/perimeter-behavioral-hospital-of-dallas) |
+| Texas | San Angelo Community Medical Center | 75-2559845 | `75-2559845_shannonmedicalcentersouth_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/san-angelo-community-medical-center) |
+| Texas | Shannon Medical Center | 75-2559845 | `75-2559845_shannonmedicalcenter_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/shannon-medical-center) |
 
 </details>
