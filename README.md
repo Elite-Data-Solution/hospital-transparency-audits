@@ -3,9 +3,9 @@
 
 **Regulatory Auditor:** Sentinel Auditor (Sentinel Tayf 8000)  
 **National Milestone:** Mission to audit all 8,000 licensed US hospitals by the end of 2027  
-**Current Production Ingestion:** 500 Facilities across 50 States (29,668,304 Charge Records · 1,902,396 Statutory Defects)  
+**Current Production Ingestion:** 500 Facilities across 50 States (30,906,703 Charge Records · 1,922,735 Statutory Defects)  
 **Governing Federal Standard:** CMS Hospital Price Transparency Mandate (45 CFR Part 180)  
-**Last Index Compilation:** `2026-12-28T14:48:41.524955+00:00`  
+**Last Index Compilation:** `2026-12-29T06:17:57.391232+00:00`  
 **Independent Workpaper Custody:** Elite Data Solution (`audit@elitedatasolution.net`)  
 **Live Public Directory & Portal:** [https://index.elitedatasolution.net](https://index.elitedatasolution.net) · [Legacy Portal Mirror](https://www.elitedatasolution.net/hospital-price-transparency-index)
 
@@ -16,11 +16,11 @@
 | Regulatory Inspection Metric | Aggregate Volume | Statutory Audit Context |
 | :--- | :--- | :--- |
 | **Total Facilities Audited** | **500** | Total hospital Machine-Readable File (MRF) endpoints ingested |
-| **100% Compliant Facilities** | **11** | Standard charge files verifying 100% data completeness with zero detected defects |
-| **Non-Compliant Facilities** | **485** | Files exhibiting structural syntax, schema, pricing, or CMS rule non-compliance |
+| **100% Compliant Facilities** | **17** | Standard charge files verifying 100% data completeness with zero detected defects |
+| **Non-Compliant Facilities** | **479** | Files exhibiting structural syntax, schema, pricing, or CMS rule non-compliance |
 | **Statutorily Obstructed Facilities** | **4** | Facilities deploying automated bot blockers / WAF walls in violation of 45 CFR § 180.50 |
-| **Total Chargemaster Rows Scanned** | **29,668,304** | Total individual standard charge records algorithmically inspected |
-| **Total Compliance Defects Cataloged** | **1,902,396** | Total statutory infractions isolated and documented across workpapers |
+| **Total Chargemaster Rows Scanned** | **30,906,703** | Total individual standard charge records algorithmically inspected |
+| **Total Compliance Defects Cataloged** | **1,922,735** | Total statutory infractions isolated and documented across workpapers |
 
 ---
 
@@ -33,52 +33,52 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Bibb Medical Center** | Alabama | 99.2% | **A+** | 2,620 | 23 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/bibb-medical-center) |
 | **Children's Hospital Of Alabama** | Alabama | 100.0% | **A+** | 5,760 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/children-s-hospital-of-alabama) |
-| **East Alabama Medical Center** | Alabama | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/east-alabama-medical-center) |
+| **East Alabama Medical Center** | Alabama | 59.0% | **F** | 139,161 | 68,215 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/east-alabama-medical-center) |
 | **Encompass Health Lakeshore Rehabilitation Hospital** | Alabama | 86.3% | **B** | 26,934 | 5,335 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-lakeshore-rehabilitation-hospital) |
 | **Encompass Health Rehabilitation Hospital Gadsden** | Alabama | 92.9% | **A-** | 46,069 | 4,193 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-rehabilitation-hospital-gadsden) |
 | **Encompass Health Rehabilitation Hospital North Al** | Alabama | 87.7% | **B+** | 26,487 | 4,574 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-rehabilitation-hospital-north-al) |
 | **Encompass Health Rehabilitation Hospital Of Dothan** | Alabama | 87.3% | **B+** | 25,500 | 4,573 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-rehabilitation-hospital-of-dothan) |
 | **Encompass Health Rehabilitation Hospital Of Shelby** | Alabama | 86.1% | **B** | 26,284 | 5,333 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-rehabilitation-hospital-of-shelby) |
 | **Encompass Rehabilitation Hospital Of Montgomery** | Alabama | 88.1% | **B+** | 25,132 | 4,194 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-rehabilitation-hospital-of-montgomery) |
-| **Noland Hospital Anniston Ii, Llc** | Alabama | 82.5% | **B-** | 18,029 | 502 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-anniston-ii-llc) |
-| **Noland Hospital Birmingham Ii, Llc** | Alabama | 83.2% | **B** | 4,387 | 86 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-birmingham-ii-llc) |
-| **Noland Hospital Dothan Ii, Llc** | Alabama | 82.9% | **B-** | 20,528 | 501 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-dothan-ii-llc) |
-| **Noland Hospital Tuscaloosa Ii, Llc** | Alabama | 81.8% | **B-** | 10,599 | 408 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-tuscaloosa-ii-llc) |
+| **Noland Hospital Anniston Ii, LLC** | Alabama | 82.5% | **B-** | 18,029 | 502 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-anniston-ii-llc) |
+| **Noland Hospital Birmingham Ii, LLC** | Alabama | 83.2% | **B** | 4,387 | 87 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-birmingham-ii-llc) |
+| **Noland Hospital Dothan Ii, LLC** | Alabama | 82.9% | **B-** | 20,528 | 501 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-dothan-ii-llc) |
+| **Noland Hospital Tuscaloosa Ii, LLC** | Alabama | 81.8% | **B-** | 10,599 | 408 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-tuscaloosa-ii-llc) |
 | **North Alabama Medical Center** | Alabama | 99.4% | **A+** | 4,310 | 31 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/north-alabama-medical-center) |
 | **Regional Rehabilitation Hospital** | Alabama | 86.7% | **B** | 25,881 | 4,955 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/regional-rehabilitation-hospital) |
-| **Russellville Hospital** | Alabama | 100.0% | **A+** | 10,647 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/russellville-hospital) |
+| **Russellville Hospital** | Alabama | 100.0% | **A+** | 10,647 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/russellville-hospital) |
 | **Shoals Hospital** | Alabama | 99.5% | **A+** | 6,286 | 52 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/shoals-hospital) |
 | **Springhill Memorial Hospital** | Alabama | 100.0% | **A+** | 11,448 | 16 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/springhill-memorial-hospital) |
 | **Tanner Medical Center-east Alabama** | Alabama | 91.8% | **A-** | 10,660 | 1,130 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/tanner-medical-center-east-alabama) |
 | **Troy Regional Medical Center** | Alabama | 93.5% | **A** | 8,203 | 728 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/troy-regional-medical-center) |
 | **Washington County Hospital** | Alabama | 95.8% | **A** | 92,668 | 4,778 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alabama/washington-county-hospital) |
 | **Maniilaq Health Center** | Alaska | 53.0% | **F** | 9,403 | 4,394 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/maniilaq-health-center) |
-| **Mt. Edgecumbe Medical Center** | Alaska | 93.3% | **A** | 16,137 | 1,372 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/mt-edgecumbe-medical-center) |
+| **Mt. Edgecumbe Medical Center** | Alaska | 93.3% | **A** | 16,137 | 1,368 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/mt-edgecumbe-medical-center) |
 | **PeaceHealth Ketchikan Medical Center** | Alaska | 59.0% | **F** | 39,634 | 57,395 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/peacehealth-ketchikan-medical-center) |
 | **Providence Alaska Children's Hospital** | Alaska | 99.0% | **A+** | 430,470 | 5,251 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/providence-alaska-children-s-hospital) |
 | **Providence Alaska Medical Center** | Alaska | 99.0% | **A+** | 430,470 | 5,251 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/providence-alaska-medical-center) |
 | **Providence Kodiak Island Medical Center** | Alaska | 84.0% | **B** | 349,595 | 4,283 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/providence-kodiak-island-medical-center) |
 | **Providence Seward Medical Center** | Alaska | 84.7% | **B** | 10,188 | 28 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/providence-seward-medical-center) |
 | **Providence Valdez Medical Center** | Alaska | 84.0% | **B** | 329,845 | 3,817 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/providence-valdez-medical-center) |
-| **Searhc Wrangell Medical Center-cah** | Alaska | 93.1% | **A** | 15,424 | 1,358 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/searhc-wrangell-medical-center-cah) |
+| **Searhc Wrangell Medical Center-cah** | Alaska | 93.1% | **A** | 15,424 | 1,354 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/searhc-wrangell-medical-center-cah) |
 | **St Elias Specialty Hospital** | Alaska | 84.0% | **B** | 343,253 | 4,211 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/alaska/st-elias-specialty-hospital) |
 | **Aurora Behavioral Health System** | Arizona | 94.3% | **A** | 23 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/aurora-behavioral-health-system) |
 | **Canyon Vista Medical Center** | Arizona | 94.1% | **A** | 6,621 | 494 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/canyon-vista-medical-center) |
-| **Copper Queen Community Hospital** | Arizona | 94.4% | **A** | 77,845 | 5,408 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/copper-queen-community-hospital) |
+| **Copper Queen Community Hospital** | Arizona | 94.5% | **A** | 77,845 | 5,308 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/copper-queen-community-hospital) |
 | **Encompass Health Rehab Hospital Of Scottsdale** | Arizona | 91.4% | **A-** | 94,468 | 10,684 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/encompass-health-rehab-hospital-of-scottsdale) |
 | **Encompass Health Rehabilitation Hospital Of East V** | Arizona | 91.4% | **A-** | 94,453 | 10,685 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/encompass-health-rehabilitation-hospital-of-east-v) |
 | **Encompass Health Rehabilitation Hospital Of Northw** | Arizona | 91.6% | **A-** | 94,065 | 10,297 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/encompass-health-rehabilitation-hospital-of-northw) |
 | **Encompass Health Rehabilitation Institute Of Tucso** | Arizona | 91.9% | **A-** | 93,657 | 9,913 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/encompass-health-rehabilitation-institute-of-tucso) |
 | **Encompass Health Valley Of The Sun Rehab Hospital** | Arizona | 90.9% | **A-** | 95,184 | 11,444 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/encompass-health-valley-of-the-sun-rehab-hospital) |
-| **Honorhealth Scottsdale Osborn Medical Center** | Arizona | 99.5% | **A+** | 310,439 | 2,099 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honorhealth-scottsdale-osborn-medical-center) |
-| **Honorhealth Sonoran Crossing Medical Center** | Arizona | 99.1% | **A+** | 218,690 | 2,571 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honorhealth-sonoran-crossing-medical-center) |
-| **Mountain Valley Regional Rehabilitation Hospital** | Arizona | 83.2% | **B** | 24,271 | 511 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/mountain-valley-regional-rehabilitation-hospital) |
+| **Honorhealth Scottsdale Osborn Medical Center** | Arizona | 99.7% | **A+** | 310,439 | 1,640 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honorhealth-scottsdale-osborn-medical-center) |
+| **Honorhealth Sonoran Crossing Medical Center** | Arizona | 99.3% | **A+** | 218,690 | 2,148 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/honorhealth-sonoran-crossing-medical-center) |
+| **Mountain Valley Regional Rehabilitation Hospital** | Arizona | 98.2% | **A+** | 24,271 | 514 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/mountain-valley-regional-rehabilitation-hospital) |
 | **Mt. Graham Regional Medical Center** | Arizona | 59.0% | **F** | 42,862 | 24,634 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/mt-graham-regional-medical-center) |
-| **Oasis Behavioral Health Hospital** | Arizona | 42.9% | **F** | 8,155 | 4,545 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/oasis-behavioral-health-hospital) |
+| **Oasis Behavioral Health Hospital** | Arizona | 42.9% | **F** | 8,155 | 4,546 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/oasis-behavioral-health-hospital) |
 | **Rehabilitation Hospital Of Northern Arizona** | Arizona | 81.5% | **B-** | 12,071 | 510 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/rehabilitation-hospital-of-northern-arizona) |
 | **Sonora Behavioral Health Hospital** | Arizona | 42.1% | **F** | 8,792 | 5,056 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/sonora-behavioral-health-hospital) |
 | **Yuma Rehabilitation Hospital,an Affiliation Of Enc** | Arizona | 86.4% | **B** | 52,214 | 10,294 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arizona/yuma-rehabilitation-hospital-an-affiliation-of-enc) |
-| **Bradley County Medical Center** | Arkansas | 80.5% | **B-** | 284,779 | 15,917 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/bradley-county-medical-center) |
+| **Bradley County Medical Center** | Arkansas | 95.5% | **A** | 284,779 | 15,909 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/bradley-county-medical-center) |
 | **Chi St Vincent Sherwood Rehabilitation Hospital** | Arkansas | 86.1% | **B** | 26,279 | 5,339 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/chi-st-vincent-sherwood-rehabilitation-hospital) |
 | **Encompass Health Rehab Hosp A Partner Of Wash Reg** | Arkansas | 85.2% | **B** | 27,636 | 6,105 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/encompass-health-rehab-hosp-a-partner-of-wash-reg) |
 | **Encompass Health Rehabilitation Hospital** | Arkansas | 86.7% | **B** | 25,924 | 4,964 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/encompass-health-rehabilitation-hospital) |
@@ -90,23 +90,23 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Mena Regional Health System** | Arkansas | 99.8% | **A+** | 77,611 | 547 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/mena-regional-health-system) |
 | **Mercy Rehabilitation Hospital** | Arkansas | 98.8% | **A+** | 371,112 | 15,511 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/mercy-rehabilitation-hospital) |
 | **Perimeter Behavioral Hospital Of West Memphis** | Arkansas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/perimeter-behavioral-hospital-of-west-memphis) |
-| **St Marys Regional Medical Center** | Arkansas | 93.5% | **A** | 2,762 | 223 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/st-marys-regional-medical-center) |
+| **St Marys Regional Medical Center** | Arkansas | 93.6% | **A** | 2,762 | 222 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/st-marys-regional-medical-center) |
 | **Vantage Point Of Northwest Arkansas** | Arkansas | 42.9% | **F** | 8,156 | 4,543 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/arkansas/vantage-point-of-northwest-arkansas) |
 | **Alvarado Parkway Institute Behavioral Health Syste** | California | 98.9% | **A+** | 129 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/alvarado-parkway-institute-behavioral-health-syste) |
 | **Aurora Vista Del Mar Hospital** | California | 96.2% | **A** | 35 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/aurora-vista-del-mar-hospital) |
-| **Bakersfield Behavioral Healthcare Hospital, Llc** | California | 96.9% | **A** | 43 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/bakersfield-behavioral-healthcare-hospital-llc) |
+| **Bakersfield Behavioral Healthcare Hospital, LLC** | California | 96.9% | **A** | 43 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/bakersfield-behavioral-healthcare-hospital-llc) |
 | **Encompass Health Rehabilitation Hospital Of Modest** | California | 91.3% | **A-** | 73,049 | 8,381 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitation-hospital-of-modest) |
 | **Encompass Health Rehabilitation Hospital Of Murrie** | California | 59.0% | **F** | 33,520 | 12,562 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitation-hospital-of-murrie) |
 | **Encompass Health Rehabilitation Hospital Of Tustin** | California | 90.5% | **A-** | 96,011 | 12,187 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitation-hospital-of-tustin) |
 | **Encompass Health Rehabilitaton Hospital Of Bakers** | California | 59.0% | **F** | 31,628 | 10,664 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitaton-hospital-of-bakers) |
-| **Glendora Oaks Behavioral Health Hospital** | California | 98.7% | **A+** | 14,142 | 542 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/glendora-oaks-behavioral-health-hospital) |
-| **Hoag Memorial Hospital Presbyterian** | California | 99.5% | **A+** | 112,566 | 942 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/hoag-memorial-hospital-presbyterian) |
-| **Hollywood Presbyterian Medical Center** | California | 99.6% | **A+** | 567,005 | 3,268 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/hollywood-presbyterian-medical-center) |
-| **Kaiser Foundation Hospital Redwood City** | California | 82.8% | **B-** | 328,536 | 7,694 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/kaiser-foundation-hospital-redwood-city) |
-| **Kaiser Foundation Hospital Walnut Creek** | California | 82.8% | **B-** | 328,536 | 7,694 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/kaiser-foundation-hospital-walnut-creek) |
-| **Kaiser Foundation Hospital Woodland Hills** | California | 80.5% | **B-** | 329,147 | 13,228 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/kaiser-foundation-hospital-woodland-hills) |
+| **Glendora Oaks Behavioral Health Hospital** | California | 98.7% | **A+** | 14,142 | 538 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/glendora-oaks-behavioral-health-hospital) |
+| **Hoag Memorial Hospital Presbyterian** | California | 99.6% | **A+** | 112,566 | 888 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/hoag-memorial-hospital-presbyterian) |
+| **Hollywood Presbyterian Medical Center** | California | 99.7% | **A+** | 567,005 | 2,255 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/hollywood-presbyterian-medical-center) |
+| **Kaiser Foundation Hospital Redwood City** | California | 83.2% | **B** | 328,536 | 5,245 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/kaiser-foundation-hospital-redwood-city) |
+| **Kaiser Foundation Hospital Walnut Creek** | California | 83.2% | **B** | 328,536 | 5,245 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/kaiser-foundation-hospital-walnut-creek) |
+| **Kaiser Foundation Hospital Woodland Hills** | California | 81.2% | **B-** | 329,147 | 10,730 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/kaiser-foundation-hospital-woodland-hills) |
 | **Pacific Grove Hospital** | California | 54.9% | **F** | 13,134 | 4,543 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/pacific-grove-hospital) |
-| **Pacifica Hospital Of The Valley** | California | 99.9% | **A+** | 55,319 | 48 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/pacifica-hospital-of-the-valley) |
+| **Pacifica Hospital Of The Valley** | California | 99.9% | **A+** | 55,319 | 43 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/pacifica-hospital-of-the-valley) |
 | **Providence Redwood Memorial Hospital** | California | 98.9% | **A+** | 362,916 | 4,846 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/providence-redwood-memorial-hospital) |
 | **Providence Santa Rosa Memorial Hospital** | California | 99.1% | **A+** | 476,080 | 5,264 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/providence-santa-rosa-memorial-hospital) |
 | **Providence St Joseph Hospital** | California | 99.0% | **A+** | 436,781 | 5,664 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/providence-st-joseph-hospital) |
@@ -119,21 +119,21 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Vibra Hospital Of Sacramento** | California | 59.0% | **F** | 5,093 | 2,533 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/vibra-hospital-of-sacramento) |
 | **Watsonville Community Hospital** | California | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/watsonville-community-hospital) |
 | **West Hills Hospital Medical Center** | California | 97.1% | **A+** | 273,263 | 18,928 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/west-hills-hospital-medical-center) |
-| **Zuckerberg San Francisco General Hosp & Trauma Ctr** | California | 99.7% | **A+** | 14,320 | 44 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/zuckerberg-san-francisco-general-hosp-trauma-ctr) |
-| **Animas Surgical Hospital, Llc** | Colorado | 99.0% | **A+** | 13,728 | 409 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/animas-surgical-hospital-llc) |
+| **Zuckerberg San Francisco General Hosp & Trauma Ctr** | California | 99.8% | **A+** | 14,320 | 37 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/california/zuckerberg-san-francisco-general-hosp-trauma-ctr) |
+| **Animas Surgical Hospital, LLC** | Colorado | 99.0% | **A+** | 13,728 | 409 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/animas-surgical-hospital-llc) |
 | **Encompass Health Rehab Hospital Of Littleton** | Colorado | 83.0% | **B** | 28,541 | 7,624 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/encompass-health-rehab-hospital-of-littleton) |
 | **Encompass Health Rehabilitation Hospital Of Co Spg** | Colorado | 83.2% | **B** | 29,167 | 7,626 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/encompass-health-rehabilitation-hospital-of-co-spg) |
-| **Grand River Medical Center** | Colorado | 94.2% | **A** | 9,546 | 698 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/grand-river-medical-center) |
+| **Grand River Medical Center** | Colorado | 95.9% | **A** | 9,546 | 474 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/grand-river-medical-center) |
 | **National Jewish Health** | Colorado | 98.8% | **A+** | 2,075 | 90 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/national-jewish-health) |
-| **Northern Colorado Long Term Acute Hosp - Long Term** | Colorado | 85.0% | **B** | 16,949 | 25 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/northern-colorado-long-term-acute-hosp-long-term) |
-| **Northern Colorado Rehabilitation Hospital, Inc** | Colorado | 83.6% | **B** | 27,780 | 502 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/northern-colorado-rehabilitation-hospital-inc) |
+| **Northern Colorado Long Term Acute Hosp - Long Term** | Colorado | 99.9% | **A+** | 16,949 | 19 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/northern-colorado-long-term-acute-hosp-long-term) |
+| **Northern Colorado Rehabilitation Hospital, Inc** | Colorado | 98.4% | **A+** | 27,780 | 505 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/northern-colorado-rehabilitation-hospital-inc) |
 | **Pioneers Medical Center** | Colorado | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/pioneers-medical-center) |
 | **Sedgwick County Memorial Hospital** | Colorado | 98.3% | **A+** | 19,156 | 375 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/sedgwick-county-memorial-hospital) |
 | **Vibra Hospital Of Denver** | Colorado | 59.0% | **F** | 4,823 | 2,537 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/colorado/vibra-hospital-of-denver) |
 | **Encompass Health Rehab Hospital Of Middletown** | Delaware | 92.1% | **A-** | 48,153 | 4,947 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/delaware/encompass-health-rehab-hospital-of-middletown) |
 | **Bridgepoint -national Harbor** | District of Columbia | 84.7% | **B** | 95,132 | 242 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/district-of-columbia/bridgepoint-national-harbor) |
 | **Bridgepoint Hospital Capitol Hill** | District of Columbia | 84.7% | **B** | 95,132 | 242 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/district-of-columbia/bridgepoint-hospital-capitol-hill) |
-| **Aspire Health Partners** | Florida | 80.6% | **B-** | 1,650 | 315 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/aspire-health-partners) |
+| **Aspire Health Partners** | Florida | 99.2% | **A+** | 1,650 | 17 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/aspire-health-partners) |
 | **Calhoun-liberty Hospital** | Florida | 98.7% | **A+** | 66,122 | 1,112 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/calhoun-liberty-hospital) |
 | **Cleveland Clinic Hospital** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/cleveland-clinic-hospital) |
 | **Ed Fraser Memorial Hospital** | Florida | 91.5% | **A-** | 5,761 | 645 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/ed-fraser-memorial-hospital) |
@@ -157,39 +157,39 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Memorial Hospital West** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-hospital-west) |
 | **Memorial Regional Hospital** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/memorial-regional-hospital) |
 | **Mount Sinai Medical Center** | Florida | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/mount-sinai-medical-center) |
-| **Nemours Childrens Hospital, Florida** | Florida | 99.8% | **A+** | 159,813 | 578 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/nemours-childrens-hospital-florida) |
+| **Nemours Childrens Hospital, Florida** | Florida | 99.9% | **A+** | 159,813 | 353 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/nemours-childrens-hospital-florida) |
 | **North Tampa Behavioral Health** | Florida | 42.1% | **F** | 8,776 | 5,032 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/north-tampa-behavioral-health) |
 | **Sea Pines Rehab Hosp Affiliate Of Encompass Health** | Florida | 91.4% | **A-** | 47,221 | 5,335 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/florida/sea-pines-rehab-hosp-affiliate-of-encompass-health) |
 | **Appling Hospital** | Georgia | 84.5% | **B** | 12,558 | 2,954 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/appling-hospital) |
 | **Candler County Hospital** | Georgia | 99.9% | **A+** | 52,437 | 174 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/candler-county-hospital) |
-| **Emory Long Term Acute Care** | Georgia | 84.2% | **B** | 59,203 | 403 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/emory-long-term-acute-care) |
+| **Emory Long Term Acute Care** | Georgia | 99.7% | **A+** | 59,203 | 202 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/emory-long-term-acute-care) |
 | **Encompass Health Rehab Hospital Of Savannah** | Georgia | 92.8% | **A-** | 70,637 | 6,476 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/encompass-health-rehab-hospital-of-savannah) |
 | **Encompass Health Rehabilitation Hospital Cumming** | Georgia | 91.4% | **A-** | 47,250 | 5,334 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/encompass-health-rehabilitation-hospital-cumming) |
 | **Grady Memorial Hospital** | Georgia | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/grady-memorial-hospital) |
 | **Greenleaf Center** | Georgia | 42.9% | **F** | 8,168 | 4,543 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/greenleaf-center) |
-| **Jasper Memorial Hospital** | Georgia | 85.7% | **B** | 50,863 | 10,766 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/jasper-memorial-hospital) |
+| **Jasper Memorial Hospital** | Georgia | 85.7% | **B** | 50,863 | 10,764 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/jasper-memorial-hospital) |
 | **Rehabilitation Hospital Of Henry** | Georgia | 93.1% | **A** | 68,971 | 6,094 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/rehabilitation-hospital-of-henry) |
 | **Rehabilitation Hospital Of Newnan** | Georgia | 95.9% | **A** | 113,749 | 5,714 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/rehabilitation-hospital-of-newnan) |
 | **Riverwoods Behavioral Health System** | Georgia | 42.1% | **F** | 8,781 | 5,032 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/riverwoods-behavioral-health-system) |
 | **Sgmc Berrien Campus** | Georgia | 59.0% | **F** | 12,210 | 7,482 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/sgmc-berrien-campus) |
 | **Sgmc Lanier Campus** | Georgia | 59.0% | **F** | 10,235 | 7,319 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/sgmc-lanier-campus) |
 | **Walton Rehab Hospital, Affiliate Of Encompass Hlth** | Georgia | 90.5% | **A-** | 47,987 | 6,097 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/walton-rehab-hospital-affiliate-of-encompass-hlth) |
-| **Wellstar Cobb Medical Center** | Georgia | 99.3% | **A+** | 222,270 | 1,496 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-cobb-medical-center) |
-| **Wellstar Douglas Hospital** | Georgia | 99.4% | **A+** | 218,541 | 1,351 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-douglas-hospital) |
-| **Wellstar Kennestone Hospital** | Georgia | 99.3% | **A+** | 226,891 | 1,729 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-kennestone-hospital) |
-| **Wellstar North Fulton Hospital** | Georgia | 99.3% | **A+** | 219,251 | 1,703 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-north-fulton-hospital) |
-| **Wellstar Paulding Hospital** | Georgia | 99.4% | **A+** | 217,594 | 1,593 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-paulding-hospital) |
+| **Wellstar Cobb Medical Center** | Georgia | 99.7% | **A+** | 222,270 | 790 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-cobb-medical-center) |
+| **Wellstar Douglas Hospital** | Georgia | 99.7% | **A+** | 218,541 | 738 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-douglas-hospital) |
+| **Wellstar Kennestone Hospital** | Georgia | 99.7% | **A+** | 226,891 | 1,011 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-kennestone-hospital) |
+| **Wellstar North Fulton Hospital** | Georgia | 99.7% | **A+** | 219,251 | 993 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-north-fulton-hospital) |
+| **Wellstar Paulding Hospital** | Georgia | 99.7% | **A+** | 217,594 | 943 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-paulding-hospital) |
 | **Wellstar Spalding Regional Hospital** | Georgia | 99.4% | **A+** | 223,279 | 1,568 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-spalding-regional-hospital) |
 | **Wellstar Sylvan Grove Hospital** | Georgia | 99.1% | **A+** | 125,863 | 1,057 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-sylvan-grove-hospital) |
 | **Wellstar West Georgia Medical Center** | Georgia | 99.2% | **A+** | 227,070 | 2,105 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-west-georgia-medical-center) |
 | **Wellstar Windy Hill Hospital** | Georgia | 99.2% | **A+** | 192,299 | 1,642 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/georgia/wellstar-windy-hill-hospital) |
-| **Mountain View Hospital** | Idaho | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/mountain-view-hospital) |
-| **North Canyon Medical Center** | Idaho | 79.0% | **C+** | 348,324 | 25,784 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/north-canyon-medical-center) |
+| **Mountain View Hospital** | Idaho | 99.5% | **A+** | 46,446 | 254 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/mountain-view-hospital) |
+| **North Canyon Medical Center** | Idaho | 95.6% | **A** | 348,324 | 18,976 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/north-canyon-medical-center) |
 | **Northern Idaho Advanced Care Hospital** | Idaho | 83.6% | **B** | 28,601 | 417 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/northern-idaho-advanced-care-hospital) |
 | **Rehabilitation Hospital Of The Northwest** | Idaho | 82.9% | **B-** | 14,999 | 403 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/rehabilitation-hospital-of-the-northwest) |
 | **Saint Alphonsus Regional Rehabilitation Hospital** | Idaho | 94.5% | **A** | 112,404 | 7,614 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/saint-alphonsus-regional-rehabilitation-hospital) |
 | **Vibra Hospital Of Boise** | Idaho | 59.0% | **F** | 4,705 | 2,531 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/idaho/vibra-hospital-of-boise) |
-| **Gateway Regional Medical Center** | Illinois | 83.2% | **B** | 80,771 | 1,637 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/gateway-regional-medical-center) |
+| **Gateway Regional Medical Center** | Illinois | 98.3% | **A+** | 80,771 | 1,636 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/gateway-regional-medical-center) |
 | **Jackson Park Hospital** | Illinois | 83.6% | **B** | 6,195 | 102 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/jackson-park-hospital) |
 | **John H Stroger Jr Hospital** | Illinois | 99.0% | **A+** | 19,505 | 155 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/john-h-stroger-jr-hospital) |
 | **Mason District Hospital** | Illinois | 59.0% | **F** | 8,396 | 2,778 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/mason-district-hospital) |
@@ -204,27 +204,27 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **St Bernard Hospital** | Illinois | 99.9% | **A+** | 10,991 | 8 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/st-bernard-hospital) |
 | **The Rehabilitation Institute Of Southern Illinois** | Illinois | 93.9% | **A** | 113,566 | 8,766 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/the-rehabilitation-institute-of-southern-illinois) |
 | **Vista Medical Center East** | Illinois | 97.6% | **A+** | 22,893 | 1,950 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/illinois/vista-medical-center-east) |
-| **Bloomington Regional Rehabilitation Hospital Llc** | Indiana | 82.5% | **B-** | 18,524 | 513 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/indiana/bloomington-regional-rehabilitation-hospital-llc) |
+| **Bloomington Regional Rehabilitation Hospital LLC** | Indiana | 82.5% | **B-** | 18,524 | 513 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/indiana/bloomington-regional-rehabilitation-hospital-llc) |
 | **Lafayette Regional Rehabilitation Hospital** | Indiana | 82.9% | **B-** | 22,013 | 508 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/indiana/lafayette-regional-rehabilitation-hospital) |
-| **Rehabilitation Hospital Of Northern Indiana, Llc** | Indiana | 82.9% | **B-** | 19,636 | 504 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/indiana/rehabilitation-hospital-of-northern-indiana-llc) |
+| **Rehabilitation Hospital Of Northern Indiana, LLC** | Indiana | 82.9% | **B-** | 19,636 | 504 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/indiana/rehabilitation-hospital-of-northern-indiana-llc) |
 | **Riverview Health** | Indiana | 97.1% | **A+** | 65,533 | 2,284 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/indiana/riverview-health) |
 | **Buchanan County Health Center** | Iowa | 100.0% | **A+** | 6,584 | 4 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/buchanan-county-health-center) |
 | **Guttenberg Municipal Hospital** | Iowa | 100.0% | **A+** | 6,067 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/guttenberg-municipal-hospital) |
 | **Hawarden Regional Healthcare** | Iowa | 98.5% | **A+** | 28,697 | 530 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/hawarden-regional-healthcare) |
 | **Loring Hospital** | Iowa | 100.0% | **A+** | 4,688 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/loring-hospital) |
-| **Lucas County Health Center** | Iowa | 99.0% | **A+** | 80,604 | 1,192 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/lucas-county-health-center) |
+| **Lucas County Health Center** | Iowa | 99.0% | **A+** | 80,604 | 1,175 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/lucas-county-health-center) |
 | **Methodist Jennie Edmundson** | Iowa | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/methodist-jennie-edmundson) |
 | **Ottumwa Regional Health Center** | Iowa | 99.9% | **A+** | 4,096 | 3 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/ottumwa-regional-health-center) |
 | **Spencer Municipal Hospital** | Iowa | 99.3% | **A+** | 8,769 | 72 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/spencer-municipal-hospital) |
 | **Stewart Memorial Community Hospital** | Iowa | 94.4% | **A** | 2,486 | 171 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/stewart-memorial-community-hospital) |
 | **Univ Of Iowa Health Network Rehab Hosp** | Iowa | 91.9% | **A-** | 46,870 | 4,954 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/iowa/univ-of-iowa-health-network-rehab-hosp) |
 | **Coffeyville Regional Medical Center, Inc** | Kansas | 99.0% | **A+** | 38,181 | 546 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/coffeyville-regional-medical-center-inc) |
-| **Cottonwood Springs Llc** | Kansas | 95.3% | **A** | 28 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/cottonwood-springs-llc) |
+| **Cottonwood Springs LLC** | Kansas | 95.3% | **A** | 28 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/cottonwood-springs-llc) |
 | **Gove County Medical Center** | Kansas | 94.8% | **A** | 7,705 | 500 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/gove-county-medical-center) |
-| **Hutchinson Regional Medical Center Inc** | Kansas | 59.0% | **F** | 33,648 | 21,803 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/hutchinson-regional-medical-center-inc) |
+| **Hutchinson Regional Medical Center Inc** | Kansas | 99.8% | **A+** | 33,648 | 92 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/hutchinson-regional-medical-center-inc) |
 | **Kansas City Orthopaedic Institute** | Kansas | 99.3% | **A+** | 345,613 | 2,606 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-city-orthopaedic-institute) |
-| **Kansas Rehabilitation Hospital, A Joint Venture Of** | Kansas | 85.1% | **B** | 27,540 | 6,100 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-rehabilitation-hospital-a-joint-venture-of) |
-| **Kansas Spine & Specialty Hospital, Llc** | Kansas | 59.0% | **F** | 6,245 | 3,599 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
+| **Kansas Rehabilitation Hospital, A Joint Venture** | Kansas | 85.1% | **B** | 27,540 | 6,100 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-rehabilitation-hospital-a-joint-venture) |
+| **Kansas Spine & Specialty Hospital, LLC** | Kansas | 59.0% | **F** | 6,245 | 3,599 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
 | **Kansas Surgery & Recovery Center** | Kansas | 99.4% | **A+** | 49,448 | 977 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-surgery-recovery-center) |
 | **Kearny County Hospital** | Kansas | 59.0% | **F** | 12,204 | 5,121 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/kearny-county-hospital) |
 | **Midamerica Rehabilitation Hospital** | Kansas | 87.7% | **B+** | 50,705 | 8,765 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kansas/midamerica-rehabilitation-hospital) |
@@ -241,15 +241,13 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Lake Cumberland Regional Hospital** | Kentucky | 98.6% | **A+** | 792 | 8 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/lake-cumberland-regional-hospital) |
 | **Mary Breckinridge Arh Hospital** | Kentucky | 59.0% | **F** | 57,982 | 21,313 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/mary-breckinridge-arh-hospital) |
 | **Mcdowell Arh Hospital** | Kentucky | 59.0% | **F** | 65,375 | 21,857 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/mcdowell-arh-hospital) |
-| **Meadowview Regional Medical Center** | Kentucky | 85.0% | **B** | 55,647 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/meadowview-regional-medical-center) |
 | **Middlesboro Appalachian Regional Healthcare Hospit** | Kentucky | 85.2% | **B** | 129,663 | 28,986 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/middlesboro-appalachian-regional-healthcare-hospit) |
 | **Morgan County Arh Hospital** | Kentucky | 59.0% | **F** | 63,615 | 20,552 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/morgan-county-arh-hospital) |
 | **Paintsville Arh Hospital** | Kentucky | 85.4% | **B** | 110,759 | 24,220 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/paintsville-arh-hospital) |
-| **Spring View Hospital** | Kentucky | 85.0% | **B** | 48,374 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/spring-view-hospital) |
 | **Tug Valley Arh Regional Medical Center** | Kentucky | 83.4% | **B** | 135,163 | 35,118 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/tug-valley-arh-regional-medical-center) |
 | **Whitesburg Arh Hospital** | Kentucky | 83.9% | **B** | 126,745 | 31,616 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/kentucky/whitesburg-arh-hospital) |
-| **Apollo Behavioral Health Hospital, L L C** | Louisiana | 59.0% | **F** | 1,687 | 503 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
-| **Beacon Behavioral Hospital - Northshore, Llc** | Louisiana | 95.5% | **A** | 1,009 | 167 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/beacon-behavioral-hospital-northshore-llc) |
+| **Apollo Behavioral Health Hospital, L L C** | Louisiana | 59.0% | **F** | 1,687 | 504 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
+| **Beacon Behavioral Hospital - Northshore, LLC** | Louisiana | 95.4% | **A** | 1,009 | 168 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/beacon-behavioral-hospital-northshore-llc) |
 | **Bridgepoint Continuing Care Hospital** | Louisiana | 75.5% | **C** | 101,484 | 12,607 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/bridgepoint-continuing-care-hospital) |
 | **Caldwell Memorial Hospital, Inc** | Louisiana | 98.6% | **A+** | 3,393 | 83 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/caldwell-memorial-hospital-inc) |
 | **Christus Dubuis Hospital Of Alexandria** | Louisiana | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/christus-dubuis-hospital-of-alexandria) |
@@ -266,14 +264,14 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Sage Specialty Hospital** | Louisiana | 99.8% | **A+** | 1,690 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sage-specialty-hospital) |
 | **Bridgton Hospital** | Maine | 99.6% | **A+** | 13,604 | 185 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/bridgton-hospital) |
 | **Central Maine Medical Center** | Maine | 100.0% | **A+** | 52,540 | 18 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/central-maine-medical-center) |
-| **Healthsouth/maine Medical Center, Llc** | Maine | 95.7% | **A** | 109,711 | 5,716 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/healthsouth-maine-medical-center-llc) |
+| **Healthsouth/maine Medical Center, LLC** | Maine | 95.7% | **A** | 109,711 | 5,716 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/healthsouth-maine-medical-center-llc) |
 | **Millinocket Regional Hospital** | Maine | 99.9% | **A+** | 50,435 | 157 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/millinocket-regional-hospital) |
 | **Penobscot Valley Hospital** | Maine | 99.5% | **A+** | 158,270 | 1,779 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/penobscot-valley-hospital) |
-| **Redington Fairview General Hospital** | Maine | 96.5% | **A** | 8,218 | 346 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/redington-fairview-general-hospital) |
+| **Redington Fairview General Hospital** | Maine | 96.5% | **A** | 8,218 | 345 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/redington-fairview-general-hospital) |
 | **Rumford Hospital** | Maine | 99.6% | **A+** | 13,436 | 190 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/rumford-hospital) |
-| **St Joseph Hospital** | Maine | 78.3% | **C+** | 26,987 | 2,232 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/st-joseph-hospital) |
-| **St Mary's Regional Medical Center** | Maine | 88.0% | **B+** | 65,465 | 10,818 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/st-mary-s-regional-medical-center) |
-| **CalvertHealth Medical Center** | Maryland | 83.2% | **B** | 17,513 | 336 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/calverthealth-medical-center) |
+| **St Joseph Hospital** | Maine | 93.8% | **A** | 26,987 | 2,090 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/st-joseph-hospital) |
+| **St Mary's Regional Medical Center** | Maine | 88.4% | **B+** | 65,465 | 10,542 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maine/st-mary-s-regional-medical-center) |
+| **CalvertHealth Medical Center** | Maryland | 98.3% | **A+** | 17,513 | 337 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/calverthealth-medical-center) |
 | **Encompass Health Rehab Hospital Of Salisbury** | Maryland | 94.5% | **A** | 67,438 | 4,579 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/encompass-health-rehab-hospital-of-salisbury) |
 | **MedStar Franklin Square Medical Center** | Maryland | 100.0% | **A+** | 68,714 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/medstar-franklin-square-medical-center) |
 | **MedStar Good Samaritan Hospital** | Maryland | 100.0% | **A+** | 68,611 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/medstar-good-samaritan-hospital) |
@@ -285,13 +283,13 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Meritus Medical Center** | Maryland | 85.0% | **B** | 1,863 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/meritus-medical-center) |
 | **Mt. Washington Pediatric Hospital** | Maryland | 73.5% | **C** | 2,535 | 403 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/mt-washington-pediatric-hospital) |
 | **Sheppard and Enoch Pratt Hospital** | Maryland | 81.8% | **B-** | 2,071 | 73 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/maryland/sheppard-and-enoch-pratt-hospital) |
-| **Boston Medical Center - Transplant Center** | Massachusetts | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/boston-medical-center-transplant-center) |
-| **Dana-farber Cancer Institute** | Massachusetts | 84.3% | **B** | 55,667 | 464 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/dana-farber-cancer-institute) |
+| **Boston Medical Center - Transplant Center** | Massachusetts | 99.8% | **A+** | 1,329,567 | 3,617 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/boston-medical-center-transplant-center) |
+| **Dana-farber Cancer Institute** | Massachusetts | 84.3% | **B** | 55,667 | 460 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/dana-farber-cancer-institute) |
 | **Encompass Health Braintree Hospital Of Braintree** | Massachusetts | 92.2% | **A-** | 71,783 | 7,262 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/encompass-health-braintree-hospital-of-braintree) |
 | **Encompass Health Rehab Hospital Of Western Mass** | Massachusetts | 90.5% | **A-** | 48,046 | 6,124 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/encompass-health-rehab-hospital-of-western-mass) |
 | **Encompass Health Rehabilitation Hosp Of New Englan** | Massachusetts | 92.8% | **A-** | 71,013 | 6,498 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/encompass-health-rehabilitation-hosp-of-new-englan) |
 | **Fairlawn Rehab Hosp, An Affiliate Of Encompass Hlt** | Massachusetts | 88.8% | **B+** | 49,496 | 7,644 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/fairlawn-rehab-hosp-an-affiliate-of-encompass-hlt) |
-| **Hebrew Rehabilitation Center** | Massachusetts | 59.0% | **F** | 8,645 | 4,122 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
+| **Hebrew Rehabilitation Center** | Massachusetts | 59.0% | **F** | 8,645 | 3,832 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
 | **Vibra Hospital Of Southeastern Massachusetts** | Massachusetts | 68.8% | **D** | 6,665 | 2,532 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/vibra-hospital-of-southeastern-massachusetts) |
 | **Vibra Hospital Of Western Mass - Central Campus** | Massachusetts | 64.9% | **D** | 6,608 | 2,839 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/vibra-hospital-of-western-mass-central-campus) |
 | **Whittier Rehabilitation Hospital** | Massachusetts | 97.7% | **A+** | 24,150 | 670 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/whittier-rehabilitation-hospital) |
@@ -302,12 +300,12 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Karmanos Cancer Center** | Michigan | 99.6% | **A+** | 226,672 | 1,364 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/karmanos-cancer-center) |
 | **Mclaren Caro Region** | Michigan | 99.2% | **A+** | 75,780 | 730 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-caro-region) |
 | **Mclaren Central Michigan** | Michigan | 99.2% | **A+** | 140,900 | 1,287 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-central-michigan) |
-| **Mclaren Flint** | Michigan | 99.2% | **A+** | 134,006 | 1,309 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-flint) |
+| **Mclaren Flint** | Michigan | 99.2% | **A+** | 134,006 | 1,293 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-flint) |
 | **Mclaren Greater Lansing** | Michigan | 99.3% | **A+** | 162,399 | 1,302 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-greater-lansing) |
-| **Mclaren Lapeer Region** | Michigan | 99.0% | **A+** | 116,629 | 1,285 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-lapeer-region) |
+| **Mclaren Lapeer Region** | Michigan | 99.1% | **A+** | 116,629 | 1,267 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-lapeer-region) |
 | **Mclaren Macomb** | Michigan | 99.2% | **A+** | 154,973 | 1,343 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-macomb) |
 | **Mclaren Northern Michigan** | Michigan | 99.1% | **A+** | 121,465 | 1,279 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-northern-michigan) |
-| **Mclaren Oakland** | Michigan | 99.2% | **A+** | 149,844 | 1,775 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-oakland) |
+| **Mclaren Oakland** | Michigan | 99.2% | **A+** | 149,844 | 1,781 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-oakland) |
 | **Mclaren Port Huron** | Michigan | 98.9% | **A+** | 99,709 | 1,264 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-port-huron) |
 | **Mclaren Thumb Region** | Michigan | 99.2% | **A+** | 81,865 | 728 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/mclaren-thumb-region) |
 | **Sparrow Carson Hospital** | Michigan | 99.4% | **A+** | 36,637 | 315 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/michigan/sparrow-carson-hospital) |
@@ -325,18 +323,13 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Regions Hospital** | Minnesota | 99.2% | **A+** | 96,234 | 832 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/regions-hospital) |
 | **Welia Health** | Minnesota | 99.7% | **A+** | 3,026 | 9 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/minnesota/welia-health) |
 | **Allegiance Specialty Hospital Of Greenville** | Mississippi | 94.8% | **A** | 25 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/allegiance-specialty-hospital-of-greenville) |
-| **Choctaw Regional Medical Center** | Mississippi | 99.5% | **A+** | 19,122 | 327 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
-| **Covington County Hospital Cah** | Mississippi | 100.0% | **A+** | 266,930 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
-| **Doctors Hosp-** | Mississippi | 99.0% | **A+** | 79,909 | 883 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/doctors-hosp) |
 | **Encompass Health Rehabilitation Hospital, Partner** | Mississippi | 85.2% | **B** | 27,629 | 6,089 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/encompass-health-rehabilitation-hospital-partner) |
 | **Field Health System** | Mississippi | 99.5% | **A+** | 53,528 | 565 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/field-health-system) |
 | **Franklin County Memorial Hospital** | Mississippi | 94.6% | **A** | 10,881 | 625 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/franklin-county-memorial-hospital) |
-| **Magee General Hospital** | Mississippi | 99.8% | **A+** | 346,346 | 487 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
+| **Magee General Hospital** | Mississippi | 99.9% | **A+** | 346,346 | 298 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
 | **Monroe Regional Hospital** | Mississippi | 99.8% | **A+** | 8,070 | 17 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/monroe-regional-hospital) |
 | **Oceans Behavioral Hospital- Biloxi** | Mississippi | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/oceans-behavioral-hospital-biloxi) |
-| **Riverside Hosp** | Mississippi | 99.1% | **A+** | 85,924 | 902 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/mississippi/riverside-hosp) |
 | **Excelsior Springs Hospital** | Missouri | 99.0% | **A+** | 8,901 | 152 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/excelsior-springs-hospital) |
-| **Mercy Rehabilitation Hospital St Louis** | Missouri | 100.0% | **A+** | 257,440 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/mercy-rehabilitation-hospital-st-louis) |
 | **Nevada Regional Medical Center** | Missouri | 99.8% | **A+** | 5,268 | 7 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/nevada-regional-medical-center) |
 | **Royal Oaks Hospital** | Missouri | 97.8% | **A+** | 62 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/royal-oaks-hospital) |
 | **Rusk Rehabilitation Ctr** | Missouri | 95.0% | **A** | 91,996 | 5,720 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/missouri/rusk-rehabilitation-ctr) |
@@ -347,6 +340,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Annie Jeffrey Memorial County Health Center** | Nebraska | 90.9% | **A-** | 4,186 | 501 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/annie-jeffrey-memorial-county-health-center) |
 | **Brown County Hospital** | Nebraska | 98.8% | **A+** | 19,528 | 636 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/brown-county-hospital) |
 | **Butler County Health Care Center** | Nebraska | 99.5% | **A+** | 52,195 | 371 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/butler-county-health-care-center) |
+| **Callaway District Hospital** | Nebraska | 99.7% | **A+** | 22,646 | 77 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/callaway-district-hospital) |
 | **Genoa Community Hospital** | Nebraska | 99.5% | **A+** | 15,393 | 130 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/genoa-community-hospital) |
 | **Methodist Fremont Health** | Nebraska | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/methodist-fremont-health) |
 | **Nemaha County Hospital** | Nebraska | 91.9% | **A-** | 2,631 | 278 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/nebraska/nemaha-county-hospital) |
@@ -365,36 +359,35 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Encompass Health Rehab Hospital Of Tinton Falls** | New Jersey | 94.5% | **A** | 67,527 | 4,590 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/encompass-health-rehab-hospital-of-tinton-falls) |
 | **Encompass Health Rehab Hospital Of Toms River** | New Jersey | 96.2% | **A** | 109,700 | 4,970 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/encompass-health-rehab-hospital-of-toms-river) |
 | **Encompass Health Rehab Hospital Of Vineland** | New Jersey | 96.0% | **A** | 109,669 | 5,344 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/encompass-health-rehab-hospital-of-vineland) |
-| **Hackensack Meridian Health Carrier Clinic** | New Jersey | 80.8% | **B-** | 9,136 | 460 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/hackensack-meridian-health-carrier-clinic) |
-| **Clearsky Rehabilitation Hospital Of Rio Rancho Llc** | New Mexico | 99.8% | **A+** | 25,821 | 60 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/clearsky-rehabilitation-hospital-of-rio-rancho-llc) |
-| **Guadalupe County Hospital** | New Mexico | 99.0% | **A+** | 15,156 | 500 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
+| **Hackensack Meridian Health Carrier Clinic** | New Jersey | 96.8% | **A** | 9,136 | 352 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/hackensack-meridian-health-carrier-clinic) |
+| **Clearsky Rehabilitation Hospital Of Rio Rancho LLC** | New Mexico | 99.8% | **A+** | 25,821 | 60 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/clearsky-rehabilitation-hospital-of-rio-rancho-llc) |
 | **Holy Cross Hospital A Div Of Taos Health Systems** | New Mexico | 82.3% | **B-** | 38,904 | 817 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/holy-cross-hospital-a-div-of-taos-health-systems) |
 | **New Mexico Rehabilitation Center** | New Mexico | 84.6% | **B** | 618 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/new-mexico-rehabilitation-center) |
 | **Adirondack Medical Center - Saranac Lake** | New York | 99.3% | **A+** | 260,043 | 4,754 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/adirondack-medical-center-saranac-lake) |
 | **Calvary Hospital Inc** | New York | 85.0% | **B** | 3,093 | 686 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/calvary-hospital-inc) |
 | **Helen Hayes Hospital** | New York | 99.0% | **A+** | 5,454 | 189 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/helen-hayes-hospital) |
-| **Maimonides Medical Center** | New York | 99.0% | **A+** | 525,359 | 6,586 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/maimonides-medical-center) |
+| **Maimonides Medical Center** | New York | 99.0% | **A+** | 525,359 | 6,554 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/new-york/maimonides-medical-center) |
 | **Central Carolina Hospital** | North Carolina | 93.7% | **A** | 5,049 | 399 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/central-carolina-hospital) |
 | **Frye Regional Medical Center** | North Carolina | 97.2% | **A+** | 15,701 | 564 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/frye-regional-medical-center) |
-| **Haywood Regional Medical Center** | North Carolina | 91.3% | **A-** | 792 | 274 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/haywood-regional-medical-center) |
+| **Haywood Regional Medical Center** | North Carolina | 93.9% | **A** | 792 | 194 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/haywood-regional-medical-center) |
 | **Julian F Keith Alcohol & Drug Abuse Tx** | North Carolina | 59.0% | **F** | 9 | 3 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/julian-f-keith-alcohol-drug-abuse-tx) |
-| **Maria Parham Medical Center** | North Carolina | 93.7% | **A** | 2,052 | 508 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/maria-parham-medical-center) |
+| **Maria Parham Medical Center** | North Carolina | 94.1% | **A** | 2,052 | 502 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/maria-parham-medical-center) |
 | **Novant Health Rehabilitation Hospital** | North Carolina | 84.9% | **B** | 27,049 | 6,099 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/novant-health-rehabilitation-hospital) |
-| **Person Memorial Hospital** | North Carolina | 84.0% | **B** | 57,046 | 651 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/person-memorial-hospital) |
+| **Person Memorial Hospital** | North Carolina | 99.0% | **A+** | 57,046 | 650 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/person-memorial-hospital) |
 | **Scotland Memorial Hospital** | North Carolina | 59.0% | **F** | 36,083 | 8,504 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/scotland-memorial-hospital) |
-| **Swain County Hospital** | North Carolina | 87.8% | **B+** | 792 | 508 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/swain-county-hospital) |
+| **Swain County Hospital** | North Carolina | 88.9% | **B+** | 792 | 502 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/swain-county-hospital) |
 | **Walter B Jones Center Lakeside Psychiatric Hospita** | North Carolina | 85.8% | **B** | 8 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-carolina/walter-b-jones-center-lakeside-psychiatric-hospita) |
 | **Jacobson Memorial Hospital Care Center** | North Dakota | 100.0% | **A+** | 18,320 | 12 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/jacobson-memorial-hospital-care-center) |
 | **Linton Hospital - Cah** | North Dakota | 99.7% | **A+** | 14,181 | 48 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/linton-hospital-cah) |
 | **Unity Medical Center** | North Dakota | 59.0% | **F** | 7,534 | 3,656 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/unity-medical-center) |
-| **Vibra Hospital Of Central Dakotas Llc** | North Dakota | 59.0% | **F** | 4,835 | 2,533 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/vibra-hospital-of-central-dakotas-llc) |
+| **Vibra Hospital Of Central Dakotas LLC** | North Dakota | 59.0% | **F** | 4,835 | 2,533 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/vibra-hospital-of-central-dakotas-llc) |
 | **Vibra Hospital Of Fargo** | North Dakota | 59.0% | **F** | 4,788 | 2,570 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/vibra-hospital-of-fargo) |
 | **Berger Hospital** | Ohio | 98.8% | **A+** | 87,846 | 1,213 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/berger-hospital) |
 | **Dublin Methodist Hospital** | Ohio | 99.2% | **A+** | 81,064 | 781 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/dublin-methodist-hospital) |
 | **Hardin Memorial Hospital** | Ohio | 82.9% | **B-** | 28,945 | 690 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/hardin-memorial-hospital) |
 | **Marion General Hospital** | Ohio | 99.1% | **A+** | 78,070 | 777 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/marion-general-hospital) |
 | **Ohiohealth Shelby Hospital** | Ohio | 82.5% | **B-** | 22,367 | 622 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/ohiohealth-shelby-hospital) |
-| **Rehabilitation Hospital Of Northwest Ohio Llc** | Ohio | 98.6% | **A+** | 18,218 | 278 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/rehabilitation-hospital-of-northwest-ohio-llc) |
+| **Rehabilitation Hospital Of Northwest Ohio LLC** | Ohio | 98.6% | **A+** | 18,218 | 278 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/rehabilitation-hospital-of-northwest-ohio-llc) |
 | **Summa Rehab Hospital** | Ohio | 59.0% | **F** | 5,086 | 1,620 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/ohio/summa-rehab-hospital) |
 | **Haskell Regional Hospital, Inc** | Oklahoma | 99.7% | **A+** | 3,919 | 14 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/haskell-regional-hospital-inc) |
 | **Onecore Health** | Oklahoma | 97.7% | **A+** | 20,880 | 687 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/onecore-health) |
@@ -402,25 +395,25 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Pioneer Memorial Hospital** | Oregon | 83.6% | **B** | 7,880 | 126 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/oregon/pioneer-memorial-hospital) |
 | **Advanced Surgical Hospital** | Pennsylvania | 96.2% | **A** | 24,983 | 1,215 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/advanced-surgical-hospital) |
 | **Allied Services Institute of Rehabilitation** | Pennsylvania | 83.1% | **B** | 5,921 | 93 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/allied-services-institute-of-rehabilitation) |
-| **Armstrong Center for Medicine and Health** | Pennsylvania | 99.2% | **A+** | 21,063 | 519 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/armstrong-center-for-medicine-and-health) |
+| **Armstrong Center for Medicine and Health** | Pennsylvania | 99.2% | **A+** | 21,063 | 512 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/armstrong-center-for-medicine-and-health) |
 | **Belmont Behavioral Health System** | Pennsylvania | 42.1% | **F** | 8,773 | 5,048 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/belmont-behavioral-health-system) |
 | **Berwick Hospital Center** | Pennsylvania | 59.0% | **F** | 1 | 3 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/berwick-hospital-center) |
-| **Bryn Mawr Rehab** | Pennsylvania | 83.5% | **B** | 60,998 | 874 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/bryn-mawr-rehab) |
-| **Chan Soon-Shiong Medical Center at Windber** | Pennsylvania | 97.8% | **A+** | 23,909 | 825 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/chan-soon-shiong-medical-center-at-windber) |
+| **Bryn Mawr Rehab** | Pennsylvania | 99.0% | **A+** | 60,998 | 708 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/bryn-mawr-rehab) |
+| **Chan Soon-Shiong Medical Center at Windber** | Pennsylvania | 97.8% | **A+** | 23,909 | 818 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/chan-soon-shiong-medical-center-at-windber) |
 | **Conemaugh Meyersdale Medical Center** | Pennsylvania | 94.2% | **A** | 2,058 | 501 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/conemaugh-meyersdale-medical-center) |
-| **Conemaugh Miners Medical Center** | Pennsylvania | 98.4% | **A+** | 2,116 | 86 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/conemaugh-miners-medical-center) |
-| **Conemaugh Nason Medical Center** | Pennsylvania | 95.9% | **A** | 2,112 | 297 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/conemaugh-nason-medical-center) |
+| **Conemaugh Miners Medical Center** | Pennsylvania | 99.0% | **A+** | 2,116 | 63 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/conemaugh-miners-medical-center) |
+| **Conemaugh Nason Medical Center** | Pennsylvania | 96.3% | **A** | 2,112 | 284 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/conemaugh-nason-medical-center) |
 | **Encompass Health Rehab Hospital Of Sewickley** | Pennsylvania | 91.1% | **A-** | 71,227 | 8,392 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehab-hospital-of-sewickley) |
 | **Encompass Health Rehabilitation Hospital Of Altoon** | Pennsylvania | 90.0% | **A-** | 48,405 | 6,493 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-altoon) |
 | **Encompass Health Rehabilitation Hospital Of Mechan** | Pennsylvania | 94.5% | **A** | 90,076 | 6,132 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-mechan) |
 | **Encompass Health Rehabilitation Hospital Of Nittan** | Pennsylvania | 89.8% | **B+** | 50,066 | 6,888 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-nittan) |
-| **Encompass Health Rehabilitation Hospital Of York,** | Pennsylvania | 91.1% | **A-** | 48,956 | 5,746 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-york) |
+| **Encompass Health Rehabilitation Hospital Of York** | Pennsylvania | 91.1% | **A-** | 48,956 | 5,746 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-york) |
 | **Endless Mountains Health Systems** | Pennsylvania | 98.7% | **A+** | 9,030 | 140 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/endless-mountains-health-systems) |
 | **Geisinger Encompass Health Rehabilitation Hospital** | Pennsylvania | 94.7% | **A** | 69,340 | 4,597 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/geisinger-encompass-health-rehabilitation-hospital) |
 | **Good Shepherd Specialty Hospital** | Pennsylvania | 98.0% | **A+** | 67,508 | 2,579 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/good-shepherd-specialty-hospital) |
 | **Healthsouth Rehabilitation Hospital Of Erie** | Pennsylvania | 93.0% | **A** | 68,916 | 6,117 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/healthsouth-rehabilitation-hospital-of-erie) |
-| **Heritage Valley Beaver Hospital** | Pennsylvania | 99.2% | **A+** | 159,704 | 2,820 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/heritage-valley-beaver-hospital) |
-| **Heritage Valley Sewickley Hospital** | Pennsylvania | 99.1% | **A+** | 158,142 | 2,882 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/heritage-valley-sewickley-hospital) |
+| **Heritage Valley Beaver Hospital** | Pennsylvania | 100.0% | **A+** | 66,387 | 33 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/heritage-valley-beaver-hospital) |
+| **Heritage Valley Sewickley Hospital** | Pennsylvania | 99.5% | **A+** | 39,984 | 217 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/heritage-valley-sewickley-hospital) |
 | **John Heinz Institute of Rehabilitation** | Pennsylvania | 83.1% | **B** | 5,920 | 93 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/john-heinz-institute-of-rehabilitation) |
 | **Meadville Medical Center** | Pennsylvania | 97.8% | **A+** | 81,729 | 3,059 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/meadville-medical-center) |
 | **Milton S Hershey Medical Center Transplant Center** | Pennsylvania | 96.9% | **A** | 89,187 | 3,640 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/milton-s-hershey-medical-center-transplant-center) |
@@ -433,15 +426,15 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Phoenixville Hospital** | Pennsylvania | 98.1% | **A+** | 37,133 | 881 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/phoenixville-hospital) |
 | **Physicians Care Surgical Hospital** | Pennsylvania | 98.6% | **A+** | 10,119 | 498 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/physicians-care-surgical-hospital) |
 | **Pottstown Hospital** | Pennsylvania | 98.1% | **A+** | 37,812 | 868 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/pottstown-hospital) |
-| **Punxsutawney Area Hospital** | Pennsylvania | 96.7% | **A** | 17,777 | 999 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/punxsutawney-area-hospital) |
+| **Punxsutawney Area Hospital** | Pennsylvania | 96.8% | **A** | 17,777 | 1,000 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/punxsutawney-area-hospital) |
 | **Rothman Orthopaedic Specialty Hospital** | Pennsylvania | 59.0% | **F** | 129,829 | 124,648 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/rothman-orthopaedic-specialty-hospital) |
 | **St. Christopher's Hospital for Children** | Pennsylvania | 97.8% | **A+** | 27,611 | 717 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/st-christopher-s-hospital-for-children) |
 | **Titusville Area Hospital** | Pennsylvania | 89.9% | **B+** | 46,121 | 6,265 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/titusville-area-hospital) |
-| **Valley Forge Medical Center** | Pennsylvania | 99.9% | **A+** | 443 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/valley-forge-medical-center) |
-| **Warren General Hospital** | Pennsylvania | 97.7% | **A+** | 25,211 | 1,019 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/warren-general-hospital) |
+| **Valley Forge Medical Center** | Pennsylvania | 99.2% | **A+** | 443 | 4 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/valley-forge-medical-center) |
+| **Warren General Hospital** | Pennsylvania | 97.7% | **A+** | 25,211 | 1,007 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/warren-general-hospital) |
 | **WellSpan Waynesboro Hospital** | Pennsylvania | 94.9% | **A** | 81,817 | 5,477 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wellspan-waynesboro-hospital) |
 | **Wills Eye Hospital** | Pennsylvania | 98.5% | **A+** | 590 | 12 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/wills-eye-hospital) |
-| **Doctor Center Hospital San Fernando De La Carolina** | Puerto Rico | 97.2% | **A+** | 23,048 | 816 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/puerto-rico/doctor-center-hospital-san-fernando-de-la-carolina) |
+| **Doctor Center Hospital San Fernando De La Carolina** | Puerto Rico | 97.1% | **A+** | 23,048 | 818 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/puerto-rico/doctor-center-hospital-san-fernando-de-la-carolina) |
 | **Encompass Health Rehabilitation Hospital Manati** | Puerto Rico | 92.3% | **A-** | 23,248 | 2,293 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/puerto-rico/encompass-health-rehabilitation-hospital-manati) |
 | **Encompass Health Rehabilitation Hospital Of San Ju** | Puerto Rico | 89.6% | **B+** | 24,388 | 3,433 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/puerto-rico/encompass-health-rehabilitation-hospital-of-san-ju) |
 | **Emma Pendleton Bradley Hospital** | Rhode Island | 81.8% | **B-** | 11,342 | 400 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/rhode-island/emma-pendleton-bradley-hospital) |
@@ -457,7 +450,7 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Rebound Behavioral Health** | South Carolina | 42.1% | **F** | 8,775 | 5,052 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-carolina/rebound-behavioral-health) |
 | **Spartanburg Rehabilitation Institute, Inc** | South Carolina | 82.5% | **B-** | 16,248 | 502 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-carolina/spartanburg-rehabilitation-institute-inc) |
 | **Encompass Health Rehab Hospital Of Sioux Falls** | South Dakota | 87.4% | **B+** | 25,534 | 4,576 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-dakota/encompass-health-rehab-hospital-of-sioux-falls) |
-| **Madison Regional Health System** | South Dakota | 99.7% | **A+** | 6,160 | 25 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-dakota/madison-regional-health-system) |
+| **Madison Regional Health System** | South Dakota | 99.9% | **A+** | 6,160 | 13 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/south-dakota/madison-regional-health-system) |
 | **Encompass Health Rehabilitation Hospital Of Frankl** | Tennessee | 89.0% | **B+** | 50,717 | 7,619 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/encompass-health-rehabilitation-hospital-of-frankl) |
 | **Pathways Of Tennessee, Inc** | Tennessee | 93.3% | **A** | 586 | 36 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/pathways-of-tennessee-inc) |
 | **Quillen Rehabilitation Hospital, Ajv Of Ballad Hlt** | Tennessee | 89.5% | **B+** | 50,452 | 7,236 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/quillen-rehabilitation-hospital-ajv-of-ballad-hlt) |
@@ -466,17 +459,18 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Southern Tennessee Regional Health System Pulaski** | Tennessee | 85.0% | **B** | 64,859 | 2 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/southern-tennessee-regional-health-system-pulaski) |
 | **Trustpoint Hospital** | Tennessee | 39.2% | **F** | 9,441 | 6,145 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/trustpoint-hospital) |
 | **Vanderbilt Stallworth Rehab Hospital** | Tennessee | 91.9% | **A-** | 72,424 | 7,627 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/vanderbilt-stallworth-rehab-hospital) |
-| **West Tennessee Healthcare Bolivar Hospital** | Tennessee | 98.2% | **A+** | 56,550 | 1,322 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-bolivar-hospital) |
-| **West Tennessee Healthcare Milan Hospital** | Tennessee | 98.2% | **A+** | 53,461 | 1,306 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-milan-hospital) |
-| **West Tennessee Healthcare Volunteer Hospital** | Tennessee | 98.3% | **A+** | 62,408 | 1,575 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-volunteer-hospital) |
+| **West Tennessee Healthcare Bolivar Hospital** | Tennessee | 98.3% | **A+** | 56,550 | 1,282 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-bolivar-hospital) |
+| **West Tennessee Healthcare Milan Hospital** | Tennessee | 98.3% | **A+** | 53,461 | 1,259 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-milan-hospital) |
+| **West Tennessee Healthcare Volunteer Hospital** | Tennessee | 98.4% | **A+** | 62,408 | 1,542 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-volunteer-hospital) |
 | **Clay County Memorial Hospital** | Texas | 99.3% | **A+** | 11,200 | 145 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/clay-county-memorial-hospital) |
 | **Cross Creek Hospital** | Texas | 42.9% | **F** | 8,177 | 4,553 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/cross-creek-hospital) |
-| **Dallas Behavioral Healthcare Hospital Llc** | Texas | 90.8% | **A-** | 40 | 3 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/dallas-behavioral-healthcare-hospital-llc) |
+| **Dallas Behavioral Healthcare Hospital LLC** | Texas | 90.8% | **A-** | 40 | 3 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/dallas-behavioral-healthcare-hospital-llc) |
 | **Encompass Health Rehabilitation Hospital Of City** | Texas | 89.6% | **B+** | 73,064 | 10,277 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/encompass-health-rehabilitation-hospital-of-city) |
 | **Encompass Health Rehabilitation Hospital Of Plano** | Texas | 91.2% | **A-** | 94,731 | 11,035 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/encompass-health-rehabilitation-hospital-of-plano) |
 | **Encompass Health Rehabilitation Hospital Of San An** | Texas | 85.7% | **B** | 54,552 | 11,416 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/encompass-health-rehabilitation-hospital-of-san-an) |
 | **Falls Community Hospital And Clinic** | Texas | 99.1% | **A+** | 19,357 | 203 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/falls-community-hospital-and-clinic) |
-| **Golden Plains Community Hospital** | Texas | 99.8% | **A+** | 80,215 | 314 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/golden-plains-community-hospital) |
+| **Golden Plains Community Hospital** | Texas | 99.9% | **A+** | 80,215 | 289 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/golden-plains-community-hospital) |
+| **Graham Regional Medical Center** | Texas | 99.6% | **A+** | 77,887 | 725 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/graham-regional-medical-center) |
 | **Haskell Memorial Hospital** | Texas | 85.0% | **B** | 1,748 | 3 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/haskell-memorial-hospital) |
 | **Healthsouth Rehab Hospital Of Wichita Falls** | Texas | 89.2% | **B+** | 49,109 | 7,237 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/healthsouth-rehab-hospital-of-wichita-falls) |
 | **Healthsouth Rehab Hospital The Woodlands** | Texas | 84.9% | **B** | 54,035 | 12,173 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/healthsouth-rehab-hospital-the-woodlands) |
@@ -492,17 +486,17 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Oceans Behavioral Hospital Of Amarillo** | Texas | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-amarillo) |
 | **Oceans Behavioral Hospital Of Katy** | Texas | 98.9% | **A+** | 250 | 6 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-katy) |
 | **Oceans Behavioral Hospital Of Longview** | Texas | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-longview) |
-| **Oceans Behavioral Hospital Of Lufkin Llc** | Texas | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-lufkin-llc) |
+| **Oceans Behavioral Hospital Of Lufkin LLC** | Texas | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-lufkin-llc) |
 | **Oceans Behavioral Hospital Of Pasadena** | Texas | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-pasadena) |
 | **Oceans Behavioral Hospital Of Waco** | Texas | 99.0% | **A+** | 250 | 5 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-waco) |
 | **Odessa Regional Medical Center** | Texas | 45.0% | **F** | 1,309 | 680 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/odessa-regional-medical-center) |
 | **Perimeter Behavioral Hospital Of Arlington** | Texas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/perimeter-behavioral-hospital-of-arlington) |
 | **Perimeter Behavioral Hospital Of Dallas** | Texas | 0.0% | **F** | 0 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/perimeter-behavioral-hospital-of-dallas) |
-| **Rice Medical Center** | Texas | 99.6% | **A+** | 94,373 | 480 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/rice-medical-center) |
+| **Rice Medical Center** | Texas | 99.6% | **A+** | 94,373 | 479 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/rice-medical-center) |
 | **San Antonio Behavioral Healthcare Hospital** | Texas | 97.4% | **A+** | 52 | 1 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/san-antonio-behavioral-healthcare-hospital) |
 | **Seymour Hospital** | Texas | 88.3% | **B+** | 68,162 | 11,840 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/seymour-hospital) |
-| **Tirr Memorial Hermann** | Texas | 80.5% | **B-** | 27,355 | 1,186 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/tirr-memorial-hermann) |
-| **Weslaco Regional Rehabilitation Hospital Llc** | Texas | 83.2% | **B** | 26,669 | 523 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/weslaco-regional-rehabilitation-hospital-llc) |
+| **Tirr Memorial Hermann** | Texas | 98.3% | **A+** | 27,355 | 526 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/tirr-memorial-hermann) |
+| **Weslaco Regional Rehabilitation Hospital LLC** | Texas | 83.2% | **B** | 26,669 | 523 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/weslaco-regional-rehabilitation-hospital-llc) |
 | **Yoakum County Hospital** | Texas | 99.3% | **A+** | 4,943 | 104 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/texas/yoakum-county-hospital) |
 | **Encompass Health Rehabilitation Hospital Of Utah** | Utah | 88.1% | **B+** | 50,272 | 8,374 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/utah/encompass-health-rehabilitation-hospital-of-utah) |
 | **Gunnison Valley Hospital** | Utah | 85.0% | **B** | 17,640 | 30 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/utah/gunnison-valley-hospital) |
@@ -512,14 +506,14 @@ missing payer contract data, zero-dollar pricing placeholders, or schema non-com
 | **Encompass Health Rehab Hospital Of Northern Va** | Virginia | 93.1% | **A** | 69,121 | 6,112 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/virginia/encompass-health-rehab-hospital-of-northern-va) |
 | **Encompass Health Rehab Hospital Of Petersburg** | Virginia | 91.4% | **A-** | 47,318 | 5,344 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/virginia/encompass-health-rehab-hospital-of-petersburg) |
 | **Rehabilitation Hospital Of Bristol** | Virginia | 95.0% | **A** | 92,157 | 5,721 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/virginia/rehabilitation-hospital-of-bristol) |
-| **Sheltering Arms Hospital** | Virginia | 98.5% | **A+** | 52,570 | 1,204 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/virginia/sheltering-arms-hospital) |
+| **Sheltering Arms Hospital** | Virginia | 98.5% | **A+** | 52,570 | 1,199 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/virginia/sheltering-arms-hospital) |
 | **Uva Encompass Health Rehabilitation Hospital** | Virginia | 94.5% | **A** | 90,173 | 6,105 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/virginia/uva-encompass-health-rehabilitation-hospital) |
 | **Lourdes Medical Center** | Washington | 92.3% | **A-** | 11,690 | 2,388 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/washington/lourdes-medical-center) |
 | **Trios** | Washington | 99.7% | **A+** | 3,197 | 11 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/washington/trios) |
 | **Encompass Health Rehab Hospital Of Huntington** | West Virginia | 95.8% | **A** | 88,767 | 4,579 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/west-virginia/encompass-health-rehab-hospital-of-huntington) |
 | **Encompass Health Rehab Hospital Of Princeton** | West Virginia | 96.4% | **A** | 87,607 | 3,819 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/west-virginia/encompass-health-rehab-hospital-of-princeton) |
 | **Hudson Hospital & Clinic** | Wisconsin | 99.9% | **A+** | 59,177 | 68 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/wisconsin/hudson-hospital-clinic) |
-| **Elkhorn Valley Rehabilitation Hospital Llc** | Wyoming | 83.2% | **B** | 10,061 | 211 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/wyoming/elkhorn-valley-rehabilitation-hospital-llc) |
+| **Elkhorn Valley Rehabilitation Hospital LLC** | Wyoming | 83.2% | **B** | 10,061 | 211 | [View Audit Dossier](https://index.elitedatasolution.net/hospitals/wyoming/elkhorn-valley-rehabilitation-hospital-llc) |
 
 ---
 
@@ -532,11 +526,17 @@ and complete data integrity with zero detected compliance anomalies:
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **The Guidance Center** | Arizona | **100.0%** | **A+** | 196 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/arizona/the-guidance-center) |
 | **Haxtun Hospital District** | Colorado | **100.0%** | **A+** | 15,792 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/colorado/haxtun-hospital-district) |
+| **Meadowview Regional Medical Center** | Kentucky | **100.0%** | **A+** | 55,647 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/kentucky/meadowview-regional-medical-center) |
+| **Spring View Hospital** | Kentucky | **100.0%** | **A+** | 48,374 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/kentucky/spring-view-hospital) |
 | **River Place Behavioral Health** | Louisiana | **100.0%** | **A+** | 4 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/louisiana/river-place-behavioral-health) |
 | **Riverside Hospital Of Louisiana** | Louisiana | **100.0%** | **A+** | 63,216 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/louisiana/riverside-hospital-of-louisiana) |
 | **Sterling Surgical Hospital** | Louisiana | **100.0%** | **A+** | 2,073 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sterling-surgical-hospital) |
 | **Insight Surgical Hospital** | Michigan | **100.0%** | **A+** | 1,645 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/michigan/insight-surgical-hospital) |
+| **Choctaw Regional Medical Center** | Mississippi | **100.0%** | **A+** | 19,122 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
+| **Covington County Hospital Cah** | Mississippi | **100.0%** | **A+** | 266,930 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
+| **Mercy Rehabilitation Hospital St Louis** | Missouri | **100.0%** | **A+** | 257,440 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/missouri/mercy-rehabilitation-hospital-st-louis) |
 | **Roxborough Memorial Hospital** | Nevada | **100.0%** | **A+** | 120,364 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/nevada/roxborough-memorial-hospital) |
+| **Guadalupe County Hospital** | New Mexico | **100.0%** | **A+** | 15,156 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
 | **Mercy Rehabilitation Hospital Oklahoma City** | Oklahoma | **100.0%** | **A+** | 165,417 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/mercy-rehabilitation-hospital-oklahoma-city) |
 | **Lower Bucks Hospital** | Pennsylvania | **100.0%** | **A+** | 117,672 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/lower-bucks-hospital) |
 | **Suburban Community Hospital** | Pennsylvania | **100.0%** | **A+** | 120,364 | [View Compliance Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/suburban-community-hospital) |
@@ -590,10 +590,10 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Alabama | Encompass Health Rehabilitation Hospital Of Dothan | 63-1097851 | `631097851_Encompass-Health-Rehabilitation-Hospital-of-Dothan_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-rehabilitation-hospital-of-dothan) |
 | Alabama | Encompass Health Rehabilitation Hospital Of Shelby | 27-0275705 | `270275705_Encompass-Health-Rehabilitation-Hospital-of-Shelby-County_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-health-rehabilitation-hospital-of-shelby) |
 | Alabama | Encompass Rehabilitation Hospital Of Montgomery | 63-1106107 | `631106107_Encompass-Health-Rehabilitation-Hospital-of-Montgomery_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/encompass-rehabilitation-hospital-of-montgomery) |
-| Alabama | Noland Hospital Anniston Ii, Llc | 47-2862505 | `472862505_Noland_Hospital_Anniston_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-anniston-ii-llc) |
-| Alabama | Noland Hospital Birmingham Ii, Llc | 47-3385197 | `473385197_Noland_Hospital_Birmingham_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-birmingham-ii-llc) |
-| Alabama | Noland Hospital Dothan Ii, Llc | 47-2491675 | `472491675_Noland_Hospital_Dothan_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-dothan-ii-llc) |
-| Alabama | Noland Hospital Tuscaloosa Ii, Llc | 47-2847958 | `472847958_Noland_Hospital_Tuscaloosa_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-tuscaloosa-ii-llc) |
+| Alabama | Noland Hospital Anniston Ii, LLC | 47-2862505 | `472862505_Noland_Hospital_Anniston_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-anniston-ii-llc) |
+| Alabama | Noland Hospital Birmingham Ii, LLC | 47-3385197 | `473385197_Noland_Hospital_Birmingham_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-birmingham-ii-llc) |
+| Alabama | Noland Hospital Dothan Ii, LLC | 47-2491675 | `472491675_Noland_Hospital_Dothan_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-dothan-ii-llc) |
+| Alabama | Noland Hospital Tuscaloosa Ii, LLC | 47-2847958 | `472847958_Noland_Hospital_Tuscaloosa_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/noland-hospital-tuscaloosa-ii-llc) |
 | Alabama | North Alabama Medical Center | 62-1769635 | `621769635_north-alabama-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/north-alabama-medical-center) |
 | Alabama | Regional Rehabilitation Hospital | 63-1280233 | `631280233_Rehabilitation-Hospital-of-Phenix-City_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/regional-rehabilitation-hospital) |
 | Alabama | Russellville Hospital | 47-2378825 | `472378825_RUSSELLVILLE-HOSPITAL_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/alabama/russellville-hospital) |
@@ -645,7 +645,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Arkansas | Vantage Point Of Northwest Arkansas | 75-2888880 | `75-2888880_Texarkana-Behavioral-Associates-LLC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/arkansas/vantage-point-of-northwest-arkansas) |
 | California | Alvarado Parkway Institute Behavioral Health Syste | N/A | `Alvarado-Parkway-Institute_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/alvarado-parkway-institute-behavioral-health-syste) |
 | California | Aurora Vista Del Mar Hospital | 33-0986642 | `330986642_Aurora-Vista-Del-Mar_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/aurora-vista-del-mar-hospital) |
-| California | Bakersfield Behavioral Healthcare Hospital, Llc | 47-4433670 | `474433670_BAKERSFIELD-BEHAVIORAL-HEALTHCARE-HOSPITAL-LLC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/bakersfield-behavioral-healthcare-hospital-llc) |
+| California | Bakersfield Behavioral Healthcare Hospital, LLC | 47-4433670 | `474433670_BAKERSFIELD-BEHAVIORAL-HEALTHCARE-HOSPITAL-LLC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/bakersfield-behavioral-healthcare-hospital-llc) |
 | California | Encompass Health Rehabilitation Hospital Of Modest | 46-4417320 | `464417320_Encompass-Health-Rehabilitation-Hospital-of-Modesto_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitation-hospital-of-modest) |
 | California | Encompass Health Rehabilitation Hospital Of Murrie | 82-3473130 | `823473130_Encompass-Health-Rehabilitation-Hospital-of-Murrieta_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitation-hospital-of-murrie) |
 | California | Encompass Health Rehabilitation Hospital Of Tustin | 33-0695017 | `330695017_Encompass-Health-Rehabilitation-Hospital-of-Tustin_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/encompass-health-rehabilitation-hospital-of-tustin) |
@@ -671,7 +671,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | California | Watsonville Community Hospital | 91-1894113 | `911894113_WATSONVILLE-COMMUNITY-HOSPITAL_standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/watsonville-community-hospital) |
 | California | West Hills Hospital Medical Center | 95-6006143 | `95-6006143_UCLA-West-Valley-Medical-Center_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/west-hills-hospital-medical-center) |
 | California | Zuckerberg San Francisco General Hosp & Trauma Ctr | 94-6000417 | `946000417_priscilla-chan-&-mark-zuckerberg-san-francisco-general-hospital-&-trauma-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/california/zuckerberg-san-francisco-general-hosp-trauma-ctr) |
-| Colorado | Animas Surgical Hospital, Llc | 16-1632441 | `161632441_animas-surgical-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/colorado/animas-surgical-hospital-llc) |
+| Colorado | Animas Surgical Hospital, LLC | 16-1632441 | `161632441_animas-surgical-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/colorado/animas-surgical-hospital-llc) |
 | Colorado | Encompass Health Rehab Hospital Of Littleton | 83-1877464 | `831877464_Encompass-Health-Rehabilitation-Hospital-of-Littleton_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/colorado/encompass-health-rehab-hospital-of-littleton) |
 | Colorado | Encompass Health Rehabilitation Hospital Of Co Spg | 25-1612420 | `251612420_Encompass-Health-Rehabilitation-Hospital-of-Colorado-Springs_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/colorado/encompass-health-rehabilitation-hospital-of-co-spg) |
 | Colorado | Grand River Medical Center | 84-0513889 | `840513889_Grand-River-Medical-Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/colorado/grand-river-medical-center) |
@@ -719,7 +719,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Georgia | Encompass Health Rehabilitation Hospital Cumming | 46-5003520 | `465003520_Encompass-Health-Rehabilitation-Hospital-of-Cumming_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/encompass-health-rehabilitation-hospital-cumming) |
 | Georgia | Grady Memorial Hospital | 26-3037695 | `263037695_GradyMemorialHospitalCorporation_standardcharges.csv.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/grady-memorial-hospital) |
 | Georgia | Greenleaf Center | 35-2450561 | `35-2450561_Greenleaf-Center-LLC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/greenleaf-center) |
-| Georgia | Jasper Memorial Hospital | 58-2510435 | `Jasper Memorial Hospital.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/jasper-memorial-hospital) |
+| Georgia | Jasper Memorial Hospital | 58-2510435 | `58-2510435_JasperHealthServices_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/jasper-memorial-hospital) |
 | Georgia | Rehabilitation Hospital Of Henry | 82-3168689 | `823168689_Rehabilitation-Hospital-of-Henry_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/rehabilitation-hospital-of-henry) |
 | Georgia | Rehabilitation Hospital Of Newnan | 27-3390540 | `273390540_Rehabilitation-Hospital-of-Newnan_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/rehabilitation-hospital-of-newnan) |
 | Georgia | Riverwoods Behavioral Health System | 26-2700697 | `26-2700697_Riverwoods-Behavioral-Health-LLC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/georgia/riverwoods-behavioral-health-system) |
@@ -756,9 +756,9 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Illinois | St Bernard Hospital | 36-2264414 | `362264414_st-bernard-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/st-bernard-hospital) |
 | Illinois | The Rehabilitation Institute Of Southern Illinois | 83-4553991 | `834553991_The-Rehabilitation-Institute-of-Southern-Illinois_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/the-rehabilitation-institute-of-southern-illinois) |
 | Illinois | Vista Medical Center East | 20-3978521 | `203978521_VISTA-MEDICAL-CENTER_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/illinois/vista-medical-center-east) |
-| Indiana | Bloomington Regional Rehabilitation Hospital Llc | 85-3796841 | `853796841_bloomington-regional-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/indiana/bloomington-regional-rehabilitation-hospital-llc) |
+| Indiana | Bloomington Regional Rehabilitation Hospital LLC | 85-3796841 | `853796841_bloomington-regional-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/indiana/bloomington-regional-rehabilitation-hospital-llc) |
 | Indiana | Lafayette Regional Rehabilitation Hospital | 45-4885790 | `454885790_lafayette-regional-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/indiana/lafayette-regional-rehabilitation-hospital) |
-| Indiana | Rehabilitation Hospital Of Northern Indiana, Llc | 83-3605899 | `833605899_rehabilitation-hospital-of-northern-indiana_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/indiana/rehabilitation-hospital-of-northern-indiana-llc) |
+| Indiana | Rehabilitation Hospital Of Northern Indiana, LLC | 83-3605899 | `833605899_rehabilitation-hospital-of-northern-indiana_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/indiana/rehabilitation-hospital-of-northern-indiana-llc) |
 | Indiana | Riverview Health | N/A | `25-005054-1_riverview-health_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/indiana/riverview-health) |
 | Iowa | Buchanan County Health Center | 42-0727498 | `420727498_Buchanan-County-Health-Center_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/buchanan-county-health-center) |
 | Iowa | Guttenberg Municipal Hospital | 42-6038728 | `426038728_Guttenberg-Municipal-Hospital_StandardCharges-1.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/guttenberg-municipal-hospital) |
@@ -771,12 +771,12 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Iowa | Stewart Memorial Community Hospital | 42-0860039 | `420860039_Stewart-Memorial-Community-Hospital_StandardCharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/stewart-memorial-community-hospital) |
 | Iowa | Univ Of Iowa Health Network Rehab Hosp | 83-1261306 | `831261306_University-of-Iowa-Health-Network-Rehabilitation-Hospital-a-venture-with-Encompass-Health_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/iowa/univ-of-iowa-health-network-rehab-hosp) |
 | Kansas | Coffeyville Regional Medical Center, Inc | 48-1178846 | `48-1178846_coffeyville-regional-medical-center-inc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/coffeyville-regional-medical-center-inc) |
-| Kansas | Cottonwood Springs Llc | 37-1752262 | `371752262_cottonwood-springs_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/cottonwood-springs-llc) |
+| Kansas | Cottonwood Springs LLC | 37-1752262 | `371752262_cottonwood-springs_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/cottonwood-springs-llc) |
 | Kansas | Gove County Medical Center | 39-4027075 | `394027075_HAYSMED-PARTNERS---GOVE-COUNTY-INC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/gove-county-medical-center) |
 | Kansas | Hutchinson Regional Medical Center Inc | 48-0774005 | `480774005_Hutchinson-Regional-Medical-Center-Inc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/hutchinson-regional-medical-center-inc) |
 | Kansas | Kansas City Orthopaedic Institute | 48-1197295 | `481197295_kansas-city-orthopaedic-institute_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-city-orthopaedic-institute) |
-| Kansas | Kansas Rehabilitation Hospital, A Joint Venture Of | 52-1535077 | `521535077_Stormont-Vail-Health-Rehabilitation-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-rehabilitation-hospital-a-joint-venture-of) |
-| Kansas | Kansas Spine & Specialty Hospital, Llc | 48-1251730 | `481251730_kansas-spine-&-specialty-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
+| Kansas | Kansas Rehabilitation Hospital, A Joint Venture | 52-1535077 | `521535077_Stormont-Vail-Health-Rehabilitation-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-rehabilitation-hospital-a-joint-venture) |
+| Kansas | Kansas Spine & Specialty Hospital, LLC | 48-1251730 | `481251730_kansas-spine-&-specialty-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-spine-specialty-hospital-llc) |
 | Kansas | Kansas Surgery & Recovery Center | 48-1148580 | `481148580_kansas-surgery---recovery-center-llc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kansas-surgery-recovery-center) |
 | Kansas | Kearny County Hospital | N/A | `48_0568594_Kearny_County_Hospital_standardcharges_20260401.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/kearny-county-hospital) |
 | Kansas | Midamerica Rehabilitation Hospital | 74-2491473 | `742491473_MidAmerica-Rehabilitation-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kansas/midamerica-rehabilitation-hospital) |
@@ -801,7 +801,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Kentucky | Tug Valley Arh Regional Medical Center | 52-0795508 | `520795508_Tug-Valley-ARH-Regional-Medical-Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/tug-valley-arh-regional-medical-center) |
 | Kentucky | Whitesburg Arh Hospital | 52-0795508 | `520795508_Whitesburg-ARH-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/kentucky/whitesburg-arh-hospital) |
 | Louisiana | Apollo Behavioral Health Hospital, L L C | N/A | `Apollo-Behavioral-Health-Hospital-price-tranperancy-6.15.2026.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/apollo-behavioral-health-hospital-l-l-c) |
-| Louisiana | Beacon Behavioral Hospital - Northshore, Llc | 85-3294015 | `853294015-473632529-1508819202_northshore-hospital_standardcharges_2026.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/beacon-behavioral-hospital-northshore-llc) |
+| Louisiana | Beacon Behavioral Hospital - Northshore, LLC | 85-3294015 | `853294015-473632529-1508819202_northshore-hospital_standardcharges_2026.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/beacon-behavioral-hospital-northshore-llc) |
 | Louisiana | Bridgepoint Continuing Care Hospital | 39-2736795 | `392736795-1679448658_marrero-ltac-operations-llc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/bridgepoint-continuing-care-hospital) |
 | Louisiana | Caldwell Memorial Hospital, Inc | 72-0878037 | `720878037_caldwell-memorial-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/caldwell-memorial-hospital-inc) |
 | Louisiana | Christus Dubuis Hospital Of Alexandria | 82-2117095 | `82-2117095_LHCG CXX, LLC dba Christus Dubuis Hospital of Alexandria_standardcharges.xlsx` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/christus-dubuis-hospital-of-alexandria) |
@@ -821,14 +821,14 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Louisiana | Sterling Surgical Hospital | 52-2363244 | `522363244_doctors-hospital-of-slidell-llc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/louisiana/sterling-surgical-hospital) |
 | Maine | Bridgton Hospital | N/A | `40059_BridgtonHospital_StandardCharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/bridgton-hospital) |
 | Maine | Central Maine Medical Center | N/A | `40195_CentralMaineMedicalCenter_StandardCharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/central-maine-medical-center) |
-| Maine | Healthsouth/maine Medical Center, Llc | 72-1371920 | `721371920_New-England-Rehabilitation-Hospital-of-Portland-a-Joint-Venture-of-Maine-Medical-Center-and-Encompass-Health_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/healthsouth-maine-medical-center-llc) |
+| Maine | Healthsouth/maine Medical Center, LLC | 72-1371920 | `721371920_New-England-Rehabilitation-Hospital-of-Portland-a-Joint-Venture-of-Maine-Medical-Center-and-Encompass-Health_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/healthsouth-maine-medical-center-llc) |
 | Maine | Millinocket Regional Hospital | 01-0223482 | `01-0223482_millinocket-regional-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/millinocket-regional-hospital) |
 | Maine | Penobscot Valley Hospital | 01-0545327 | `010545327_penobscot-valley-hospital_standardcharges_5.25.2026.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/penobscot-valley-hospital) |
 | Maine | Redington Fairview General Hospital | N/A | `dced876dd63bcd9b5cff85a8059a2ac045fd14ea.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/redington-fairview-general-hospital) |
 | Maine | Rumford Hospital | N/A | `40084_RumfordHospital_StandardCharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/rumford-hospital) |
 | Maine | St Joseph Hospital | 01-0212435 | `010212435_st-joseph-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/st-joseph-hospital) |
 | Maine | St Mary's Regional Medical Center | 01-0211551 | `010211551_st-mary-_s-regional-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maine/st-mary-s-regional-medical-center) |
-| Maryland | CalvertHealth Medical Center | 52-0619000 | `520619000_CalvertHealth Medical Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/calverthealth-medical-center) |
+| Maryland | CalvertHealth Medical Center | N/A | `CalvertHealth Medical Center.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/calverthealth-medical-center) |
 | Maryland | Encompass Health Rehab Hospital Of Salisbury | 23-2655290 | `232655290_Encompass-Health-Rehabilitation-Hospital-of-Salisbury_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/encompass-health-rehab-hospital-of-salisbury) |
 | Maryland | MedStar Franklin Square Medical Center | 52-0608007 | `520608007_MedStar_Franklin_Square_Medical_Center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/medstar-franklin-square-medical-center) |
 | Maryland | MedStar Good Samaritan Hospital | 52-0591607 | `520591607_MedStar_Good_Samaritan_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/maryland/medstar-good-samaritan-hospital) |
@@ -846,7 +846,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Massachusetts | Encompass Health Rehab Hospital Of Western Mass | 04-2987822 | `042987822_Encompass-Health-Rehabilitation-Hospital-of-Western-Massachusetts_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/encompass-health-rehab-hospital-of-western-mass) |
 | Massachusetts | Encompass Health Rehabilitation Hosp Of New Englan | 90-1015581 | `901015581_Encompass-Health-Rehabilitation-Hospital-of-New-England_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/encompass-health-rehabilitation-hosp-of-new-englan) |
 | Massachusetts | Fairlawn Rehab Hosp, An Affiliate Of Encompass Hlt | 04-2948290 | `042948290_Fairlawn-Rehabilitation-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/fairlawn-rehab-hosp-an-affiliate-of-encompass-hlt) |
-| Massachusetts | Hebrew Rehabilitation Center | N/A | `hebrew-rehabilitation-center-hospital-standard-charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
+| Massachusetts | Hebrew Rehabilitation Center | 04-2104298 | `042104298_hebrew-rehabilitation-center-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/hebrew-rehabilitation-center) |
 | Massachusetts | Vibra Hospital Of Southeastern Massachusetts | 03-0501978 | `030501978_vibra-hospital-of-southeastern-massachusetts_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/vibra-hospital-of-southeastern-massachusetts) |
 | Massachusetts | Vibra Hospital Of Western Mass - Central Campus | 46-2623626 | `462623626_vibra-hospital-of-western-massachusetts-central-campus_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/vibra-hospital-of-western-mass-central-campus) |
 | Massachusetts | Whittier Rehabilitation Hospital | 04-3158154 | `043158154_metro-west-rehab-corp_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/massachusetts/whittier-rehabilitation-hospital) |
@@ -883,14 +883,12 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Mississippi | Allegiance Specialty Hospital Of Greenville | 30-0347987 | `30-0347987_ALLEGIANCE-SPECIALTY-HOSPITAL-OF-GREENVILLE_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/allegiance-specialty-hospital-of-greenville) |
 | Mississippi | Choctaw Regional Medical Center | 47-1298267 | `471298267_choctaw-regional-medical-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/choctaw-regional-medical-center) |
 | Mississippi | Covington County Hospital Cah | 64-6001549 | `646001549_covington-county-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/covington-county-hospital-cah) |
-| Mississippi | Doctors Hosp- | 31-4394942 | `314394942_doctors-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/doctors-hosp) |
 | Mississippi | Encompass Health Rehabilitation Hospital, Partner | 81-4331986 | `814331986_Encompass-Health-Rehabilitation-Hospital-a-partner-of-Memorial-Hospital-at-Gulfport_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/encompass-health-rehabilitation-hospital-partner) |
 | Mississippi | Field Health System | 64-6009174 | `646009174_field-memorial-community-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/field-health-system) |
 | Mississippi | Franklin County Memorial Hospital | 64-6001390 | `646001390_franklin-county-memorial-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/franklin-county-memorial-hospital) |
 | Mississippi | Magee General Hospital | 64-0324402 | `640324402_magee-general-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/magee-general-hospital) |
 | Mississippi | Monroe Regional Hospital | 82-1859395 | `821859395_monroe-regional-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/monroe-regional-hospital) |
 | Mississippi | Oceans Behavioral Hospital- Biloxi | 83-2265556 | `832265556_Oceans-Behavioral-Hospital-of-Biloxi_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/oceans-behavioral-hospital-biloxi) |
-| Mississippi | Riverside Hosp | 31-4394942 | `314394942_riverside-methodist-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/mississippi/riverside-hosp) |
 | Missouri | Excelsior Springs Hospital | 43-1080811 | `431080811_Excelsior-Springs-City-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/excelsior-springs-hospital) |
 | Missouri | Mercy Rehabilitation Hospital St Louis | 36-4579024 | `364579024_mercy-rehabilitation-hospital-st.-louis_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/mercy-rehabilitation-hospital-st-louis) |
 | Missouri | Nevada Regional Medical Center | N/A | `Nevada Regional Medical Center.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/missouri/nevada-regional-medical-center) |
@@ -903,6 +901,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Nebraska | Annie Jeffrey Memorial County Health Center | 47-6000710 | `476000710_annie-jeffrey-memorial-county-health-center_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/annie-jeffrey-memorial-county-health-center) |
 | Nebraska | Brown County Hospital | 47-0532256 | `470532256_brown-county-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/brown-county-hospital) |
 | Nebraska | Butler County Health Care Center | 47-0551144 | `470551144_butler-county-health_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/butler-county-health-care-center) |
+| Nebraska | Callaway District Hospital | 47-0533576 | `470533576_callaway-district-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/callaway-district-hospital) |
 | Nebraska | Genoa Community Hospital | 47-6006197 | `476006197_genoa-medical-facilities_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/genoa-community-hospital) |
 | Nebraska | Methodist Fremont Health | 83-1362276 | `831362276_Methodist-Fremont-Health_standardcharges.zip` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/methodist-fremont-health) |
 | Nebraska | Nemaha County Hospital | 47-0471042 | `470471042_nemaha-county-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/nebraska/nemaha-county-hospital) |
@@ -923,7 +922,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | New Jersey | Encompass Health Rehab Hospital Of Toms River | 63-1105897 | `631105897_Encompass-Health-Rehabilitation-Hospital-of-Toms-River_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/encompass-health-rehab-hospital-of-toms-river) |
 | New Jersey | Encompass Health Rehab Hospital Of Vineland | 26-2414472 | `262414472_Encompass-Health-Rehabilitation-Hospital-of-Vineland_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/encompass-health-rehab-hospital-of-vineland) |
 | New Jersey | Hackensack Meridian Health Carrier Clinic | 22-1714106 | `221714106-1225039399_hmh-carrier-behavioral-health-inc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-jersey/hackensack-meridian-health-carrier-clinic) |
-| New Mexico | Clearsky Rehabilitation Hospital Of Rio Rancho Llc | 84-5065073 | `845065073_Clearsky-Rehabilitation-Hospital-of-Rio-Rancho_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/clearsky-rehabilitation-hospital-of-rio-rancho-llc) |
+| New Mexico | Clearsky Rehabilitation Hospital Of Rio Rancho LLC | 84-5065073 | `845065073_Clearsky-Rehabilitation-Hospital-of-Rio-Rancho_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/clearsky-rehabilitation-hospital-of-rio-rancho-llc) |
 | New Mexico | Guadalupe County Hospital | 85-6000220 | `856000220_guadalupe-county-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/guadalupe-county-hospital) |
 | New Mexico | Holy Cross Hospital A Div Of Taos Health Systems | N/A | `Holy Cross Hospital A Div Of Taos Health Systems.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/holy-cross-hospital-a-div-of-taos-health-systems) |
 | New Mexico | New Mexico Rehabilitation Center | 85-6000565 | `856000565_NewMexicoRehabilitationCenter_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/new-mexico/new-mexico-rehabilitation-center) |
@@ -944,14 +943,14 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | North Dakota | Jacobson Memorial Hospital Care Center | N/A | `c0646b_29458d89e0d74059b9cc73adf6458d9c.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/jacobson-memorial-hospital-care-center) |
 | North Dakota | Linton Hospital - Cah | 45-0253272 | `450253272_linton-regional-medical-center_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/linton-hospital-cah) |
 | North Dakota | Unity Medical Center | 45-0310159 | `450310159_Christian-Unity-Hospital-Corporation_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/unity-medical-center) |
-| North Dakota | Vibra Hospital Of Central Dakotas Llc | 46-2632340 | `462632340_vibra-hospital-of-central-dakotas_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/vibra-hospital-of-central-dakotas-llc) |
+| North Dakota | Vibra Hospital Of Central Dakotas LLC | 46-2632340 | `462632340_vibra-hospital-of-central-dakotas_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/vibra-hospital-of-central-dakotas-llc) |
 | North Dakota | Vibra Hospital Of Fargo | 46-2632428 | `462632428_vibra-hospital-of-fargo_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/north-dakota/vibra-hospital-of-fargo) |
 | Ohio | Berger Hospital | 38-4105653 | `384105653_berger-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/berger-hospital) |
 | Ohio | Dublin Methodist Hospital | 31-4394942 | `314394942_dublin-methodist-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/dublin-methodist-hospital) |
 | Ohio | Hardin Memorial Hospital | 31-4440479 | `314440479_hardin-memorial-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/hardin-memorial-hospital) |
 | Ohio | Marion General Hospital | 31-1070887 | `311070887_marion-general-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/marion-general-hospital) |
 | Ohio | Ohiohealth Shelby Hospital | 34-0714456 | `340714456_ohiohealth-shelby-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/ohiohealth-shelby-hospital) |
-| Ohio | Rehabilitation Hospital Of Northwest Ohio Llc | 46-4161868 | `464161868_rehabilitation-hospital-of-northwest-ohio_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/rehabilitation-hospital-of-northwest-ohio-llc) |
+| Ohio | Rehabilitation Hospital Of Northwest Ohio LLC | 46-4161868 | `464161868_rehabilitation-hospital-of-northwest-ohio_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/rehabilitation-hospital-of-northwest-ohio-llc) |
 | Ohio | Summa Rehab Hospital | 27-1952573 | `271952573_Summa_Rehabilitation_Hospital_Standard-Charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/ohio/summa-rehab-hospital) |
 | Oklahoma | Haskell Regional Hospital, Inc | 84-4289495 | `844289495_haskell-regional-hospital_standardcharge-08-09-2026-14_13_30_534.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/haskell-regional-hospital-inc) |
 | Oklahoma | Mercy Rehabilitation Hospital Oklahoma City | 27-4736089 | `274736089_mercy-rehabilitation-hospital-oklahoma-city-llc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/oklahoma/mercy-rehabilitation-hospital-oklahoma-city) |
@@ -972,7 +971,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Pennsylvania | Encompass Health Rehabilitation Hospital Of Altoon | 26-2198419 | `262198419_Encompass-Health-Rehabilitation-Hospital-of-Altoona_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-altoon) |
 | Pennsylvania | Encompass Health Rehabilitation Hospital Of Mechan | 63-1105923 | `631105923_Encompass-Health-Rehabilitation-Hospital-of-Mechanicsburg_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-mechan) |
 | Pennsylvania | Encompass Health Rehabilitation Hospital Of Nittan | 63-1105924 | `631105924_Encompass-Health-Rehabilitation-Hospital-of-Nittany-Valley_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-nittan) |
-| Pennsylvania | Encompass Health Rehabilitation Hospital Of York, | 63-1105925 | `631105925_Encompass-Health-Rehabilitation-Hospital-of-York_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-york) |
+| Pennsylvania | Encompass Health Rehabilitation Hospital Of York | 63-1105925 | `631105925_Encompass-Health-Rehabilitation-Hospital-of-York_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/encompass-health-rehabilitation-hospital-of-york) |
 | Pennsylvania | Endless Mountains Health Systems | 23-2720289 | `232720289_endless-mountains-health-systems-inc_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/endless-mountains-health-systems) |
 | Pennsylvania | Geisinger Encompass Health Rehabilitation Hospital | 72-1398803 | `721398803_Geisinger-Encompass-Health-Rehabilitation-Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/geisinger-encompass-health-rehabilitation-hospital) |
 | Pennsylvania | Good Shepherd Specialty Hospital | 23-1371947 | `231371947-1255374799_good-shepherd-rehabilitation-network_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/pennsylvania/good-shepherd-specialty-hospital) |
@@ -1031,12 +1030,13 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Tennessee | West Tennessee Healthcare Volunteer Hospital | 82-5187448 | `82-5187448_VH_Standard_Charges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/tennessee/west-tennessee-healthcare-volunteer-hospital) |
 | Texas | Clay County Memorial Hospital | 75-6000727 | `756000727_clay-county-memorial-hospital_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/clay-county-memorial-hospital) |
 | Texas | Cross Creek Hospital | 39-2238510 | `39-2238510_Acadia-Austin_Holdings-LLC_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/cross-creek-hospital) |
-| Texas | Dallas Behavioral Healthcare Hospital Llc | 45-5253543 | `455253543_Dallas Behavioral Healthcare Hospital_standardcharges_04.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/dallas-behavioral-healthcare-hospital-llc) |
+| Texas | Dallas Behavioral Healthcare Hospital LLC | 45-5253543 | `455253543_Dallas Behavioral Healthcare Hospital_standardcharges_04.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/dallas-behavioral-healthcare-hospital-llc) |
 | Texas | Encompass Health Rehabilitation Hospital Of City | 25-1587575 | `251587575_Encompass-Health-Rehabilitation-Hospital-of-City-View_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/encompass-health-rehabilitation-hospital-of-city) |
 | Texas | Encompass Health Rehabilitation Hospital Of Plano | 25-1661222 | `251661222_Encompass-Health-Rehabilitation-Hospital-of-Plano_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/encompass-health-rehabilitation-hospital-of-plano) |
 | Texas | Encompass Health Rehabilitation Hospital Of San An | 63-1105930 | `631105930_Encompass-Health-Rehabilitation-Hospital-of-San-Antonio_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/encompass-health-rehabilitation-hospital-of-san-an) |
 | Texas | Falls Community Hospital And Clinic | 74-1471231 | `741471231_falls-community-hospital-and-clinic_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/falls-community-hospital-and-clinic) |
 | Texas | Golden Plains Community Hospital | 26-0328929 | `26-0328929-1841497153_GoldenPlainsCommunityHospital_standardcharges.CSV` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/golden-plains-community-hospital) |
+| Texas | Graham Regional Medical Center | 75-2597537 | `752597537_graham-regional-medical-center_standardcharges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/graham-regional-medical-center) |
 | Texas | Haskell Memorial Hospital | 75-6001753 | `756001753-1184607897_Haskell_Memorial_Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/haskell-memorial-hospital) |
 | Texas | Healthsouth Rehab Hospital Of Wichita Falls | 25-1664933 | `251664933_Encompass-Health-Rehabilitation-Hospital-of-Wichita-Falls_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/healthsouth-rehab-hospital-of-wichita-falls) |
 | Texas | Healthsouth Rehab Hospital The Woodlands | 63-1105909 | `631105909_Encompass-Health-Rehabilitation-Hospital-of-The-Woodlands_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/healthsouth-rehab-hospital-the-woodlands) |
@@ -1052,7 +1052,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Texas | Oceans Behavioral Hospital Of Amarillo | 84-2731735 | `842731735_Oceans-Behavioral-Hospital-of-Amarillo_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-amarillo) |
 | Texas | Oceans Behavioral Hospital Of Katy | 46-5107782 | `465107782_Oceans-Behavioral-Hospital-of-Katy_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-katy) |
 | Texas | Oceans Behavioral Hospital Of Longview | 27-2999887 | `272999887_Oceans-Behavioral-Hospital-of-Longview_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-longview) |
-| Texas | Oceans Behavioral Hospital Of Lufkin Llc | 46-4156313 | `464156313_Oceans-Behavioral-Hospital-of-Lufkin_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-lufkin-llc) |
+| Texas | Oceans Behavioral Hospital Of Lufkin LLC | 46-4156313 | `464156313_Oceans-Behavioral-Hospital-of-Lufkin_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-lufkin-llc) |
 | Texas | Oceans Behavioral Hospital Of Pasadena | 83-2345940 | `832345940_Oceans-Behavioral-Hospital-of-Pasadena_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-pasadena) |
 | Texas | Oceans Behavioral Hospital Of Waco | 83-2499322 | `832499322_Oceans-Behavioral-Hospital-of-Waco_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/oceans-behavioral-hospital-of-waco) |
 | Texas | Odessa Regional Medical Center | 62-1795574 | `621795574_OdessaTexasHospitalCompany_standardcharges_TX.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/odessa-regional-medical-center) |
@@ -1062,7 +1062,7 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | Texas | San Antonio Behavioral Healthcare Hospital | 46-1064226 | `461064226_SAN_ANTONIO_BEHAVIORAL_HEALTHCARE_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/san-antonio-behavioral-healthcare-hospital) |
 | Texas | Seymour Hospital | 75-2299922 | `752299922_seymour-hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/seymour-hospital) |
 | Texas | Tirr Memorial Hermann | 74-1152597 | `741152597_tirr-memorial-hermann-_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/tirr-memorial-hermann) |
-| Texas | Weslaco Regional Rehabilitation Hospital Llc | 47-2675786 | `472675786_weslaco-regional-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/weslaco-regional-rehabilitation-hospital-llc) |
+| Texas | Weslaco Regional Rehabilitation Hospital LLC | 47-2675786 | `472675786_weslaco-regional-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/weslaco-regional-rehabilitation-hospital-llc) |
 | Texas | Yoakum County Hospital | 75-6001212 | `756001212-1790702371_Yoakum_County_Hospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/texas/yoakum-county-hospital) |
 | Utah | Encompass Health Rehabilitation Hospital Of Utah | 63-1105917 | `631105917_Encompass-Health-Rehabilitation-Hospital-of-Utah_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/utah/encompass-health-rehabilitation-hospital-of-utah) |
 | Utah | Gunnison Valley Hospital | N/A | `gunnison-valley-hospital-standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/utah/gunnison-valley-hospital) |
@@ -1080,6 +1080,6 @@ Elite Data Solution produces mathematically defensible compliance workpapers and
 | West Virginia | Encompass Health Rehab Hospital Of Huntington | 62-1178229 | `621178229_Encompass-Health-Rehabilitation-Hospital-of-Huntington_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/west-virginia/encompass-health-rehab-hospital-of-huntington) |
 | West Virginia | Encompass Health Rehab Hospital Of Princeton | 23-2655290 | `232655290_Encompass-Health-Rehabilitation-Hospital-of-Princeton_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/west-virginia/encompass-health-rehab-hospital-of-princeton) |
 | Wisconsin | Hudson Hospital & Clinic | 39-0804125 | `390804125_hudsonhospital_standardcharges.csv` | [View Dossier](https://index.elitedatasolution.net/hospitals/wisconsin/hudson-hospital-clinic) |
-| Wyoming | Elkhorn Valley Rehabilitation Hospital Llc | 26-0893115 | `260893115_elkhorn-valley-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/wyoming/elkhorn-valley-rehabilitation-hospital-llc) |
+| Wyoming | Elkhorn Valley Rehabilitation Hospital LLC | 26-0893115 | `260893115_elkhorn-valley-rehabilitation-hospital_standard-charges.json` | [View Dossier](https://index.elitedatasolution.net/hospitals/wyoming/elkhorn-valley-rehabilitation-hospital-llc) |
 
 </details>
